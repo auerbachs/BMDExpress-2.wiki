@@ -1,7 +1,7 @@
 Overview of the Main View
 =========================
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-view-complete.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
 Once data has been analyzed either via [One-way ANOVA](#anova), [Benchmark Dose Analysis](#benchmark-dose-analysis), or [Functional Classification](#functional-classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Tree*.
 
@@ -53,7 +53,7 @@ By right-clicking on an individual analysis, you can choose to `Rename` or `Remo
 
 ### Exporting Analyses
 
-\[A video tutorial that covers the export functions in more detail can be found at this link.\] (https://www.youtube.com/watch?v=6-BpK1uBhvw&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=5)
+[A video tutorial that covers the export functions in more detail can be found at this link.](https://www.youtube.com/watch?v=6-BpK1uBhvw&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=5)
 
 Right-click on an individual data set, then click `Export` to export the analysis.
 
