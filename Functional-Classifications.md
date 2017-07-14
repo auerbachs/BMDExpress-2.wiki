@@ -1,0 +1,299 @@
+Functional Classifications
+--------------------------
+
+[A video tutorial demonstrating how to setup a Gene Ontology Analysis can be found at this link.](https://www.youtube.com/watch?v=IOovpttm1Go&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=9)
+
+[A video tutorial demonstrating how to setup a Signaling Pathway Analysis can be found at this link.](https://www.youtube.com/watch?v=pSr712_uGgU&index=8&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+
+The benchmark dose (BMD) values are used as input for defined category analysis. Probeset identifiers are merged based on their NCBI Entrez Gene identifiers. When two or more probesets are associated with a single gene, the BMDs are averaged to obtain a single value corresponding to the Entrez ID. The Entrez IDs are then matched to various functional classifications. Included by default in BMDExpress 2 is:
+
+-   [Gene Ontology](http://www.geneontology.org/)
+    -   Universal
+    -   Biological processes
+    -   Molecular functions
+    -   Cellular component
+-   Signaling Pathway
+    -   [Reactome](http://www.reactome.org/)
+-   Defined category
+    -   [User defined](#defined-category)
+
+Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower confidence limits (BMDL) for the genes in each category are calculated.
+
+Choose the desired BMD result set(s) from the Data Tree, and select either:
+
+-   `Tools > Gene Ontology Analysis`
+-   `Tools > Signaling Pathway Analysis`
+-   `Tools > Defined Category Analysis`
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-fc.png)
+
+### Functional Classification Options
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-go.png)
+
+> **Note:** Gene Ontology is shown here, but Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
+
+-   **Categories**
+    -   **GO Categories:** Select the class of GO categories for the analysis.
+
+        ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-go-options.png)
+    -   **Signaling Pathways:** Select the signaling pathway categories for the analysis.
+
+        ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-signaling.png)
+
+    -   **Defined Categories:** [User defined categories](#defined-category).
+
+        ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-defined-category.png)
+
+-   **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets where the BMD is greater than the highest dose.
+-   **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff.
+-   **Remove genes with BMD/BMDL &gt;:** Filter based on the degree of uncertainty in the BMD estimate.
+-   **Remove genes with BMD values &gt; N fold below the lowest positive dose:** Filter out unrealistically small BMDs.
+
+#### Probeset to Gene Conversion
+
+-   **Identify Conflicting Probesets:** Functional classification analyses are inherently gene-based while microarrays are based on probesets probes. Some genes may have two or more probesets or probes representing single gene. Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes associated with a specific gene may be conflicting. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
+
+-   **Correlation cutoff for conflicting probesets:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
+
+### Defined Category Analysis
+
+[A video tutorial demonstrating how to set up a defined category analysis can be found at this link.](https://www.youtube.com/watch?v=B-C3Z4PV_gg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=7)
+
+The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
+
+Defined category analyses require two tab-delimited input files from the user:
+
+-   **Probe Map File**: *(Must include at least two columns)*
+    -   Probe set or probe identifiers
+    -   Component identifiers (usually gene identifiers)
+-   **Category Map File**: *(Must include at least three columns)*
+    -   Category identifier: Unique Identifier of a pathway.
+    -   Category name: Descriptive name of a pathway.
+    -   Category component: Individual gene, only one per row.
+
+### Functional Classification Results
+
+[A video tutorial that describes the functional classification results in more detail can be found at this link.](https://www.youtube.com/watch?v=p8BtfpGqaCA&index=6&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+
+The tabular output from functional classification analysis consists of an identifier together with selected descriptors and summary values for each of the categories.
+
+The first few columns differ slightly based on the type of functional classification that was run.
+
+-   Gene Ontology Analysis
+    -   **GO Accession:** GO category identifier. May be double-clicked to open a webpage to the GO website for the chosen category.
+    -   **GO Level:** The level in the hierarchy of the specific GO category.
+    -   **GO Term Name:** Official name of the GO category.
+-   Signaling Pathway Analysis
+    -   **Pathway ID:** Unique pathway identifier. May be double-clicked to open a webpage describing the chosen pathway.
+    -   **Pathway Name:** Official name of the pathway.
+-   Defined Category
+    -   **Category ID:** User-defined unique category identifier.
+    -   **Category Name:** User-defined unique category name.
+
+All other columns listed should be the same for all types of functional classification.
+
+-   **All Genes (Expession Data):** Total number of genes on the selected array that have been assigned to the category/pathway.
+-   **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
+-   **Input Genes:** Total number of genes that passed ANOVA and BMD analyses that were assigned to the category and included in Functional Classification analysis.
+-   **Genes with BMD &lt;= Highest Dose:** Genes that have BMD values &lt; highest dose.
+-   **Genes with BMD *p*-value &gt;=:** Genes with fit *p*-values &gt; the designated value in the set up.
+-   **Genes with BMD p-Value &gt;=:** Genes with fit p-values&gt; the designated value in the set up.
+-   **Genes with BMD/BMDL &lt;=:** Removes genes with BMD/BMDL ratios &lt; than the designated value in the set up.
+-   **Genes with BMDU/BMD &lt;=:** Removes genes with BMDU/BMD ratios &lt; than the designated value the set up.
+-   **Genes with BMDU/BMDL &lt;=:** Removes genes with BMDU/BMDL ratios &lt; than the designated value the set up.
+-   **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Genes with BMD values &gt; N-fold below the lowest positive dose.
+
+-   **Genes that Passed All Filters:** Total number of genes that passed all [filters](#filters) if they are are applied.
+-   **Fisher’s Exact Left P-Value:**
+-   **Fisher’s Exact Right P-Value:**
+-   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer Exact Two-Tailed test.
+
+    \[The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is nicely described here](http://mathworld.wolfram.com/FishersExactTest.html).
+
+    |                 | **\# genes related to Category Term** | **\# genes not related to Category Term** |
+    |-----------------|---------------------------------------|-------------------------------------------|
+    | **with BMD**    | *a*                                   | *b*                                       |
+    | **without BMD** | *c*                                   | *d*                                       |
+
+    The parameters are:
+
+    1.  Number of genes that are related to the Category term that have a BMD value.
+    2.  Number of genes that are not related to the Category term that have a BMD value.
+    3.  Number of genes that are related to the Category term that do not have a BMD value.
+    4.  Number of genes that are no related to the Category term and do not have a BMD value.
+
+    For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fishers Exact Test function.
+
+-   **Percentage:** The percentage of the total number of genes on the array that were used as input from the *Benchmark Dose Analysis* and had a reportable BMD based on the filter criteria in the setup of the Functional Classification.
+-   **Gene IDs:** The Entrez Gene identifiers from the probe/probe sets used as input from the *Benchmark Dose Analysis*.
+-   **Gene Symbols:** The unique gene symbols linked to Gene IDs used as input from the “Benchmark Dose Analysis
+-   **Probe IDs**: The Affymetrix probe set or Agilent probe identifiers used as input from the *Benchmark Dose Analysis*.
+-   **Genes with Conflicting Probe Sets:** If the “Identify Conflicting Probe Sets” option was selected, the Entrez Gene identifiers of genes with conflicting probe sets or probes will be displayed. The correlation coefficient for each identifier is provided in parentheses.
+-   **BMD Mean:** The mean benchmark dose (BMD) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMD Median:** The median benchmark dose (BMD) for the genes in the category. This is the median for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMD Minimum:** The minimum benchmark dose (BMD) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMD SD:** The standard deviation of the benchmark dose (BMD) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMD wMean:** The weighted mean benchmark dose (BMD) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit *p*-value as the weight from the *Benchmark Dose Analysis*.
+-   **BMD wSD:** The standard deviation of the benchmark dose (BMD) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit *p*-value as the weight from the *Benchmark Dose Analysis*.
+-   **BMDL Mean:** The mean benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMDL Median:** The median benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the median for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMDL Minimum:** The minimum benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMDL SD:** The standard deviation of the benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the *Benchmark Dose Analysis*.
+-   **BMDL wMean:** The weighted mean benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit *p*-value as the weight from the *Benchmark Dose Analysis*.
+-   **BMDL wSD:** The standard deviation of the benchmark dose lower confidence limit (BMDL) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit *p*-value as the weight from the *Benchmark Dose Analysis*.
+-   **BMDU Mean:** The mean benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the mean for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
+-   **BMDU Median:** The median benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the median for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
+-   **BMDU Minimum:** The minimum benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the minimum for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
+-   **BMDU SD:** The standard deviation of the benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD from the Benchmark Dose Analysis.
+-   **BMDU wMean:** The weighted mean benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the mean for only those genes that had a calculated BMD with the goodness-of-fit p-value as the weight from the Benchmark Dose Analysis.
+-   **BMDU wSD:** The standard deviation of the benchmark dose upper confidence limit (BMDU) for the genes in the category. This is the standard deviation for only those genes that had a calculated BMD with the goodness-of-fit p-value as the weight from the Benchmark Dose Analysis.
+-   **5th Percentile Index:** This is the Nth gene number that represents the 5th percentile for all the genes in the category. The value is zero-based and a 0.5 value means that it falls between two values.
+-   **BMD at 5th Percentile of Total Genes:** The benchmark dose (BMD) at the 5th percentile for all genes in the GO category (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes were run in the *Benchmark Dose Analysis*, the 15 genes would be rank ordered by their BMDs and the BMD for the 5th gene would be selected.
+-   **10th Percentile Index:** This is the Nth gene number that represents the 10th percentile for all the genes in the category. The value is zero-based and a 0.5 value means that it falls between two values.
+-   **BMD at 10th Percentile of Total Genes:** The benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes were run in the Benchmark Dose Analyses, the 15 genes would be rank ordered by their BMDs and the BMD for the 10th gene would be selected.
+-   **BMD List:** List of BMD values for genes in the set.
+-   **BMDL List:** List of BMD vaues for genes in the set.
+-   **BMDU List:** List of BMDU values for genes in the set.
+-   **Probes with Adverse Direction Up:** The number of probe sets or probes in the GO category for which the final adverse direction was in the up (i.e., increased) direction.
+-   **Probes with Adverse Direction Down:** The number of probe sets or probes in the GO category for which the final adverse direction was in the down (i.e., decreased) direction.
+-   **Genes with Adverse Direction Up:** Number of genes in a set that exhibit adverse direction up.
+-   **Genes Up List:** Genes (Entrez Gene IDs) with an *up* adverse dircetion.
+-   **Genes Up Probes List:** Probes/probe sets with an *up* adverse direction.
+-   **Genes Up BMD Mean:** BMD means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMD Median:** BMD medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up SD:** BMD standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDL Mean:** BMDL means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDL Median:** BMDL medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDL SD:** BMDL standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDU Mean:** BMDU means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDU Median:** BMDU medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **Genes Up BMDU SD:** BMDU standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
+-   **BMD List (up):** Semi-colon separated list of BMD values. Corresponds with the *Genes Up List*.
+-   **BMDL List (up):** Semi-colon separated list of BMDL values. Corresponds with the *Genes Up List*.
+-   **BMDU List (up):**Semi-colon separated list of BMDU values. Corresponds with the *Genes Up List*.
+-   **Genes with Adverse Direction Down:** Number of genes in a set that exhibit adverse direction down.
+-   **Genes Down List:** Genes (Entrez Gene IDs) with a *down* adverse direction.
+-   **Genes Down Probes List:** Probes/probe sets with a *down* adverse direction.
+-   **Genes Down BMD Mean:** BMD means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMD Median:** BMD meidans for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down SD:** Standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDL Mean:** BMDL Means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDL Median:** BMDL Medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDL SD:** BMDL standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDU Mean:** BMDU means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDU Median:** BMDU medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMDU SD:** BMDU standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **BMD List (Down):** BMD values. Corresponds with the *Genes Down List*.
+-   **BMDL List (Down):** BMDL values. Corresponds with the *Genes Down List*.
+-   **BMDU List (Down):** BMDU values. Corresponds with the *Genes Down List*.
+-   **Genes with Adverse Direction Down:** List of genes in which adverse direction of model was down.
+-   **Genes Conflict List:** Genes (Entrez Gene IDs) with probes that were not correlated above the designated threshold in the set up for the Functional Classification.
+-   **Genes Conflict Probes List:** Probes mapping to the same gene that were not correlated above the designated threshold in the set up for the Functional Classification.
+-   **BMD List (Conflict):** BMD values from the conflicted probes.
+-   **BMDL List (Conflict):** BMDL values from the conflicted probes.
+-   **BMDU List (Conflict):** BMDU values from the conflicted probes.
+-   **Model Counts:** Semi-colon separated entries for model counts denoting the model, total number of genes for that model, and the percentage of total model fits that model accounts for (e.g., Hill 2,2(0.25); etc…)
+
+### Functional Classification Visualizations
+
+The default visualizations are:
+
+-   **BMD Median Accumulation Plot:** A data point represents the number of probes that have BMD &lt;= to the corresponding value on the horizontal axis.
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-accumulation-plot.png)
+
+-   **BMD Median Vs. Negative Log of Fisher’s Two Tail:** The bubble size represents percentage. I also don’t know what the slider is doing.
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
+
+-   **BMD Median Vs. BMDL Median:** Again… what is the slider doing?
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs-bmdl-median.png)
+
+-   **BMDU Median Vs. BMD Median:**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmdu-median-vs-bmd-median.png)
+
+-   **BMDU Median Vs. BMDL Median:**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmdu-median-vs-bmdl-median.png)
+
+There are more visualizations available after clicking on `Select Graph View` dropdown list:
+
+-   **Box and Whisker**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/box-and-whisker.png)
+    -   Range Plot
+
+-   **BMD and BMDL Bar Charts**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-bmdl-bar-charts.png)
+    -   BMD Median
+    -   BMDL Median
+    -   BMDU Median
+    -   BMD Mean
+    -   BMDL Mean
+    -   BMDU Mean
+
+-   **Accumulation Charts**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/accumulation-charts.png)
+    -   BMD, BMDL, BMDU | Mean and Median
+
+-   **Best Models Pie Chart**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/best-models-pie-chart.png)
+    -   BMDS Model Counts (unique)
+
+-   **Mean Histograms**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/mean-histograms.png)
+    -   BMD Mean Histogram
+    -   BMDL Mean Histogram
+    -   BMDU Mean Histogram
+    -   BMD 5th Percentile Histogram
+    -   BMD 10th Percentile Histogram
+
+-   **Median Histograms**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/median-histograms.png)
+    -   BMD Median Histogram
+    -   BMDL Median Histogram
+    -   BMDU Median Histogram
+
+-   **BMD vs BMDL Scatter Plots**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-bmdl-scatter-plots.png)
+    -   BMD Median Vs. BMDL Median
+    -   BMD Mean Vs. BMDL Mean
+    -   BMDU Mean Vs. BMD Mean
+
+### Functional Classification Filters
+
+These parameters are changed via the [filter panel](#filters). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](#toggles) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
+
+-   **All Gene Count:**
+-   **BMD 10th Percentile:**
+-   **BMD 5th Percentile:**
+-   All Variations of:
+    -   BMD/BMDL/BMDU
+    -   Mean/Median/Standard Deviation/Minimum
+    -   Up and Down directed
+-   **Category Description:**
+-   **Category ID:**
+-   **Fisher’s Exact Left P-Value:**
+-   **Fisher’s Exact Right P-Value:**
+-   **Fisher’s Exact Two Tail:**
+-   **GO Term Level:**
+-   **Gene IDs:**
+-   **Gene Symbols:**
+-   **Genes that passed all filters:**
+-   **Genes with BMD &lt;= Highest Dose:**
+-   **Genes with BMD BMDL Ratio Below Value:**
+-   **Genes with BMD pValue &gt;= N:**
+-   **Genes with BMDU BMD Ratio Below Value:**
+-   **Genes with BMDU BMDL Ratio Below Value:**
+-   **Genes with N-Fold Below Low Positive Dose Value:**
+-   **Input Genes:**
+-   **Percentage:**
