@@ -1,0 +1,42 @@
+How to Use the Application
+==========================
+
+> **Note:** The following screenshots were taken in Microsoft Windows, however the process should be similar in any operating system.
+
+Update Annotations
+------------------
+
+\[A video tutorial demonstrating how to update annotations can be found at this link.\] (https://www.youtube.com/watch?v=JgmLz1kq1cg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=2)
+
+Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. Click `File > Update Annotations` to select annotations to be updated.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-update-annotations.png)
+
+You can use the checkboxes on the left side of the popup to choose which annotation(s) you would like to update. When finished, click `Update`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-update-annotations.png)
+
+Import Dose-Response Data
+-------------------------
+
+[A video tutorial that describes the format of data to be loaded into BMDExpress 2 can be found at this link.](https://www.youtube.com/watch?v=8gbWComV61I&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=3)
+
+[A video tutorial demonstrating how to import data into BMD Express 2 can be found at this link.](https://www.youtube.com/watch?v=wQE42xXm_WY&index=4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+
+The first step in the workflow is to import log-transformed gene expression data from a tab-delimited plain text file. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. An optional header row may also be included. [Example datafiles are provided in the BMDExpress 2 installation folder](#example-dataset).
+
+Click `File > Import Expression Data`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-import-data.png)
+
+Navigate to the folder containing your file(s), and select your data. You may import multiple files at once on this screen. Then click `Open`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-import-data.png)
+
+After the file is read by the program, an array platform will be suggested. If the default platform is incorrect, select the correct platform from the dropdown list. Then click `OK`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
+
+Once the file(s) are loaded into the program, they will be viewable in the main window. You can switch between expression data files using the data tree on the left side of the main window.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
