@@ -6,7 +6,7 @@ How to Use the Application
 Update Annotations
 ------------------
 
-\[A video tutorial demonstrating how to update annotations can be found at this link.\] (https://www.youtube.com/watch?v=JgmLz1kq1cg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=2)
+[A video tutorial demonstrating how to update annotations can be found at this link.](https://www.youtube.com/watch?v=JgmLz1kq1cg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=2)
 
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. Click `File > Update Annotations` to select annotations to be updated.
 
@@ -23,7 +23,7 @@ Import Dose-Response Data
 
 [A video tutorial demonstrating how to import data into BMD Express 2 can be found at this link.](https://www.youtube.com/watch?v=wQE42xXm_WY&index=4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
 
-The first step in the workflow is to import log-transformed gene expression data from a tab-delimited plain text file. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. An optional header row may also be included. [Example datafiles are provided in the BMDExpress 2 installation folder](#example-dataset).
+The first step in the workflow is to import log-transformed gene expression data from a tab-delimited plain text file. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. An optional header row may also be included. [Example data files are provided in the BMDExpress 2 installation folder](#example-dataset).
 
 Click `File > Import Expression Data`.
 
