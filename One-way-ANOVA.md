@@ -1,0 +1,88 @@
+One-way ANOVA
+-------------
+
+[A video tutorial demonstrating how to setup a One-way ANOVA in more detail can be found at this link.](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+
+Filter to remove probes lacking statistically significant dose dependent expression change.
+
+The number of probe sets contained within a given microarray is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons is provided.
+
+Choose data set(s) from the Data Tree. You can select multiple expression data sets by using `Shift + Left Click` and `Ctrl + Left Click`. After you have chosen the data set(s) to be run, select `Tools > One-way ANOVA`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-anova.png)
+
+Configure ANOVA options, and click `Start`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
+
+### One Way ANOVA Options
+
+-   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can type in any value.
+-   **Multiple Testing Correction:** False discovery rate correction.[3]
+-   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+#### Fold Change Parameters
+
+-   **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
+-   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set.
+-   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
+
+### One-Way ANOVA Results
+
+[A video tutorial describing One-way ANOVA results in more detail can be found at this link.](https://www.youtube.com/watch?v=ngyy7sx53NI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=11)
+
+Results are tabulated in the results table. Output consists of:
+
+-   **Probe ID:** Unique identifier for the probe/probe set in the row.
+-   **Genes:** List of genes included in unique probe/probe set.
+-   **Gene Symbols:** Gene symbols included in probe/probe set.
+-   **Df1:**
+-   **Df2:**
+-   **F-Value:**
+-   **P-Value:**
+-   **Adjusted P-Value:**
+-   **Max Fold Change Value:** Maximum value for all fold change dose levels.
+-   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
+
+At the top of the main panel, there is a set of [toggles](#toggles) that control various aspects of the ANOVA analysis results view.
+
+### One-way ANOVA Visualizations
+
+The default visualizations are:
+
+-   Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value*
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-adjusted-p-value.png)
+-   Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value*
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/mfc--log10-unadjusted-p-value.png)
+
+There are more visualizations available after clicking on `Select Graph View` dropdown list:
+
+-   **Unadjusted P-Value Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/unadjusted-p-value-histogram.png)
+-   **Adjusted P-Value Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/adjusted-p-value-histogram.png)
+-   **Best Fold Change Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-histogram.png)
+-   **Best Fold Change (Unsigned) Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/anova-charts/max-fold-change-unsigned-histogram.png)
+
+### One-way ANOVA Filters
+
+These parameters are changed via the [filter panel](#filters). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](#toggles) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
+
+-   **Adjusted P-Value:**
+-   **F-Value:**
+-   **Gene ID:** Filter by gene ID.
+-   **Gene Symbol:** Filter by gene symbol.
+-   **Max Fold Change:** Filter by max fold change value.
+-   **Max Fold Change Unsigned:**
+-   **Probe ID:** Filter by probe/probe set ID.
+-   **Unadjusted P-Value:**
