@@ -6,9 +6,9 @@ BMDExpress 2 is a desktop application that enables analysis of dose-response dat
 Basic Workflow
 --------------
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/workflow.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/workflow.png)
 
-A video tutorial that covers the entire workflow \[can be found at this link\] (https://www.youtube.com/watch?v=8v2MCR5FTs4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=1).
+A video tutorial that covers the entire workflow [can be found at this link](https://www.youtube.com/watch?v=8v2MCR5FTs4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=1).
 
 [Gene expression data is first imported into BMDExpress 2.](#import-data) The data must be correctly formatted and in an appropriate format. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported.
 
