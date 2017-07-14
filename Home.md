@@ -20,7 +20,7 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 -   Linear
 -   Polynomial 2-4
 -   Hill[1]
--   Exponential
+-   Exponential 2-5
 
 The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](#bmd-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) comparison among the best nested model, Hill model and the power model, or a completely AIC-based selection process.
 
