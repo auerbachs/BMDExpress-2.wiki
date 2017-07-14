@@ -1,0 +1,180 @@
+Benchmark Dose Analysis
+-----------------------
+
+Benchmark dose analysis consists of fitting dose-response data to a collection of statistical models followed by choosing the model that best describes the data while having the least amount of complexity. To perform BMD computations, select complete or filtered data set(s) from the *Data Tree*, and click `Tools > Benchmark Dose Analysis`.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-bmd.png)
+
+### Benchmark Dose Data Options
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-bmd.png)
+
+#### Continuous Models
+
+Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models is automatically determined by the unique number of doses comprising the dose-response data. However, any single model or combination of models may be chosen.
+
+#### Parameters
+
+Fitting to the statistical models is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. The data are fit to the polynomial models with adverse direction set to both 1 (up) and -1 (down) separately and the output with lower BMD is selected. The requirement to run each model twice is due to limitations in the BMDS libraries used to do the curve fitting.
+
+Unless stipulated, the BMDS libraries will automatically choose the adverse direction based on the direction of the response at the highest dose. For genes that demonstrate non-monotonic behavior, any significant change at the lower doses would be ignored in favor of the adverse direction at the highest dose. For the linear and power models, the adverse direction is set to automatic. Other parameters that are not selectable are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), and smooth option (set to 0).
+
+-   **Maximum Iterations:** A convergence criterion for the model.
+-   **Confidence Level:** The statistical lower confidence limit applied to the BMD estimated by the model. The resultant lower bound on the BMD is the benchmark dose lower confidence limit (BMDL). The parameter “Restrict Power” is only applied to Power model. It allows user to restrict the power parameter to be &gt;= 1. The default setting is no restriction.
+-   **Constant Variance:**
+-   **BMR Factor:** Also called the benchmark response or critical effect size in some publications, the number of standard deviations at which the BMD is defined. The recommended default is 1.349, but several alternatives are available. To derive this value, a normal distribution was assumed for control animals, and it was assumed, *a priori*, that an “adverse” level of response could occur in either tail, with a 1% change of that occurring in the absence of exposure (0.5% in each tail). A BMR of 1.349 is the value required to shift the mean response of the control distribution such that the treated distribution contains 11% in a single tail, i.e., a 10% increase over the assumed background rate of response. Using 10% as the value for the shift in the tail area of the distribution is common practice in BMD analysis.
+
+#### Model Selection
+
+-   **Best Poly Model Test**
+    -   *Nested Chi Square:* A nested likelihood ratio test is used to select among the linear and polynomial (2° polynomial, 3° polynomial, etc.) models followed by an Akaike information criterion (AIC) comparison (i.e., the model with the lowest AIC is selected) among the best nested model, the Hill model and the power model.
+    -   *Lowest AIC:* A completely AIC-based selection process is performed.
+-   ***P*-Value Cutoff:**
+
+-   **Flag Hill Model with ‘k’ Parameter &lt; :** If the Hill model is selected as one of the models to fit the data, flag a Hill model if its ‘k’ parameter is smaller than the lowest positive dose, or a fraction (1/2, or 1/3) of the lowest positive dose. This option is included since the Hill model can provide unrealistic BMD and BMDL values for certain dose response curves even when it provides the lowest AIC value. For flagged Hill models, there are multiple options when selecting the best model:
+    -   *Include Flagged Hill Models (default):* There is no additional condition applied when selecting the best model.
+    -   *Exclude Flagged Hill from Best Models:* The flagged Hill model will not be considered when selecting the best model.
+    -   *Exclude All Hill from Best Models*: All Hill models, either flagged or not, will not be considered when selecting the best model.
+    -   *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based a defined fraction of the minimum BMD.
+    -   *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05.
+
+#### Multiple Threads
+
+-   **Number of threads:** This option allows the user to perform more than one model fit computation at the same time by utilizing the parallel processing capability of the CPU. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies.
+    -   *N.B. increasing processor utilization by BMD Express will hinder interactive responsiveness.*
+
+After selecting and checking the appropriate data, models, parameters and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, as well as your computer’s performance characteristics.
+
+### Benchmark Dose Results
+
+[A video tutorial that goes into Benchmark Dose Analysis results can be found at this link.](https://www.youtube.com/watch?v=aCrx5_xfAoc&index=10&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-bmd-results.png)
+
+Results are displayed in the bottom half of the window in tabular format.
+
+-   **Probe ID:** Unique identifier for probe/probe set ID.
+-   **Genes:** All genes included in probe/probe set.
+-   **Gene Symbols:** Gene symbols included in probe/probe set.
+
+For each model that is selected in the [options](#bmd-options), there will also be a corresponding column for:
+
+-   **BMD:**
+-   **BMDL:**
+-   **BMDU:**
+-   **fitPValue:**
+-   **fitLogLikelihood:**
+-   **AIC:**
+-   **adverseDirection:**
+-   **BMD/BMDL:**
+-   **Flagged:**
+
+#### Curve Viewer
+
+Each probeset ID is a hyperlink to a separate window that displays a plot of the corresponding dose response behavior and model fit curves.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve.png)
+
+The curve that is show initially is the one that was chosen with the best fit [as described in the introduction](#basic-workflow), but you can view the fit of other models by using the *Model Name* dropdown menu.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-model.png)
+
+The *Mean & Standard Deviation* checkbox changes the points in the curve to reflect the mean and standard deviation of each dose.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-mean-sd.png)
+
+You can also change the scale of the axis using the *Logarithmic Dose Axis* checkbox.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-log.png)
+
+You can switch between different probes/probe sets inside of the individual curve viewer using the *ID* dropdown, however it is usually faster to close the popup and double-click on a different probe/probe set in the results table.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-id.png)
+
+All properties of the curve can be altered in the *Properties Menu*.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-properties.png)
+
+Inside the properties menu for the plot, there are a variety of parameters that can be changed to alter the appearance of the plot.
+
+-   **Title**
+    -   Show Title
+    -   Title Text
+    -   Font
+    -   Color
+-   **Plot**
+    -   Domain & Range Axis
+        -   Label
+        -   Font
+        -   Paint
+    -   Other
+        -   Ticks
+            -   Show tick labels
+            -   Tick label font
+            -   Show tick marks
+        -   Range
+            -   Auto-adjust range
+            -   Minimum range value
+            -   Maximum range value -TickUnit
+            -   Auto-selection of TickUnit
+            -   Tickunit Value
+    -   Appearance
+        -   Outline Stroke
+        -   Outline Paint
+        -   Background Paint
+        -   Orientation
+-   **Other**
+    -   Draw anti-aliased
+    -   Background paint
+    -   Series Paint
+    -   Series Stroke
+    -   Series Outline Paint
+    -   Series Outline Stroke
+
+Finally, you can open a *Print* dialog and save the image to a .PDF. Support for exporting images will be added in a future release. You can also screenshot any curves you would like to save at the moment.
+
+### Benchmark Dose Visualizations
+
+The default visualizations are:
+
+-   **BMDS Model Counts**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/bmds-model-counts.png)
+-   **Best BMD Vs. Best BMDL**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmd-best-bmdl.png)
+-   **Best BMD Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmd-histogram.png)
+
+There are more visualizations available after clicking on `Select Graph View` dropdown list:
+
+-   **BMDL Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdl-histogram.png)
+-   **BMDU Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdu-histogram.png)
+-   **Fit P-Value Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-p-value-histogram.png)
+-   **Log Likelihood Histogram**
+
+    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-log-likelihood-histogram.png)
+
+### Benchmark Dose Analysis Filters
+
+These parameters are changed via the [filter panel](#filters). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](#toggles) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
+
+-   **Best BMD:**
+-   **Best BMD/BMDL:**
+-   **Best BMDL:**
+-   **Best BMDU:**
+-   **Best BMDU/BMD:**
+-   **Best BMDU/BMDL:**
+-   **Best Fit Log-Likelihood:**
+-   **Best Fit *P*-Value:**
+-   **Gene ID:** Filter by gene IDs.
+-   **Gene Symbols:** Filter by gene symbols.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-bmd-results-filters-added.png)
