@@ -59,15 +59,16 @@ Results are displayed in the bottom half of the window in tabular format.
 
 For each model that is selected in the [options](#benchmark-dose-data-options), there will also be a corresponding column for:
 
--   **BMD:**
--   **BMDL:**
--   **BMDU:**
--   **fitPValue:**
--   **fitLogLikelihood:**
--   **AIC:**
--   **adverseDirection:**
--   **BMD/BMDL:**
--   **Flagged:**
+-   **BMD:** Benchmark dose
+-   **BMDL:** Lower bound of the 95% confidence interval of the benchmark dose
+-   **BMDU:** Upper bound of the 95% confidence interval of the benchmark dose
+-   **fitPValue:** Global goodness of fit measure. Small p-values indicate that the model is poor fit to the data
+-   **fitLogLikelihood:** Goodness of fit measure. Large fitLogLikelihood indicates a good fit to the data
+-   **AIC:** Akaike's Information Criterion. Given a set of dose-response models for a probe set/gene the AIC estimates the quality of each model relative to the other models. In most cases with BMDExpress the model with the lowest AIC is selected as the "best model"
+-   **adverseDirection:** Direction of the dose-response (i.e., up- or down-regulation) as identified by the software
+-   **BMD/BMDL:** Ratio of the BMD to the BMDL for gene/probe set
+-   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected the BMD analysis set up. "0" indicates the Hill model was not flagged
+- For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
 #### Curve Viewer
 
@@ -166,14 +167,14 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
--   **Best BMD:**
--   **Best BMD/BMDL:**
--   **Best BMDL:**
--   **Best BMDU:**
--   **Best BMDU/BMD:**
--   **Best BMDU/BMDL:**
--   **Best Fit Log-Likelihood:**
--   **Best Fit *P*-Value:**
+-   **Best BMD:** Filter by best BMD
+-   **Best BMD/BMDL:** Filter by BMD/BMDL ratio
+-   **Best BMDL:** Filter by best BMDL
+-   **Best BMDU:** Filter by best BMDU
+-   **Best BMDU/BMD:** Filter by BMDU/BMD ratio
+-   **Best BMDU/BMDL:** Filter by BMDU/BMDL ratio
+-   **Best Fit Log-Likelihood:** Filter by Log-Likelihood
+-   **Best Fit *P*-Value:** Filter by fit p-value
 -   **Gene ID:** Filter by gene IDs.
 -   **Gene Symbols:** Filter by gene symbols.
 
