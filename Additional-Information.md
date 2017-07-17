@@ -3,7 +3,7 @@ Example Dataset
 
 A small example dataset of 115 probe sets is automatically installed with the program. Using the default installation path, the dataset can be found in C:\\BMDExpress V1.4\\data\\Example Expression Dataset.txt The example dataset contains one row of column headers that must be removed prior to analysis (see instructions on removing column headers).
 
-Microarrays Supported by BMDExpress
+Supported Microarrays
 ===================================
 
 <table>
