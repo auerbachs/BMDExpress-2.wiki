@@ -15,7 +15,7 @@ The benchmark dose (BMD) values are used as input for defined category analysis.
 -   Signaling Pathway
     -   [Reactome](http://www.reactome.org/)
 -   Defined category
-    -   [User defined](#defined-category)
+    -   [User defined](#defined-category-analysis)
 
 Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower confidence limits (BMDL) for the genes in each category are calculated.
 
@@ -41,7 +41,7 @@ Choose the desired BMD result set(s) from the Data Tree, and select either:
 
         ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-signaling.png)
 
-    -   **Defined Categories:** [User defined categories](#defined-category).
+    -   **Defined Categories:** [User defined categories](#defined-category-analysis).
 
         ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-defined-category.png)
 
@@ -93,7 +93,7 @@ The first few columns differ slightly based on the type of functional classifica
 
 All other columns listed should be the same for all types of functional classification.
 
--   **All Genes (Expession Data):** Total number of genes on the selected array that have been assigned to the category/pathway.
+-   **All Genes (Expression Data):** Total number of genes on the selected array that have been assigned to the category/pathway.
 -   **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
 -   **Input Genes:** Total number of genes that passed ANOVA and BMD analyses that were assigned to the category and included in Functional Classification analysis.
 -   **Genes with BMD &lt;= Highest Dose:** Genes that have BMD values &lt; highest dose.
@@ -104,12 +104,12 @@ All other columns listed should be the same for all types of functional classifi
 -   **Genes with BMDU/BMDL &lt;=:** Removes genes with BMDU/BMDL ratios &lt; than the designated value the set up.
 -   **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Genes with BMD values &gt; N-fold below the lowest positive dose.
 
--   **Genes that Passed All Filters:** Total number of genes that passed all [filters](#filters) if they are are applied.
+-   **Genes that Passed All Filters:** Total number of genes that passed all [filters](Overview-of-the-Main-View#filters-panel) if they are are applied.
 -   **Fisher’s Exact Left P-Value:**
 -   **Fisher’s Exact Right P-Value:**
--   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer Exact Two-Tailed test.
+-   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact Two-Tailed test.
 
-    \[The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is nicely described here](http://mathworld.wolfram.com/FishersExactTest.html).
+    The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is nicely described here](http://mathworld.wolfram.com/FishersExactTest.html).
 
     |                 | **\# genes related to Category Term** | **\# genes not related to Category Term** |
     |-----------------|---------------------------------------|-------------------------------------------|
@@ -153,12 +153,12 @@ All other columns listed should be the same for all types of functional classifi
 -   **10th Percentile Index:** This is the Nth gene number that represents the 10th percentile for all the genes in the category. The value is zero-based and a 0.5 value means that it falls between two values.
 -   **BMD at 10th Percentile of Total Genes:** The benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). For example, if there were 100 total genes in the GO category and 15 of the 100 genes were run in the Benchmark Dose Analyses, the 15 genes would be rank ordered by their BMDs and the BMD for the 10th gene would be selected.
 -   **BMD List:** List of BMD values for genes in the set.
--   **BMDL List:** List of BMD vaues for genes in the set.
+-   **BMDL List:** List of BMD values for genes in the set.
 -   **BMDU List:** List of BMDU values for genes in the set.
 -   **Probes with Adverse Direction Up:** The number of probe sets or probes in the GO category for which the final adverse direction was in the up (i.e., increased) direction.
 -   **Probes with Adverse Direction Down:** The number of probe sets or probes in the GO category for which the final adverse direction was in the down (i.e., decreased) direction.
 -   **Genes with Adverse Direction Up:** Number of genes in a set that exhibit adverse direction up.
--   **Genes Up List:** Genes (Entrez Gene IDs) with an *up* adverse dircetion.
+-   **Genes Up List:** Genes (Entrez Gene IDs) with an *up* adverse direction.
 -   **Genes Up Probes List:** Probes/probe sets with an *up* adverse direction.
 -   **Genes Up BMD Mean:** BMD means for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
 -   **Genes Up BMD Median:** BMD medians for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
@@ -176,7 +176,7 @@ All other columns listed should be the same for all types of functional classifi
 -   **Genes Down List:** Genes (Entrez Gene IDs) with a *down* adverse direction.
 -   **Genes Down Probes List:** Probes/probe sets with a *down* adverse direction.
 -   **Genes Down BMD Mean:** BMD means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
--   **Genes Down BMD Median:** BMD meidans for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
+-   **Genes Down BMD Median:** BMD medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
 -   **Genes Down SD:** Standard deviations for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
 -   **Genes Down BMDL Mean:** BMDL Means for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
 -   **Genes Down BMDL Median:** BMDL Medians for genes with *down* adverse direction. List corresponds with the *Genes Down List*.
@@ -271,7 +271,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 ### Functional Classification Filters
 
-These parameters are changed via the [filter panel](#filters). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](#toggles) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
+These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
 
 -   **All Gene Count:**
 -   **BMD 10th Percentile:**
