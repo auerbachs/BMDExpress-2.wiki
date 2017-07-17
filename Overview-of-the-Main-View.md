@@ -128,6 +128,6 @@ Depending on your screen size, you may need to adjust some of the panels and/or 
 
 Charts may also be double-clicked in order to view them in their own popup window.
 
-**In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all nodes" to visual all data points**
+**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all graph nodes" to visual all data points**
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
