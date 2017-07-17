@@ -16,18 +16,18 @@
     - [Results Table](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#results-table)
     - [Charts](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#charts)
 * [[How to Use the Application]]
-    - [Update Annotations](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/_edit#update-annotations)
-    - [Import Dose-Response Data](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/_edit#import-dose-response-data)
+    - [Update Annotations](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#update-annotations)
+    - [Import Dose-Response Data](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#import-dose-response-data)
 * [[One way ANOVA]]
-    - [One-way ANOVA Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/_edit#one-way-anova-options)
-    - [One-way ANOVA Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/_edit#one-way-anova-results)
-    - [One-way ANOVA Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/_edit#one-way-anova-visualizations)
-    - [One-way ANOVA Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/_edit#one-way-anova-filters)
+    - [One-way ANOVA Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/#one-way-anova-options)
+    - [One-way ANOVA Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/#one-way-anova-results)
+    - [One-way ANOVA Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/#one-way-anova-visualizations)
+    - [One-way ANOVA Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/One-way-ANOVA/#one-way-anova-filters)
 * [[Benchmark Dose Analysis]]
-    - [Benchmark Dose Data Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/_edit#benchmark-dose-data-options)
-    - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/_edit#benchmark-dose-results)
-    - [Benchmark Dose Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/_edit#benchmark-dose-visualizations)
-    - [Benchmark Dose Analysis Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/_edit#benchmark-dose-analysis-filters)
+    - [Benchmark Dose Data Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
+    - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
+    - [Benchmark Dose Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
+    - [Benchmark Dose Analysis Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-analysis-filters)
 * [[Functional Classifications]]
     - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
     - [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
@@ -36,5 +36,5 @@
     - [Functional Classification Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-filters)
 * [[Additional Information]]
     - [Example Dataset](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information#example-dataset)
-    - [Supported Microarrays](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/_edit#supported-microarrays)
-    - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/_edit#incorporated-softwaredatabases)
+    - [Supported Microarrays](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#supported-microarrays)
+    - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#incorporated-softwaredatabases)
