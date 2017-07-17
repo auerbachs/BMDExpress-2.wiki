@@ -1,6 +1,3 @@
-How to Use the Application
-==========================
-
 > **Note:** The following screenshots were taken in Microsoft Windows, however the process should be similar in any operating system.
 
 Update Annotations
