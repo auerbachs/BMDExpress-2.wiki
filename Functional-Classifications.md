@@ -199,6 +199,8 @@ All other columns listed should be the same for all types of functional classifi
 
 The default visualizations are:
 
+**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all graph nodes" to visual all data points.**
+
 -   **BMD Median Accumulation Plot:** A data point represents the number of probes that have BMD &lt;= to the corresponding value on the horizontal axis.
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-accumulation-plot.png)
