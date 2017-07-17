@@ -14,7 +14,7 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 
 [Gene expression dose-response data is then (optionally) processed](One-way-ANOVA) using one-way analysis of variance (ANOVA) and a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
 
-[Dose response data is then fit to one or more parameterized models](#bmd-analysis):
+[Dose response data is then fit to one or more parameterized models](Benchmark-Dose-Analysis):
 
 -   Power
 -   Linear
@@ -22,13 +22,13 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 -   Hill[1]
 -   Exponential 2-5
 
-The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](#bmd-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) comparison among the best nested model, Hill model and the power model, or a completely AIC-based selection process.
+The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) comparison among the best nested model, Hill model and the power model, or a completely AIC-based selection process.
 
-Once the best model is identified, [probe/probeset identifiers are mapped onto unique genes](#functional-classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway \[e.g., [Reactome](http://www.reactome.org/)\], or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
+Once the best model is identified, [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
 Unlike previous releases of BMD Express, BMD Express 2 is configured to permit batchwise computation of multiple data sets at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations, depending on host operating system.
 
-[Results can then be exported](#exporting-analyses) for further analysis in other software packages.
+[Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
 Project files from BMDExpress 2 are saved in `.bm2` format.
 
