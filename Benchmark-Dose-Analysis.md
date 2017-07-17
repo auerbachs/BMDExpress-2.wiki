@@ -57,7 +57,7 @@ Results are displayed in the bottom half of the window in tabular format.
 -   **Genes:** All genes included in probe/probe set.
 -   **Gene Symbols:** Gene symbols included in probe/probe set.
 
-For each model that is selected in the [options](#bmd-options), there will also be a corresponding column for:
+For each model that is selected in the [options](#benchmark-dose-data-options), there will also be a corresponding column for:
 
 -   **BMD:**
 -   **BMDL:**
@@ -75,7 +75,7 @@ Each probeset ID is a hyperlink to a separate window that displays a plot of the
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve.png)
 
-The curve that is show initially is the one that was chosen with the best fit [as described in the introduction](#basic-workflow), but you can view the fit of other models by using the *Model Name* dropdown menu.
+The curve that is show initially is the one that was chosen with the best fit [as described in the introduction](wiki#basic-workflow), but you can view the fit of other models by using the *Model Name* dropdown menu.
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-model.png)
 
@@ -164,7 +164,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 ### Benchmark Dose Analysis Filters
 
-These parameters are changed via the [filter panel](#filters). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](#toggles) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
+These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
 -   **Best BMD:**
 -   **Best BMD/BMDL:**
