@@ -1,7 +1,7 @@
 Example Dataset
 ===============
 
-A small example dataset of 115 probe sets is automatically installed with the program. Using the default installation path, the dataset can be found in C:\\BMDExpress V1.4\\data\\Example Expression Dataset.txt The example dataset contains one row of column headers that must be removed prior to analysis (see instructions on removing column headers).
+A small example dataset of 115 probe sets is automatically installed with the program. Using the default installation path, the dataset can be found in `INSERT EXAMPLE DATASET LOCATION`.
 
 Supported Microarrays
 ===================================
@@ -302,7 +302,7 @@ Incorporated Software/Databases
 
 -   [JFreeChart](http://www.jfree.org/jfreechart/). [LGPL license](http://www.gnu.org/licenses/lgpl.html).
     -   JFreeChart Copyright © 2000-2009 by Object Refinery Limited and Contributors.
--   [Reactome Pathway Database](http://www.reactome.org/). \[Creative Common Attribution 4.0 Internationl License\] (http://www.reactome.org/pages/about/license-agreement/).
+-   [Reactome Pathway Database](http://www.reactome.org/). \[Creative Common Attribution 4.0 International License\] (http://www.reactome.org/pages/about/license-agreement/).
 -   [Gene Ontology](http://www.geneontology.org/). \[Creative Commons Attribution 4.0 Unported License\] (http://www.geneontology.org/page/use-and-license).
 
 [1] Fitting of data to the statistical models is performed using source code provided by the U.S. Environmental Protection Agency’s Benchmark Dose Software (BMDS). For more information about the EPA’s BMDS, go to the EPA’s web site.
