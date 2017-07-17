@@ -1,6 +1,3 @@
-Overview of the Main View
-=========================
-
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
 Once data has been analyzed either via [One-way ANOVA](One-way-ANOVA), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the layout of the main viewing window will change when an analysis is selected from any of those sections in the *Data Tree*.
