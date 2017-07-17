@@ -47,7 +47,7 @@ At the top of the main panel, there is a set of [toggles](Overview-of-the-Main-V
 
 ### One-way ANOVA Visualizations
 
-**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all graph nodes" to visual all data points**
+**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all graph nodes" to visual all data points.**
 
 The default visualizations are:
 
