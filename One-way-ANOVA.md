@@ -1,6 +1,3 @@
-One-way ANOVA
--------------
-
 [A video tutorial demonstrating how to setup a One-way ANOVA in more detail can be found at this link.](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
 
 Filter to remove probes lacking statistically significant dose dependent expression change.
@@ -15,7 +12,7 @@ Configure ANOVA options, and click `Start`.
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
-### One Way ANOVA Options
+### One-Way ANOVA Options
 
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can type in any value.
 -   **Multiple Testing Correction:** False discovery rate correction.[3]
@@ -27,7 +24,7 @@ Configure ANOVA options, and click `Start`.
 -   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set.
 -   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
-### One-Way ANOVA Results
+### One-way ANOVA Results
 
 [A video tutorial describing One-way ANOVA results in more detail can be found at this link.](https://www.youtube.com/watch?v=ngyy7sx53NI&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=11)
 
