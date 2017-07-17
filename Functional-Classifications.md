@@ -209,7 +209,7 @@ The default visualizations are:
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
 
--   **BMD Median Vs. BMDL Median:** Again… what is the slider doing?
+-   **BMD Median Vs. BMDL Median:** 
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs-bmdl-median.png)
 
