@@ -22,7 +22,7 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 -   Hill[1]
 -   Exponential 2-5
 
-The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) comparison among the best nested model, Hill model and the power model, or a completely AIC-based selection process.
+The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model.  Alternatively a completely AIC-based selection process can be used to compare all models. 
 
 Once the best model is identified, [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
