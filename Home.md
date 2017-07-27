@@ -30,7 +30,7 @@ Unlike previous releases of BMD Express, BMD Express 2 is configured to permit b
 
 [Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
-Project files from BMDExpress 2 are saved in `.bm2` format.
+Project files from BMDExpress 2 are saved in `.bm2` format. However, .bmd project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. 
 
 Tutorial Videos
 ---------------
