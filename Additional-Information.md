@@ -304,6 +304,7 @@ Incorporated Software/Databases
     -   JFreeChart Copyright © 2000-2009 by Object Refinery Limited and Contributors.
 -   [Reactome Pathway Database](http://www.reactome.org/). \[Creative Common Attribution 4.0 International License\] (http://www.reactome.org/pages/about/license-agreement/).
 -   [Gene Ontology](http://www.geneontology.org/). \[Creative Commons Attribution 4.0 Unported License\] (http://www.geneontology.org/page/use-and-license).
+-   [DONLP2 optimizer](http://www.mathematik.tu-darmstadt.de/fbereiche/numerik/staff/spellucci/DONLP2/) - DONLP2 and DONLP2_INTV_DYN -- Copyright by P. Spellucci. DONLP2 is restricted to non-commercial use by the author's copyright.
 
 [1] Fitting of data to the statistical models is performed using source code provided by the U.S. Environmental Protection Agency’s Benchmark Dose Software (BMDS). For more information about the EPA’s BMDS, go to the EPA’s web site.
 
