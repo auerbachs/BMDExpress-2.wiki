@@ -14,7 +14,7 @@ Benchmark dose analysis consists of fitting dose-response data to a collection o
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models is automatically determined by the unique number of doses comprising the dose-response data. However, any single model or combination of models may be chosen.
 
 Model Equations for continuous models implemented in BMDExpress 2.0.
-Equations for the models are taken from the [BMDS User Manual] (https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
+Equations for the models are taken from the [BMDS User Manual](https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
 
 * **Polynomial model:**
 μ(dose)=β_0+β_(1 )  dose+ β_(2 )  〖dose〗^2+ ⋯  + β_(n )  〖dose〗^n 
