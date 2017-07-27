@@ -30,15 +30,14 @@ where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0.
 Hill model:
 μ(dose)=γ+  (v 〖dose〗^n)/(k^n+ 〖dose〗^n )
 
-Exponential models:*
+Exponential 2*:   μ(dose)=a*exp⁡(sign* b*dose) 
 
-Exponential 2:   μ(dose)=a*exp⁡(sign* b*dose) 
-
-Exponential 3:   μ(dose)=a*exp⁡(sign* (b*dose)^d)
+Exponential 3*:   μ(dose)=a*exp⁡(sign* (b*dose)^d)
 
 Exponential 4:   μ(dose)=a*(c-(c-1)*exp⁡(-1* b*dose))
 
 Exponential 5:   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
+
 *For the first two exponential models, ‘sign’ is the adverse direction
 
 #### Parameters
