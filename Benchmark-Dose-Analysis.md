@@ -14,23 +14,32 @@ Benchmark dose analysis consists of fitting dose-response data to a collection o
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models is automatically determined by the unique number of doses comprising the dose-response data. However, any single model or combination of models may be chosen.
 
 Model Equations for continuous models implemented in BMDExpress 2.0
-Equations for the models are taken from the BMDS User Manual (https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
+Equations for the models are taken from the [BMDS User Manual] (https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
+
 Polynomial model
 μ(dose)=β_0+β_(1 )  dose+ β_(2 )  〖dose〗^2+ ⋯  + β_(n )  〖dose〗^n 
 where n is the degree of the polynomial.
+
 Linear model
 The linear model is a special case of the polynomial model with n fixed at 1.
+
 Power model
 μ(dose)=γ+ β_   〖dose〗^δ
 where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0. 
+
 Hill model
 μ(dose)=γ+  (v 〖dose〗^n)/(k^n+ 〖dose〗^n )
 Exponential model*
+
 There are four exponential models:
-μ(dose)=a*exp⁡(sign* b*dose) 
-μ(dose)=a*exp⁡(sign* (b*dose)^d)
-μ(dose)=a*(c-(c-1)*exp⁡(-1* b*dose))
-μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
+
+Exponential 2:   μ(dose)=a*exp⁡(sign* b*dose) 
+
+Exponential 3:   μ(dose)=a*exp⁡(sign* (b*dose)^d)
+
+Exponential 4:   μ(dose)=a*(c-(c-1)*exp⁡(-1* b*dose))
+
+Exponential 5:   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
 *For the first two exponential models, ‘sign’ is the adverse direction
 
 #### Parameters
