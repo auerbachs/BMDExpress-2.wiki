@@ -16,23 +16,21 @@ Choose model(s) for curve fitting. Some of the models will be selected by defaul
 Model Equations for continuous models implemented in BMDExpress 2.0.
 Equations for the models are taken from the [BMDS User Manual] (https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
 
-Polynomial model
+Polynomial model:
 μ(dose)=β_0+β_(1 )  dose+ β_(2 )  〖dose〗^2+ ⋯  + β_(n )  〖dose〗^n 
 where n is the degree of the polynomial.
 
-Linear model
+Linear model:
 The linear model is a special case of the polynomial model with n fixed at 1.
 
-Power model
+Power model:
 μ(dose)=γ+ β_   〖dose〗^δ
 where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0. 
 
-Hill model
+Hill model:
 μ(dose)=γ+  (v 〖dose〗^n)/(k^n+ 〖dose〗^n )
 
-Exponential model*
-
-There are four exponential models:
+Exponential models:*
 
 Exponential 2:   μ(dose)=a*exp⁡(sign* b*dose) 
 
