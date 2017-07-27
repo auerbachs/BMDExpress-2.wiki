@@ -26,6 +26,7 @@ The linear model is a special case of the polynomial model with n fixed at 1.
 
 **Power model:**
 μ(dose)=γ+ β_   〖dose〗^δ
+
 where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0. 
 
 **Hill model:**
