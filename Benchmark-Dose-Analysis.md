@@ -13,6 +13,26 @@ Benchmark dose analysis consists of fitting dose-response data to a collection o
 
 Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models is automatically determined by the unique number of doses comprising the dose-response data. However, any single model or combination of models may be chosen.
 
+Model Equations for continuous models implemented in BMDExpress 2.0
+Equations for the models are taken from the BMDS User Manual (https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
+Polynomial model
+μ(dose)=β_0+β_(1 )  dose+ β_(2 )  〖dose〗^2+ ⋯  + β_(n )  〖dose〗^n 
+where n is the degree of the polynomial.
+Linear model
+The linear model is a special case of the polynomial model with n fixed at 1.
+Power model
+μ(dose)=γ+ β_   〖dose〗^δ
+where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0. 
+Hill model
+μ(dose)=γ+  (v 〖dose〗^n)/(k^n+ 〖dose〗^n )
+Exponential model*
+There are four exponential models:
+μ(dose)=a*exp⁡(sign* b*dose) 
+μ(dose)=a*exp⁡(sign* (b*dose)^d)
+μ(dose)=a*(c-(c-1)*exp⁡(-1* b*dose))
+μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
+*For the first two exponential models, ‘sign’ is the adverse direction
+
 #### Parameters
 
 Fitting to the statistical models is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. The data are fit to the polynomial models with adverse direction set to both 1 (up) and -1 (down) separately and the output with lower BMD is selected. The requirement to run each model twice is due to limitations in the BMDS libraries used to do the curve fitting.
@@ -68,6 +88,7 @@ For each model that is selected in the [options](#benchmark-dose-data-options), 
 -   **adverseDirection:** Direction of the dose-response (i.e., up- or down-regulation) as identified by the software
 -   **BMD/BMDL:** Ratio of the BMD to the BMDL for gene/probe set
 -   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected the BMD analysis set up. "0" indicates the Hill model was not flagged
+- For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow user to the model equations.
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
 #### Curve Viewer
