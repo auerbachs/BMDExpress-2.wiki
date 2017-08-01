@@ -1,9 +1,4 @@
-Example Dataset
-===============
-
-A small example dataset of 115 probe sets is automatically installed with the program. Using the default installation path, the dataset can be found in `INSERT EXAMPLE DATASET LOCATION`.
-
-Supported Microarrays
+Supported Microarrays and Next Generation Sequencing Platforms
 ===================================
 
 <table>
