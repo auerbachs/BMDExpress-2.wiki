@@ -126,7 +126,9 @@ The available visualizations differ for each analysis type.
 
 Depending on your screen size, you may need to adjust some of the panels and/or use the vertical and horizontal scrollbars in the charts panel in order to see all of the available charts.
 
-Charts may also be double-clicked in order to view them in their own popup window.
+Charts may be enlarged by clicking on the arrow icon in the upper right of the chart.
+
+Some charts have adjustable features that are found under the sprocket icon in the upper right of the chart.
 
 **NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the radial button "Show all graph nodes" to visual all data points**
 
