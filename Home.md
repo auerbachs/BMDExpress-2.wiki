@@ -5,7 +5,7 @@ BMDExpress 2 is a desktop application that enables analysis of dose-response dat
 
 An example BMDExpress 2.0 expression data file can be found [here](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt).
 
-An example BMDExpress 2.0 project file (.bm2) can be found [here]. The file will need to unzipped before opening.
+An example BMDExpress 2.0 project file (.bm2) can be found [here](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20project%20BMD.bm2). The file will need to unzipped before opening.
 
 Basic Workflow
 --------------
