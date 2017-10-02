@@ -67,7 +67,7 @@ Unless stipulated, the BMDS libraries will automatically choose the adverse dire
     -   *Include Flagged Hill Models (default):* There is no additional condition applied when selecting the best model.
     -   *Exclude Flagged Hill from Best Models:* The flagged Hill model will not be considered when selecting the best model.
     -   *Exclude All Hill from Best Models*: All Hill models, either flagged or not, will not be considered when selecting the best model.
-    -   *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model.
+    -   *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5.
     -   *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05.
 
 #### Multiple Threads
