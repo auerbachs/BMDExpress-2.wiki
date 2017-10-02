@@ -61,7 +61,7 @@ Unless stipulated, the BMDS libraries will automatically choose the adverse dire
 -   **Best Poly Model Test**
     -   *Nested Chi Square:* A nested likelihood ratio test is used to select among the linear and polynomial (2° polynomial, 3° polynomial, etc.) models followed by an Akaike information criterion (AIC) comparison (i.e., the model with the lowest AIC is selected) among the best nested model, the Hill model and the power model.
     -   *Lowest AIC:* A completely AIC-based selection process is performed.
--   ***P*-Value Cutoff:**
+-   ***P*-Value Cutoff:** Statistical threshold for the Nested Chi Square test when selecting the best linear/poly model
 
 -   **Flag Hill Model with ‘k’ Parameter &lt; :** If the Hill model is selected as one of the models to fit the data, flag a Hill model if its ‘k’ parameter is smaller than the lowest positive dose, or a fraction (1/2, or 1/3) of the lowest positive dose. This option is included since the Hill model can provide unrealistic BMD and BMDL values for certain dose response curves even when it provides the lowest AIC value. For flagged Hill models, there are multiple options when selecting the best model:
     -   *Include Flagged Hill Models (default):* There is no additional condition applied when selecting the best model.
