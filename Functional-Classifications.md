@@ -46,7 +46,7 @@ Choose the desired BMD result set(s) from the Data Tree, and select either:
         ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-defined-category.png)
 
 -   **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets where the BMD is greater than the highest dose.
--   **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff.
+-   **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets/features where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff. A likelihood ratio test is used to test whether the dose-related changes in mean response are significantly different from the fitted model values. If the p-value is low, there is a significant difference and therefore the model does not adequately describe the data. On the other hand, a high p value (> 0.1) indicates that the model appears to be adequate to describe the data. 
 -   **Remove genes with BMD/BMDL &gt;:** Filter based on the degree of uncertainty in the BMD estimate.
 -   **Remove genes with BMD values &gt; N fold below the lowest positive dose:** Filter out unrealistically small BMDs.
 
