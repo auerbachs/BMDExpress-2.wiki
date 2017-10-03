@@ -33,11 +33,11 @@ Results are tabulated in the results table. Output consists of:
 -   **Probe ID:** Unique identifier for the probe/probe set in the row.
 -   **Genes:** List of genes included in unique probe/probe set.
 -   **Gene Symbols:** Gene symbols included in probe/probe set.
--   **Df1:**
--   **Df2:**
--   **F-Value:**
--   **P-Value:**
--   **Adjusted P-Value:**
+-   **Df1:** Between dose group degrees of freedom
+-   **Df2:** Within dose group degrees of freedom
+-   **F-Value:** F-value from the one-way ANOVA. An F-value is defined as the variation between sample means / variation within the samples.
+-   **P-Value:** Nominal P-value from the ANOVA
+-   **Adjusted P-Value:** P-value following Benjamini-Hochberg correction
 -   **Max Fold Change Value:** Maximum value for all fold change dose levels.
 -   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
 
@@ -77,11 +77,11 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
--   **Adjusted P-Value:**
--   **F-Value:**
+-   **Adjusted P-Value:** Filter by adjusted (Benjamini-Hochberg) P-value from the ANOVA
+-   **F-Value:** Filter by F-value
 -   **Gene ID:** Filter by gene ID.
 -   **Gene Symbol:** Filter by gene symbol.
 -   **Max Fold Change:** Filter by max fold change value.
--   **Max Fold Change Unsigned:**
+-   **Max Fold Change Unsigned:** Filter by max fold change unsigned value
 -   **Probe ID:** Filter by probe/probe set ID.
--   **Unadjusted P-Value:**
+-   **Unadjusted P-Value:** Filter by unadjusted P-value from the ANOVA
