@@ -45,7 +45,7 @@ Choose the desired BMD result set(s) from the Data Tree, and select either:
 
         ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-fc-defined-category.png)
 
--   **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose.Removing these probesets/features remove of model extrapolation and the subsequent effect of shifting gene sets potency estimates to high values.
+-   **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose. Removing these probesets/features removes BMDS that are based on extrapolation beyond the measured dose range.
 -   **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets/features where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff. A likelihood ratio test is used to test whether the dose-related changes in mean response are significantly different from the fitted model values. If the p-value is low, there is a significant difference and therefore the model does not adequately describe the data. On the other hand, a high p value (> 0.1) indicates that the model appears to be adequate to describe the data. 
 -   **Remove genes with BMD/BMDL &gt;*(default 20)*:** Filter based on the degree of uncertainty in the lower bound of the BMD estimate.
 -   **Remove genes with BMDU/BMD &gt;*(default 20)*:** Filter based on the degree of uncertainty in the upper bound of the BMD estimate .
@@ -54,7 +54,7 @@ Choose the desired BMD result set(s) from the Data Tree, and select either:
 
 #### Probeset to Gene Conversion
 
--   **Identify Conflicting Probesets:** Functional classification analyses are inherently gene-based while microarrays are based on probesets probes. Some genes may have two or more probesets or probes representing single gene. Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes associated with a specific gene may be conflicting. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
+-   **Identify Conflicting Probesets:** Functional classification analyses are inherently gene-based while microarrays are based on probesets or probes. Some genes may have two or more probesets or probes representing a single gene. Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes associated with a specific gene may be conflicting. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
 
 -   **Correlation cutoff for conflicting probesets:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
 
