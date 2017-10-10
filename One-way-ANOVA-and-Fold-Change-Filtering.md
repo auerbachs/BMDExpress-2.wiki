@@ -1,6 +1,6 @@
 [A video tutorial demonstrating how to setup a One-way ANOVA in more detail can be found at this link.](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
 
-The ANOVA filter can be used to remove probes lacking statistically significant dose dependent expression change.
+The ANOVA and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without performing ANOVA or fold change filtering. We recommend filtering to reduce noise and modeling run time.
 
 The number of probe sets contained within a given microarray is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons is provided.
 
@@ -21,7 +21,7 @@ Configure ANOVA options, and click `Start`.
 #### Fold Change Parameters
 
 -   **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
--   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set.
+-   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e* or no transformation are also available as options should they be appropriate to your data set. If your data is log transformed when it is loaded into BMDExpress then the "Log Transformation" box should be checked with the appropriate base selected.
 -   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
 ### One-way ANOVA Results
