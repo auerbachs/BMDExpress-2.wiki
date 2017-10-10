@@ -110,7 +110,7 @@ All other columns listed should be the same for all types of functional classifi
 -   **Fisher’s Exact Right-tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact test for increasing expression.
 -   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact Two-Tailed test.
 
-    The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is nicely described here](http://mathworld.wolfram.com/FishersExactTest.html).
+    The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is described here](http://mathworld.wolfram.com/FishersExactTest.html).
 
     |                 | **\# genes related to Category Term** | **\# genes not related to Category Term** |
     |-----------------|---------------------------------------|-------------------------------------------|
