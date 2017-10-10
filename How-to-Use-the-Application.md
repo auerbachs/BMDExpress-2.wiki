@@ -27,7 +27,7 @@ Import Dose-Response Data
 
 [A video tutorial demonstrating how to import data into BMD Express 2 can be found at this link.](https://www.youtube.com/watch?v=wQE42xXm_WY&index=4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
 
-The first step in the workflow is to import gene expression data from a tab-delimited plain text file. We recommend using log-transformed data although this is not necessary. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. Each other row contains the data for one probe/gene. An optional header row may also be included, in which case it must be the first row and the doses must be in the second row. You will be prompted when loading the data to indicate if the first row contains sample labels[Example data files are provided in the BMDExpress 2 installation folder](#example-dataset).+
+The first step in the workflow is to import gene expression data from a tab-delimited plain text file. We recommend using log-transformed data although this is not necessary. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. Each other row contains the data for one probe/gene. An optional header row may also be included, in which case it must be the first row and the doses must be in the second row. You will be prompted when loading the data to indicate if the first row contains sample labels. [Example data files are provided in the BMDExpress 2 installation folder](#example-dataset).+
 
 
 Click `File > Import Expression Data`.
