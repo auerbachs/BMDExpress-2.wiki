@@ -274,29 +274,4 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 ### Functional Classification Filters
 
-These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond to the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
-
--   **All Gene Count:**
--   **BMD 10th Percentile:**
--   **BMD 5th Percentile:**
--   All Variations of:
-    -   BMD/BMDL/BMDU
-    -   Mean/Median/Standard Deviation/Minimum
-    -   Up and Down directed
--   **Category Description:**
--   **Category ID:**
--   **Fisher’s Exact Left P-Value:**
--   **Fisher’s Exact Right P-Value:**
--   **Fisher’s Exact Two Tail:**
--   **GO Term Level:**
--   **Gene IDs:**
--   **Gene Symbols:**
--   **Genes that passed all filters:**
--   **Genes with BMD &lt;= Highest Dose:**
--   **Genes with BMD BMDL Ratio Below Value:**
--   **Genes with BMD pValue &gt;= N:**
--   **Genes with BMDU BMD Ratio Below Value:**
--   **Genes with BMDU BMDL Ratio Below Value:**
--   **Genes with N-Fold Below Low Positive Dose Value:**
--   **Input Genes:**
--   **Percentage:**
+These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond to the columns in the Functional Classification data table that is selected and filtering corresponds to values in these columns when values are entered into the boxes. Some of the commons ones that are used include Percentage (percentage that a gene set is populated by genes that pass all filters), Genes that pass all filters (number of genes that pass all filters in gene set) and Fischer Exact Two Tail (measure of statistical enrichment of the gene set).
