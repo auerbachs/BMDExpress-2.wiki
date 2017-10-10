@@ -13,13 +13,13 @@ Benchmark dose analysis consists of fitting dose-response data to a collection o
 
 #### Continuous Models
 
-Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models is automatically determined by the unique number of doses comprising the dose-response data. However, any single model or combination of models may be chosen.
+Choose model(s) for curve fitting. Some of the models will be selected by default. The number of polynomial models available is automatically determined by the unique number of doses comprising the dose-response data. Any single model or combination of models may be chosen.
 
 Model Equations for continuous models implemented in BMDExpress 2.0.
 Equations for the models are taken from the [BMDS User Manual](https://www.epa.gov/sites/production/files/2015-01/documents/benchmark_dose_guidance.pdf). In all equations, µ is the mean response predicted by the model.
 
 * **Polynomial model:**
-μ(dose)=β_0+β_(1 )  dose+ β_(2 )  〖dose〗^2+ ⋯  + β_(n )  〖dose〗^n 
+μ(dose)=β_0+β_(1 )  dose+ β_(2 )  dose^2+ ⋯  + β_(n )  dose^n 
 
 where n is the degree of the polynomial.
 
@@ -27,12 +27,12 @@ where n is the degree of the polynomial.
 The linear model is a special case of the polynomial model with n fixed at 1.
 
 * **Power model:**
-μ(dose)=γ+ β_   〖dose〗^δ
+μ(dose)=γ+ β  dose^δ
 
 where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0. 
 
 * **Hill model:**
-μ(dose)=γ+  (v 〖dose〗^n)/(k^n+ 〖dose〗^n )
+μ(dose)=γ+  (v dose^n)/(k^n+ dose^n )
 
 * **Exponential 2:**   μ(dose)=a*exp⁡(sign* b*dose) 
 
