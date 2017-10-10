@@ -1,7 +1,7 @@
 Introduction
 ============
 
-BMDExpress 2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides a stepwise workflow that combines benchmark dose (BMD) calculation with functional classification analyses based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are dose estimates at which various cellular processes are altered, based on an increase in response in expression levels compared to untreated controls. All the models contained in BMDExpress are versions of the models used in the [USEPA BMDS software](https://www.epa.gov/bmds). All models provided by the USEPA were incorporated into the software unmodified. For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
+BMDExpress 2 is a desktop application that enables analysis of dose-response data produced in differential gene expression experiments. It provides a stepwise workflow that combines benchmark dose (BMD) calculation with functional classification analyses based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which various cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All the models contained in BMDExpress are versions of the models used in the [USEPA BMDS software](https://www.epa.gov/bmds). All models provided by the USEPA were incorporated into the software unmodified. For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
 An example BMDExpress 2.0 expression data file can be found [here](https://github.com/auerbachs/BMDExpress-2.0/blob/master/Example%20Data%20File_Affymetrix%20Rat%20230%202.0.txt).
 
@@ -14,7 +14,7 @@ Basic Workflow
 
 A video tutorial that covers the entire workflow [can be found at this link](https://www.youtube.com/watch?v=8v2MCR5FTs4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=1).
 
-[Gene expression data is first imported into BMDExpress 2.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted and in an appropriate format. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported.
+[Gene expression data is first imported into BMDExpress 2.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported.
 
 [Gene expression dose-response data is then (optionally) processed](One-way-ANOVA) using one-way analysis of variance (ANOVA) and a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
 
