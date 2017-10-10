@@ -94,13 +94,13 @@ For each model that is selected in the [options](#benchmark-dose-data-options), 
 -   **BMD:** Benchmark dose
 -   **BMDL:** Lower bound of the 95% confidence interval of the benchmark dose
 -   **BMDU:** Upper bound of the 95% confidence interval of the benchmark dose
--   **fitPValue:** Global goodness of fit measure. Small p-values indicate that the model is poor fit to the data
+-   **fitPValue:** Global goodness of fit measure. Small p-values indicate that the model is a poor fit to the data
 -   **fitLogLikelihood:** Goodness of fit measure. Large fitLogLikelihood indicates a good fit to the data
--   **AIC:** Akaike's Information Criterion. Given a set of dose-response models for a probe set/gene the AIC estimates the quality of each model relative to the other models. In most cases with BMDExpress the model with the lowest AIC is selected as the "best model"
+-   **AIC:** Akaike Information Criterion. Given a set of dose-response models for a probe set/gene the AIC estimates the quality of each model relative to the other models. In most cases with BMDExpress the model with the lowest AIC is selected as the "best model"
 -   **adverseDirection:** Direction of the dose-response (i.e., up- or down-regulation) as identified by the software
 -   **BMD/BMDL:** Ratio of the BMD to the BMDL for gene/probe set
--   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected the BMD analysis set up. "0" indicates the Hill model was not flagged
-- For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow user to the model equations.
+-   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected in the BMD analysis set up. "0" indicates the Hill model was not flagged
+- For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
 #### Curve Viewer
@@ -109,7 +109,7 @@ Each probeset ID is a hyperlink to a separate window that displays a plot of the
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve.png)
 
-The curve that is show initially is the one that was chosen with the best fit [as described in the introduction](wiki#basic-workflow), but you can view the fit of other models by using the *Model Name* dropdown menu.
+The curve that is shown initially is the one  with the best fit [as described in the introduction](wiki#basic-workflow), but you can view the fit of other models by using the *Model Name* dropdown menu.
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-curve-model.png)
 
