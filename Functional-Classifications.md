@@ -100,9 +100,9 @@ All other columns listed should be the same for all types of functional classifi
 -   **Input Genes:** Total number of genes that passed ANOVA and BMD analyses that were assigned to the category and included in Functional Classification analysis.
 -   **Genes with BMD &lt;= Highest Dose:** Number of genes that have BMD values &lt; highest dose.
 -   **Genes with BMD p-Value &gt;=:** Number of genes with fit p-values&gt; the designated value in the set up.
--   **Genes with BMD/BMDL &lt;=:** Number of genes with BMD/BMDL ratios &gt; than the designated value in the set up.
--   **Genes with BMDU/BMD &lt;=:** Number of genes with BMDU/BMD ratios &lt; than the designated value the set up.
--   **Genes with BMDU/BMDL &lt;=:** Number of genes with BMDU/BMDL ratios &lt; than the designated value the set up.
+-   **Genes with BMD/BMDL &lt;=:** Number of genes with BMD/BMDL ratios &lt; than the designated value in the set up.
+-   **Genes with BMDU/BMD &lt;=:** Number of genes with BMDU/BMD ratios &lt; than the designated value in the set up.
+-   **Genes with BMDU/BMDL &lt;=:** Number of genes with BMDU/BMDL ratios &lt; than the designated value in the set up.
 -   **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Number of genes with BMD values &gt; N-fold below the lowest positive dose.
 
 -   **Genes that Passed All Filters:** Total number of genes that passed all [filters](Overview-of-the-Main-View#filters-panel) if they are are applied.
