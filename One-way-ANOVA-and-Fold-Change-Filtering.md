@@ -8,7 +8,7 @@ Choose data set(s) from the Data Tree. You can select multiple expression data s
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-anova.png)
 
-Configure ANOVA options, and click `Start`.
+Configure ANOVA and Fold Change options, and click `Start`.
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
