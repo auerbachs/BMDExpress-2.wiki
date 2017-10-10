@@ -18,7 +18,7 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 
 [Gene expression dose-response data is then (optionally) processed](One-way-ANOVA) using one-way analysis of variance (ANOVA) and a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
 
-[Dose response data is then fit to one or more parameterized models](Benchmark-Dose-Analysis):
+[Dose response data is then fit to one or more parameterized models](Benchmark-Dose-Analysis) [1]:
 
 -   Power
 -   Linear
