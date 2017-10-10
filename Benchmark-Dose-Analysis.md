@@ -67,7 +67,7 @@ Fitting to the statistical models is performed using methods implemented in the 
     -   *Include Flagged Hill Models (default):* There is no additional condition applied when selecting the best model.
     -   *Exclude Flagged Hill from Best Models:* The flagged Hill model will not be considered when selecting the best model.
     -   *Exclude All Hill from Best Models*: All Hill models, either flagged or not, will not be considered when selecting the best model.
-    -   *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5.
+    -   *Modify BMD if Flagged Hill as Best Model*: If a flagged Hill model is selected as the best model, then modify its BMD value based on a defined fraction of the lowest BMD from the feature/probe set in the data set with a non-flagged Hill model as the best fit model. Note: With this option the user will need to enter a value in the "Modify BMD of flagged Hill as Best Models with Fraction of Minimum BMD". The default value for this parameter is 0.5. Warning: we do not recommend doing this if the object is to identify individual feature or gene BMD values because this can provide an inaccurate estimate of potency. 
     -   *Select Next Best Model with P-Value &gt; 0.05*: The next best model will be selected that meets both the minimum AIC value and a goodness-of-fit p-Value &gt; 0.05.
 
 #### Multiple Threads
@@ -75,7 +75,7 @@ Fitting to the statistical models is performed using methods implemented in the 
 -   **Number of threads:** This option allows the user to perform more than one model fit computation at the same time by utilizing the parallel processing capability of the CPU. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies.
     -   *N.B. increasing processor utilization by BMD Express will hinder interactive responsiveness.*
 
-After selecting and checking the appropriate data, models, parameters and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, as well as your computer’s performance characteristics.
+After selecting and checking the appropriate data, models, parameters and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, and your computer’s performance characteristics.
 
 ### Benchmark Dose Results
 
