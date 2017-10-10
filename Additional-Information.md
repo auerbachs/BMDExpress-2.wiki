@@ -304,5 +304,3 @@ Incorporated Software/Databases
 [1] Fitting of data to the statistical models is performed using source code provided by the U.S. Environmental Protection Agency’s Benchmark Dose Software (BMDS). For more information about the EPA’s BMDS, go to the EPA’s web site.
 
 [2] [Benjamini and Hochberg, *J. Royal Stat. Soc.*, Series B 57, 289-300, 1995](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)
-
-[3] [Benjamini and Hochberg, *J. Royal Stat. Soc.*, Series B 57, 289-300, 1995](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)
