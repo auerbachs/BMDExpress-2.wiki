@@ -206,7 +206,7 @@ The default visualizations are:
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-accumulation-plot.png)
 
--   **BMD Median Vs. Negative Log of Fisher’s Two Tailed p-value:** The bubble size represents percentage of genes in a gene set that pass all filters. 
+-   **BMD Median Vs. Negative Log of Fisher’s Two-Tailed p-value:** The bubble size represents percentage of genes in a gene set that pass all filters. 
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-vs--log-fishers-two-tail.png)
 
@@ -274,7 +274,7 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 ### Functional Classification Filters
 
-These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
+These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond to the columns in the data table and filtering corresponds to values in these columns when values are entered into the boxes.
 
 -   **All Gene Count:**
 -   **BMD 10th Percentile:**
