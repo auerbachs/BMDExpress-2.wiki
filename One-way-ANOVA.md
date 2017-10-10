@@ -1,6 +1,6 @@
 [A video tutorial demonstrating how to setup a One-way ANOVA in more detail can be found at this link.](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
 
-Filter to remove probes lacking statistically significant dose dependent expression change.
+The ANOVA filter can be used to remove probes lacking statistically significant dose dependent expression change.
 
 The number of probe sets contained within a given microarray is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons is provided.
 
@@ -14,7 +14,7 @@ Configure ANOVA options, and click `Start`.
 
 ### One-Way ANOVA Options
 
--   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can type in any value.
+-   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 -   **Multiple Testing Correction:** False discovery rate correction.[3]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
