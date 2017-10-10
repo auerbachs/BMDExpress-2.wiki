@@ -301,6 +301,9 @@ Incorporated Software/Databases
 -   [Gene Ontology](http://www.geneontology.org/). \[Creative Commons Attribution 4.0 Unported License\] (http://www.geneontology.org/page/use-and-license).
 -   [DONLP2 optimizer](http://www.mathematik.tu-darmstadt.de/fbereiche/numerik/staff/spellucci/DONLP2/) - DONLP2 and DONLP2_INTV_DYN -- Copyright by P. Spellucci. DONLP2 is restricted to non-commercial use by the author's copyright.
 
+Citations
+=========
+
 [1] Fitting of data to the statistical models is performed using source code provided by the U.S. Environmental Protection Agency’s Benchmark Dose Software (BMDS). For more information about the EPA’s BMDS, go to the EPA’s web site.
 
 [2] [Benjamini and Hochberg, *J. Royal Stat. Soc.*, Series B 57, 289-300, 1995](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)
