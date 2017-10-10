@@ -15,7 +15,7 @@ Configure ANOVA and Fold Change options, and click `Start`.
 ### One-Way ANOVA Options
 
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
--   **Multiple Testing Correction:** False discovery rate correction.[3]
+-   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 
 #### Fold Change Parameters
