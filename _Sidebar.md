@@ -38,3 +38,4 @@
     - [Example Dataset](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information#example-dataset)
     - [Supported Microarrays](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#supported-microarrays)
     - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#incorporated-softwaredatabases)
+    - [Citations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#citations)
