@@ -98,17 +98,16 @@ All other columns listed should be the same for all types of functional classifi
 -   **All Genes (Expression Data):** Total number of genes on the selected array that have been assigned to the category/pathway.
 -   **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
 -   **Input Genes:** Total number of genes that passed ANOVA and BMD analyses that were assigned to the category and included in Functional Classification analysis.
--   **Genes with BMD &lt;= Highest Dose:** Genes that have BMD values &lt; highest dose.
--   **Genes with BMD *p*-value &gt;=:** Genes with fit *p*-values &gt; the designated value in the set up.
--   **Genes with BMD p-Value &gt;=:** Genes with fit p-values&gt; the designated value in the set up.
--   **Genes with BMD/BMDL &lt;=:** Removes genes with BMD/BMDL ratios &lt; than the designated value in the set up.
--   **Genes with BMDU/BMD &lt;=:** Removes genes with BMDU/BMD ratios &lt; than the designated value the set up.
--   **Genes with BMDU/BMDL &lt;=:** Removes genes with BMDU/BMDL ratios &lt; than the designated value the set up.
--   **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Genes with BMD values &gt; N-fold below the lowest positive dose.
+-   **Genes with BMD &lt;= Highest Dose:** Number of genes that have BMD values &lt; highest dose.
+-   **Genes with BMD p-Value &gt;=:** Number of genes with fit p-values&gt; the designated value in the set up.
+-   **Genes with BMD/BMDL &lt;=:** Number of genes with BMD/BMDL ratios &gt; than the designated value in the set up.
+-   **Genes with BMDU/BMD &lt;=:** Number of genes with BMDU/BMD ratios &lt; than the designated value the set up.
+-   **Genes with BMDU/BMDL &lt;=:** Number of genes with BMDU/BMDL ratios &lt; than the designated value the set up.
+-   **Genes with BMD &lt;= N-Fold Lowest Positive Dose:** Number of genes with BMD values &gt; N-fold below the lowest positive dose.
 
 -   **Genes that Passed All Filters:** Total number of genes that passed all [filters](Overview-of-the-Main-View#filters-panel) if they are are applied.
--   **Fisher’s Exact Left P-Value:**
--   **Fisher’s Exact Right P-Value:**
+-   **Fisher’s Exact Left-tailed P-Value:**
+-   **Fisher’s Exact Right-tailed P-Value:**
 -   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact Two-Tailed test.
 
     The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is nicely described here](http://mathworld.wolfram.com/FishersExactTest.html).
