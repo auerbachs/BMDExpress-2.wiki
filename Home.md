@@ -23,14 +23,14 @@ A video tutorial that covers the entire workflow [can be found at this link](htt
 -   Power
 -   Linear
 -   Polynomial 2-4
--   Hill[1]
+-   Hill
 -   Exponential 2-5
 
-The model that best describes the data while having the least degree of complexity is selected for subsequent procedures. [A number of options are provided for model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options) including a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model.  Alternatively a completely AIC-based selection process can be used to compare all models. 
+The model that best describes the data without having too much complexity is selected for subsequent procedures. [A number of options are provided for model selection](Benchmark-Dose-Analysis#benchmark-dose-data-options) including 1) a nested likelihood ratio test for the linear and polynomial models followed by an Akaike information criterion (AIC) that compares the best nested model to the exponential model, Hill model and the power model; or 2) a completely AIC-based selection process to compare all models. 
 
 Once the best model is identified, [probe/probeset identifiers are mapped onto unique genes](Functional-Classifications) based on [NCBI Entrez Gene identifiers](https://www.ncbi.nlm.nih.gov/gene). Entrez Gene IDs are subsequently matched to corresponding [Gene Ontology](http://www.geneontology.org/), Signaling Pathway (e.g., [Reactome](http://www.reactome.org/)), or user defined categories. Summary values representing the central tendencies and associated variability of the BMD, benchmark dose lower confidence limits (BMDL) and benchmark dose upper confidence limits (BMDU) for all the genes in each category are then computed.
 
-Unlike previous releases of BMD Express, BMD Express 2 is configured to permit batchwise computation of multiple data sets at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations, depending on host operating system.
+Unlike previous releases of BMD Express, BMD Express 2 is configured to permit batchwise computation of multiple data sets at every step of the workflow. This is accomplished by standard multi-select keyboard/mouse click combinations, depending on the host operating system.
 
 [Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
