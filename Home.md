@@ -14,7 +14,7 @@ Basic Workflow
 
 A video tutorial that covers the entire workflow [can be found at this link](https://www.youtube.com/watch?v=8v2MCR5FTs4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=1).
 
-[Gene expression data is first imported into BMDExpress 2.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported.
+[Gene expression data is first imported into BMDExpress 2.](How-to-Use-the-Application#import-dose-response-data) The data must be correctly formatted. Excel files are not currently supported, but tab-delimited `.txt`, `.csv`, and `.dat` files are supported. Data sets can be prefiltered outside of BMDExpress (i.e., features can be removed through statistical filtering) and a subset of the data can be loaded and modeled. Alternatively the data set can be loaded in its entirety and filtered within BMDExpress (see below).
 
 [Gene expression dose-response data is then (optionally) processed](One-way-ANOVA) using one-way analysis of variance (ANOVA) and a fold change filter to identify probes/probe sets that demonstrate dose-response behavior in accordance with user-specified thresholds. Filtering the probe sets for such a threshold in dose-response behavior is not required, but will reduce noise in the data and the computation time required in the subsequent steps in the analysis.
 
