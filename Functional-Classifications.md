@@ -52,11 +52,13 @@ Choose the desired BMD result set(s) from the Data Tree, and select either:
 -   **Remove genes with BMDU/BMDL &gt;*(default 40)*:** Filter based on the overall degree of uncertainty in the BMD estimate.
 -   **Remove genes with BMD values &gt; N fold below the lowest positive dose *(default 10)*:** Filter out unrealistically small BMDs.
 
-#### Probeset to Gene Conversion
+#### Feature (Probeset/Probe) to Gene Conversion
 
--   **Identify Conflicting Probesets:** Functional classification analyses are inherently gene-based while microarrays are based on probesets or probes. Some genes may have two or more probesets or probes representing a single gene. Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes associated with a specific gene may be conflicting. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
+-   **Multiple features mapping to the same gene:**  Functional classification analyses are inherently gene-based while microarrays or other gene expression technology are based on probesets or probes (aka, features). In most cases there is only one probe or probe set per gene. In some cases, due to alternative splicing or annotation differences multiple features (probes/probesets) representing the same gene are incorporated into a gene expression platform. When this occurs the average of the BMD, BMDL and BMDU values of the multiple features is assigned to the gene.
 
--   **Correlation cutoff for conflicting probesets:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
+-   **Identify Conflicting features:**  Due to either biological or technical reasons, it is possible that the expression levels of the different probesets or probes that map to the same gene conflict. To identify genes with potentially conflicting probesets or probes, the user must check the `Identify Conflicting Probesets` box and input a minimum correlation cutoff. Correlation coefficients are calculated between all probe sets or probes associated with a specific gene across the different doses.
+
+-   **Correlation cutoff for conflicting features:** Genes with probe sets or probes not matching the minimum correlation cutoff are identified in the output.
 
 ### Defined Category Analysis
 
