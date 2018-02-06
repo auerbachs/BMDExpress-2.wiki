@@ -97,9 +97,9 @@ The first few columns differ slightly based on the type of functional classifica
 
 All other columns listed should be the same for all types of functional classification.
 
--   **All Genes (Expression Data):** Total number of genes on the selected array that have been assigned to the category/pathway.
+-   **All Genes (Expression Data):** Total number of genes in the loaded "Expression Data" that are on the selected array and that have been assigned to the category/pathway. Note: It is sometimes the case that the end user will perform a statistical filter outside of BMDExpress and then only load the "Expression Data" for those probes/features that pass the filter. This column is meant to reflect the category gene counts of the filtered data loaded by the user. 
 -   **All Genes (Platform):** Total number of genes on the selected array that have been assigned to the category/pathway.
--   **Input Genes:** Total number of genes that passed ANOVA and BMD analyses that were assigned to the category and included in Functional Classification analysis.
+-   **Input Genes:** Total number of genes that passed the pre-filter (e.g. ANOVA) and BMD analyses that were assigned to the category and included in Functional Classification analysis.
 -   **Genes with BMD &lt;= Highest Dose:** Number of genes that have BMD values &lt; highest dose.
 -   **Genes with BMD p-Value &gt;=:** Number of genes with fit p-values&gt; the designated value in the set up.
 -   **Genes with BMD/BMDL &lt;=:** Number of genes with BMD/BMDL ratios &lt; than the designated value in the set up.
