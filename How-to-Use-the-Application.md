@@ -40,6 +40,8 @@ After the file is read by the program, an array platform will be suggested. If t
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
 
-Once the file(s) are loaded into the program, they will be viewable in the main window. You can switch between expression data files using the data tree on the left side of the main window.
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown.
+
+Switch between expression data files using the data tree on the left side of the main window.
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
