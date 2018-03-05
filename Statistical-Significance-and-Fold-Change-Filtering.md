@@ -1,12 +1,12 @@
-[A video tutorial demonstrating how to setup a One-way ANOVA in more detail can be found at this link.](https://www.youtube.com/watch?v=b60-gaWBME4&index=12&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+[Video tutorial demonstrating how to perform statistical significance and fold change filtering.](https://www.youtube.com/watch?v=YmzF4rXagzo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=6)
 
-The ANOVA and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without performing ANOVA or fold change filtering. We recommend filtering to reduce noise and modeling run time.
+The ANOVA, Williams, Oriogen, and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. Note: The user can model all probes that are loaded without performing statistical significance or fold change filtering. We recommend filtering to reduce noise, and modeling run time.
 
-The number of probe sets contained within a given microarray is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, together with a false discovery rate correction[2] for multiple comparisons is provided.
+The number of probe sets contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probe sets with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. One-way ANOVA, Williams Trend, and Oriogen, together with false discovery rate correction[2] for multiple comparisons is provided.
 
-Choose data set(s) from the Data Tree. You can select multiple expression data sets by using `Shift + Left Click` and `Ctrl + Left Click`. After you have chosen the data set(s) to be run, select `Tools > One-way ANOVA`.
+Choose data set(s) from the Data Selection Panel. Optionally select multiple expression data sets by ticking more than one checkbox. After choosing data set(s) to be run, select `Tools > One-way ANOVA` (or Williams, or Oriogen).
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-anova.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-anova.png)
 
 Configure ANOVA and Fold Change options, and click `Start`.
 
