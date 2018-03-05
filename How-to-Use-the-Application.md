@@ -14,11 +14,11 @@ Update Annotations
 
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. Click `File > Update Annotations` to select annotations to be updated.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-update-annotations.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-update-annotations.png)
 
 You can use the checkboxes on the left side of the popup to choose which annotation(s) you would like to update. When finished, click `Update`.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-update-annotations.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-update-annotations.png)
 
 Import Dose-Response Data
 -------------------------
@@ -32,16 +32,16 @@ The first step in the workflow is to import gene expression data from a tab-deli
 
 Click `File > Import Expression Data`.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-import-data.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-import-data.png)
 
 Navigate to the folder containing your file(s), and select your data. You may import multiple files at once on this screen. Then click `Open`.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-import-data.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-import-data.png)
 
 After the file is read by the program, an array platform will be suggested. If the default platform is incorrect, select the correct platform from the dropdown list. Then click `OK`.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
 
 Once the file(s) are loaded into the program, they will be viewable in the main window. You can switch between expression data files using the data tree on the left side of the main window.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
