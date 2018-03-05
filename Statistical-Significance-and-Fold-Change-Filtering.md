@@ -8,15 +8,23 @@ Choose data set(s) from the Data Selection Panel. Optionally select multiple exp
 
 ![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-anova.png)
 
-Configure ANOVA and Fold Change options, and click `Start`.
+Configure ANOVA/Williams Trend Test and Fold Change options, and click `Start`.
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
-### One-Way ANOVA Options
+### One-Way ANOVA/Williams Trend Test Options
 
 -   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
 -   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+### Oriogen Options
+
+-   **Adjusted P-value Cutoff:** A filter based on the adjusted *p*-value calculated using the multiple testing correction. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
+-   **Multiple Testing Correction:** False discovery rate correction.[2]
+-   **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+
+![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-oriogen-parameters.png)
 
 #### Fold Change Parameters
 
