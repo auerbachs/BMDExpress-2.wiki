@@ -10,7 +10,7 @@ BMDExpress 2.2 is a desktop application for Windows, Mac or Linux ([See IMPORTAN
 
 [Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2/blob/master/Example%20Data%20version%202.2.zip)
 
-**Note:** Compressed zip file that contains the .bm2 file using in [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress 2.2.
+**Note:** Compressed zip file that contains the .bm2 file used in the [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress 2.2.
 
 Basic Workflow
 --------------
