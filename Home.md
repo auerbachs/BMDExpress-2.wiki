@@ -3,8 +3,7 @@ Introduction
 
 BMDExpress 2.2 is a desktop application for Windows, Mac or Linux ([See IMPORTANT warning](https://github.com/auerbachs/BMDExpress-2/wiki/Benchmark-Dose-Analysis)) that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the dose-response curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
-[Example BMDExpress 2 expression data files](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#example-
-data-sets)
+[Example BMDExpress 2 expression data files](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#example-data-sets)
 
 **Note:** Compressed zip file that contains 3 expression data files. User will need to unzip before using.
 
