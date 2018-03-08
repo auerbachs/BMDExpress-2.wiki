@@ -1,11 +1,13 @@
 Benchmark Dose Analysis
 -----------------------
 
-Benchmark dose analysis consists of fitting dose-response data to a collection of statistical models followed by choosing the model that best describes the data without having too much complexity. To perform BMD computations, select complete or filtered data set(s) from the *Data Tree*, and click `Tools > Benchmark Dose Analysis`. [A video tutorial that goes into Benchmark Dose Analysis set up can be found at this link.](https://youtu.be/2YiKpuXXeTI) 
+Benchmark dose analysis consists of fitting dose-response data to a collection of parameterized equations (models), followed by choosing the model that best describes the data while minimizing complexity. To perform BMD computations, select complete or filtered data set(s) from the *Data Selection Area*, and click `Tools > Benchmark Dose Analysis`.
 
-[A detailed description of the model inputs and outputs and of the best model selection work flow can be found at this link.](https://github.com/auerbachs/BMDExpress-2.0/blob/master/BMDExpress2-%20running%20BMDS%20models.pdf)
+[Video tutorial describing Benchmark Dose Analysis setup](https://www.youtube.com/watch?v=Ke-Bri5b2Rc&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=8) 
 
-![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-bmd.png)
+[Document describing model inputs and outputs, and of the best model selection work flow](https://github.com/auerbachs/BMDExpress-2.0/blob/master/BMDExpress2-%20running%20BMDS%20models.pdf)
+
+**IMPORTANT:** BMDExpress 2 is available for Windows, Mac and Linux operating systems, however BMD results may be slightly different across these operating systems due the floating point calculations employed by the BMDS model executables that are used in BMDExpress. The model executables were originally intended to run on Windows operating systems and are therefore only validated in Windows. Empirical evaluation of the differences across platforms indicate there are minimal changes to the results, however the results from a limited number of probes may change significantly.
 
 ### Benchmark Dose Data Options
 
@@ -42,7 +44,9 @@ where 0 < γ < 1, β≥ 0, and 18 ≥ δ > 0.
 
 * **Exponential 5:**   μ(dose)=a*(c-(c-1)*exp⁡(-1* (b*dose)^d ))
 
-_Note:_ For the the exponential 2 and 3 models, ‘sign’ is the adverse direction
+**Note:** For the the exponential 2 and 3 models, ‘sign’ is the adverse direction
+
+**Note2:** Exponential models are intolerant of negative values, hence if the user plans to use the models it is recommended that data be normalized in a manner that does not produce negative values.
 
 #### Parameters
 
@@ -72,14 +76,16 @@ Fitting to the statistical models is performed using methods implemented in the 
 
 #### Multiple Threads
 
--   **Number of threads:** This option allows the user to perform more than one model fit computation at the same time by utilizing the parallel processing capability of the CPU. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies.
-    -   *N.B. increasing processor utilization by BMD Express will hinder interactive responsiveness.*
+-   **Number of threads:** This option allows the user to perform multiple model fit computations in parallel by utilizing multiple CPU cores. The option increases the efficiency of CPU usage and significantly reduces the computational time. For example, a computer with a quad-core processor will theoretically require 1/4<sup>th</sup> the time to complete model fitting when 4 threads are selected rather than 1 thread. In practice, the actual efficiency varies. Try different values to optimize in your particular situation. Open a processor monitoring utility, and observe processor utilization. Typically, utilization of >80% can be achieved when setting the number of threads to be several to 10-fold greater than the number of processor cores.
+    -   *N.B. increasing processor utilization by BMDExpress will hinder interactive responsiveness.*
+
+-   **Model Execution Timeout (secs):** This option determines how long a model is run on an individual probe. Default setting is 30 seconds. The default should be adequate to fit most models without the model timing out before its finished. Notations are added to the results table in Benchmark Dose Analyses under the column heading "_Model Name_ Execution Complete". A "True" value indicates the model execution was complete.
 
 After selecting and checking the appropriate data, models, parameters and other options, click `Start`. Computation may take minutes to hours depending on the total number of probe set identifiers and data sets submitted for analysis, the number of models to fit, and your computer’s performance characteristics.
 
 ### Benchmark Dose Results
 
-[A video tutorial that goes into Benchmark Dose Analysis results can be found at this link.](https://www.youtube.com/watch?v=aCrx5_xfAoc&index=10&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+[Video tutorial describing Benchmark Dose Analysis results](https://www.youtube.com/watch?v=22pHEniAbKo&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=9)
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-bmd-results.png)
 
@@ -101,6 +107,8 @@ For each model that is selected in the [options](#benchmark-dose-data-options), 
 -   **BMD/BMDL:** Ratio of the BMD to the BMDL for gene/probe set
 -   **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected in the BMD analysis set up. "0" indicates the Hill model was not flagged
 - For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
+- There is also a corresponding set of columns for the "Best" fit model.
+-   **FC Dose Level _n_:** Fold change at dose _n_.
 - For a more detailed definition of terms please refer to the [EPA BMDS User Guide](https://www.epa.gov/sites/production/files/2015-11/documents/bmds_manual.pdf)
 
 #### Curve Viewer
@@ -165,11 +173,9 @@ Inside the properties menu for the plot, there are a variety of parameters that 
     -   Series Outline Paint
     -   Series Outline Stroke
 
-Finally, you can open a *Print* dialog and save the image to a .PDF. Support for exporting images will be added in a future release. You can also screenshot any curves you would like to save at the moment.
+Finally, you export an image of the plot by right clicking on the image and selecting "Export As" and then selecting the image file format.
 
 ### Benchmark Dose Visualizations
-
-**NOTE: In certain cases where there are a large number of data points not all of them are automatically rendered. In such cases the user has the option of selecting the checkbox "Show all graph nodes" to visual all data points.**
 
 The default visualizations are:
 
@@ -183,25 +189,13 @@ The default visualizations are:
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmd-histogram.png)
 
-There are more visualizations available after clicking on `Select Graph View` dropdown list:
-
--   **BMDL Histogram**
-
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdl-histogram.png)
--   **BMDU Histogram**
-
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-bmdu-histogram.png)
--   **Fit P-Value Histogram**
-
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-p-value-histogram.png)
--   **Log Likelihood Histogram**
-
-    ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/bmd-charts/best-fit-log-likelihood-histogram.png)
+Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
 ### Benchmark Dose Analysis Filters
 
 These parameters are changed via the [filter panel](Overview-of-the-Main-View#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](Overview-of-the-Main-View#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
 
+There is a filter available for every column in the BMD results table. Some particularly useful ones are:
 -   **Best BMD:** Filter by best BMD
 -   **Best BMD/BMDL:** Filter by BMD/BMDL ratio
 -   **Best BMDL:** Filter by best BMDL
