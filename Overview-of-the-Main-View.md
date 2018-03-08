@@ -1,23 +1,23 @@
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-view-complete.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-view-complete.png)
 
-Once data has been analyzed either via [Prefilter](https://github.com/daniel-sciome/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the contents of the charts and results table areas will reflect the type analysis selected in the *Data Selection Area*.
+Once data has been analyzed either via [Prefilter](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis](Benchmark-Dose-Analysis), or [Functional Classification](Functional-Classifications), the contents of the charts and results table areas will reflect the type analysis selected in the *Data Selection Area*.
 
 Main Toolbar
 ------------
 
 ### File
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-file-menu.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-file-menu.png)
 
 -   **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     -   The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
 -   **Add Project:** Opens a dialog for selecting an existing `.bm2` file and adding it to the currently opened project.
     - You can load multiple projects in the same space using this feature.  This can be helpful if you have multiple `.bm2` files that contain comparable data analyses.
--   **Import Expression Data:** Opens a [dialog box](https://github.com/daniel-sciome/BMDExpress-2/wiki/How-to-Use-the-Application#import-dose-response-data) for choosing data to be imported into the current project.
+-   **Import Expression Data:** Opens a [dialog box](https://github.com/auerbachs/BMDExpress-2/wiki/How-to-Use-the-Application#import-dose-response-data) for choosing data to be imported into the current project.
 -   **Import > JSON file:** Imports a `.json` project file 
 -   **Import > Expression Data:** Opens a dialog for choosing data to be imported into the current project.
 -   **Import > BMD file:** Imports a `.bmd` project file (project file format from the previous version of BMDExpress). **Note:** When importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. If it is desired to update the genomic analysis, the Expression Data should re-imported, associated with the updated annotations, and re-analysis from start to finish performed.
--   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](https://github.com/daniel-sciome/BMDExpress-2/wiki/Overview-of-the-Main-View#exporting-analyses)
+-   **Save Project:** Saves the current project in `.bm2` format. If you wish to export data to be viewed in other software, [please see the section on exporting data.](https://github.com/auerbachs/BMDExpress-2/wiki/Overview-of-the-Main-View#exporting-analyses)
 -   **Save Project As:** Saves the current project under a different name.
 -   **Export as JSON:** Saves the current project in `.json` format.
 -   **Close Project:** Closes the current project without exiting the program.
@@ -25,7 +25,7 @@ Main Toolbar
 
 ### Tools
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-tool-menu.png)
 
 -   **Prefilter:** [Reduce the number of data items for BMD computation, based on statistical significance of a response to increasing dose.](Statistical-Prefiltering)
 -   **Benchmark Dose Analysis:** [Configure and execute benchmark dose computation.](Benchmark-Dose-Analysis)
@@ -35,7 +35,7 @@ Main Toolbar
 
 ### Help
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-help-menu.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-help-menu.png)
 
 -   **Tutorial:** A link to this documentation.
 -   **Credits:** A popup containing all contributors to the software.
@@ -49,7 +49,7 @@ The *Data Selection Area* is used to navigate among the various analyses that ha
 
 ### Data Selection Area Additional Functions
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-export.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-export.png)
 
 By right-clicking on an individual analysis, you can choose to `Rename`, `Remove`, or `export` the analysis.
 
@@ -63,7 +63,7 @@ Right-click on an individual data set in either [One-way ANOVA](One-way-ANOVA), 
 
 A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-spreadsheet-view.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-spreadsheet-view.png)
 
 Metadata Panel
 --------------
@@ -140,4 +140,4 @@ When evaluating a Defined Category Analysis (i.e., you have provided your own ge
 
 Labeling features in a plot is also possible by holding the shift key and selecting the data point in the visualization. Only one data point at a time can be labeled using this approach.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-individual-chart.png)
