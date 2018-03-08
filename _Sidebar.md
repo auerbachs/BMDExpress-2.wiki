@@ -17,7 +17,6 @@
     - [Results Table](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#results-table)
     - [Charts](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#charts)
 * [[How to Use the Application]]
-    - [Working with .bmd files from the original version of BMDExpress](https://github.com/auerbachs/BMDExpress-2/wiki/How-to-Use-the-Application#working-with-bmd-files-from-the-original-version-of-bmdexpress)
     - [Update Annotations](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#update-annotations)
     - [Import Dose-Response Data](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#import-dose-response-data)
 * [[Prefilter: Statistical and Fold Change Filtering]]
