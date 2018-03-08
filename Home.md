@@ -4,10 +4,13 @@ Introduction
 BMDExpress 2.2 is a desktop application for Windows, Mac or Linux ([See IMPORTANT warning](https://github.com/auerbachs/BMDExpress-2/wiki/Benchmark-Dose-Analysis)) that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. All of the dose-response curve fit models utilized by BMDExpress are those contained within [USEPA BMDS software](https://www.epa.gov/bmds). For a detailed description of the models the user is referred to the [BMDS User Manual](https://www.epa.gov/bmds/benchmark-dose-software-bmds-user-manual).
 
 [Example BMDExpress 2.2 expression data file](https://github.com/auerbachs/BMDExpress-2/blob/master/Example%20Data%20version%202.2.zip)
-**Note:** Compressed zip file that contains 3 expression data files. User will need to unzip before using
+
+**Note:** Compressed zip file that contains 3 expression data files. User will need to unzip before using.
 
 
-[Example BMDExpress 2.2 project file (.bm2)]()
+[Example BMDExpress 2.2 project file (.bm2)](https://github.com/auerbachs/BMDExpress-2/blob/master/Example%20Data%20version%202.2.zip)
+
+**Note:** Compressed zip file that contains the .bm2 file using in [tutorial videos](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc). User will need to unzip the file before loading into BMDExpress 2.2.
 
 Basic Workflow
 --------------
@@ -37,7 +40,7 @@ Batchwise processing of multiple data sets is available at every step of the wor
 
 [Results can then be exported](Overview-of-the-Main-View#exporting-analyses) for further analysis in other software packages.
 
-Project files from BMDExpress 2 are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, .bmd project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file, hence, it will appear that there is missing data in the results files and probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in BMDExpress 2.
+Project files from BMDExpress 2 are saved in `.bm2` format or alternatively in `.json` format (much larger than `.bm2`). However, `.bmd` project files from the original BMDExpress can be imported in to the software and transformed into the `.bm2` format. **Note:** `.bmd` files loaded into BMDExpress retain all annotations and results contained in the original file, hence, it will appear that there is missing data in the results files and probe annotations may not match updated annotations that would be applied if the expression data was re-analyzed in BMDExpress 2.
 
 Tutorial Videos
 ---------------
