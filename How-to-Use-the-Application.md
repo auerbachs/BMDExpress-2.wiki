@@ -1,47 +1,47 @@
-> **Note:** The following screenshots were taken in Microsoft Windows, however the process should be similar in any operating system.
-
-Working with .bmd files from the original version of BMDExpress
-------------------
-
-In order to import project files (.bmd) from old version of BMDExpress, `File > Import BMD File` and then select your .bmd file. Note: when importing the file, probe set-to-gene, GO and KEGG annotations from the original analysis are retained. In order to update the analysis the Expression Data should re-imported, associated with the updated annotations and a complete re-analysis performed.
+> **Note:** Screenshots were taken in Microsoft Windows. Processes are similar in other operating systems.
 
 Update Annotations
 ------------------
 
-[A video tutorial demonstrating how to update annotations can be found at this link.](https://www.youtube.com/watch?v=JgmLz1kq1cg&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=2)
+[Video tutorial demonstrating how to update annotations](https://www.youtube.com/watch?v=z1nf2GX93uk&index=3&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. Click `File > Update Annotations` to select annotations to be updated.
+Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click `File > Update Annotations`)
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-update-annotations.png)
+![](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-update-annotations.png)
 
-You can use the checkboxes on the left side of the popup to choose which annotation(s) you would like to update. When finished, click `Update`.
+Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-update-annotations.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-update-annotations.png)
 
 Import Dose-Response Data
 -------------------------
 
-[A video tutorial that describes the format of data to be loaded into BMDExpress 2 can be found at this link.](https://www.youtube.com/watch?v=8gbWComV61I&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd&index=3)
+[Video tutorial demonstrating data import into BMDExpress 2.2](https://www.youtube.com/watch?v=TuF31IGblnQ&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=4)
 
-[A video tutorial demonstrating how to import data into BMD Express 2 can be found at this link.](https://www.youtube.com/watch?v=wQE42xXm_WY&index=4&list=PLX2Rd5DjtiTezKzk9Inf5nn5GWZ8TRBzd)
+The first step in the workflow is to import gene expression data from a tab-delimited plain text file. We recommend using log-transformed data although this is not required. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. Subsequent rows contain the data for one probe/gene. An optional header row may also be included, in which case it must be the first row and the doses must be in the second row. You will be prompted when loading the data to indicate if the first row contains sample labels. Example data files are provided in the BMDExpress 2.2 installation folder. 
 
-The first step in the workflow is to import gene expression data from a tab-delimited plain text file. We recommend using log-transformed data although this is not necessary. Each column in the data matrix must correspond to an individual expression experiment, and the first row must contain the doses at which the corresponding sample was treated. Each other row contains the data for one probe/gene. An optional header row may also be included, in which case it must be the first row and the doses must be in the second row. You will be prompted when loading the data to indicate if the first row contains sample labels. [Example data files are provided in the BMDExpress 2 installation folder](#example-dataset).
-
+**Note:** BMDExpress can be used to perform dose response modeling on other continuous data types (e.g., clinical chemistry). The data simply needs to be formatted in the same manner as the genomic data and loaded into the software and identified as a "generic" platform.
 
 Click `File > Import Expression Data`.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/select-import-data.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/select-import-data.png)
 
 Navigate to the folder containing your file(s), and select your data. You may import multiple files at once on this screen. Then click `Open`.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-import-data.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-import-data.png)
 
-After the file is read by the program, an array platform will be suggested. If the default platform is incorrect, select the correct platform from the dropdown list. Then click `OK`.
+After the file is read by the program, an array platform will be suggested. If the default platform is incorrect, select the correct platform from the dropdown list or alternatively if you platform is not contained in our [annotation set](https://github.com/auerbachs/BMDExpress-2/wiki/How-to-Use-the-Application#update-annotations) you can select "generic" from the drop down. Then click `OK`. If "generic" platform is selected probe annotations will be empty in the subsequent results tables and in order to perform [Functional Classifications](https://github.com/auerbachs/BMDExpress-2/wiki/Functional-Classifications) a [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2/wiki/Functional-Classifications#defined-category-analysis) will need to be carried out.
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-platform-selection.png)
 
-Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown.
+Next, select the type of log transformation your data was prepared with.
 
-Switch between expression data files using the data selection panel to the left.
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-log-transform.png)
 
-![](https://github.com/daniel-sciome/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest.
+
+Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
+
+![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-expression-data-loaded.png)
+
+Once you have loaded your data you should proceed sequentially through [Prefiltering](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter%3A-Statistical-and-Fold-Change-Filtering), [Benchmark Dose Analysis](https://github.com/auerbachs/BMDExpress-2/wiki/Benchmark-Dose-Analysis), and [Functional Classification](https://github.com/auerbachs/BMDExpress-2/wiki/Functional-Classifications).
