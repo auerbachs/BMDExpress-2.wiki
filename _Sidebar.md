@@ -36,7 +36,7 @@
     - [Functional Classification Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-visualizations)
     - [Functional Classification Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-filters)
 * [[Additional Information]]
-    - [Example Dataset](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information#example-dataset)
+    - [Example Datasets](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#example-data-sets)
     - [Supported Gene Expression Platforms](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#supported-microarrays)
     - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#incorporated-softwaredatabases)
     - [Citations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#citations)
