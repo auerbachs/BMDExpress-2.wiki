@@ -42,7 +42,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 ### Prefilter Results
 
-[Video tutorial describing data filtering results in detail](https://www.youtube.com/watch?v=YDOwjQtfLLc&index=7&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+[Video tutorial describing data filtering results](https://www.youtube.com/watch?v=YDOwjQtfLLc&index=7&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 Results are tabulated in the results table. Output consists of:
 
