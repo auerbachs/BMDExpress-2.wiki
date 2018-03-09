@@ -100,8 +100,8 @@ The tabular output from functional classification analysis consists of an identi
 
 -   **Genes that Passed All Filters:** Total number of genes that passed all [filters](Overview-of-the-Main-View#filters-panel) if they are are applied.
 -   **Fisher’s Exact Left-tailed P-Value:** P-value of the enrichment analysis of the gene sets that indicates significant under representation of responsive genes in a gene set
--   **Fisher’s Exact Right-tailed P-Value:** P-value of the enrichment analysis of the gene sets that indicates significant over representation of responsive genes in a gene set
--   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact Two-Tailed test.
+-   **Fisher’s Exact Right-tailed P-Value:** P-value of the enrichment analysis of the gene sets that indicates significant over representation of responsive genes in a gene set.
+-   **Fisher’s Exact Two-Tailed P-Value:** P-value of the enrichment analysis of the gene sets based on Fischer's Exact Two-Tailed test. A low p-value here could indicate either significant over or under representation based on what would be expect by random chance. 
 
     The Fishers exact test is calculated based on a constructed 2x2 matrix using the standard test, [which is described here](http://mathworld.wolfram.com/FishersExactTest.html).
 
