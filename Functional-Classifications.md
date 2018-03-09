@@ -165,7 +165,7 @@ The tabular output from functional classification analysis consists of an identi
 -   **Genes Up BMDU SD:** BMDU standard deviations for genes with *up* adverse direction. List corresponds with the *Genes Up List*.
 -   **BMD List (up):** Semi-colon separated list of BMD values. Corresponds with the *Genes Up List*.
 -   **BMDL List (up):** Semi-colon separated list of BMDL values. Corresponds with the *Genes Up List*.
--   **BMDU List (up):**Semi-colon separated list of BMDU values. Corresponds with the *Genes Up List*.
+-   **BMDU List (up):** Semi-colon separated list of BMDU values. Corresponds with the *Genes Up List*.
 -   **Genes with Adverse Direction Down:** Number of genes in a set that exhibit adverse direction down.
 -   **Genes Down List:** Genes (Entrez Gene IDs) with a *down* adverse direction.
 -   **Genes Down Probes List:** Probes/probe sets with a *down* adverse direction.
