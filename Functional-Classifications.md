@@ -80,7 +80,7 @@ Defined category analyses require two tab-delimited input files from the user:
 
 ### Functional Classification Results
 
-[Video tutorial describing functional classification results in detail](https://www.youtube.com/watch?v=2SJaGNVzQ-8&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=11)
+[Video describing functional classification results](https://www.youtube.com/watch?v=2SJaGNVzQ-8&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=11)
 
 The tabular output from functional classification analysis consists of an identifier together with selected descriptors and summary values for each of the categories.
 
