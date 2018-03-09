@@ -1,5 +1,3 @@
-> **Note:** Screenshots were taken in Microsoft Windows. Processes are similar in other operating systems.
-
 Update Annotations
 ------------------
 
