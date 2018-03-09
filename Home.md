@@ -15,7 +15,7 @@ BMDExpress 2 is a desktop application for Windows, Mac or Linux ([See IMPORTANT 
 
 Basic Workflow
 --------------
-<a href="https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc" Quickstart video />
+<a href="https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc"> Quickstart video</a>
 
 ![](https://github.com/auerbachs/BMDExpress-2/blob/master/media/workflow.png)
 
