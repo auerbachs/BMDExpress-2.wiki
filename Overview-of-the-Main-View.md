@@ -83,7 +83,7 @@ Toggles Panel
 Visualizations Panel
 --------------------
 
--   **Create Your Own Chart:** Brings up a workflow that enables creation of a user-defined chart. 5 chart types are available, with the user choosing axes from available columns in the table view, as appropriate. After completion of the workflow, the user-defined chart appears in the [charts panel](#charts).
+-   **Create Your Own Chart:** Brings up a workflow that enables creation of a user-defined chart. 5 chart types are available, with the user choosing axes from available columns in the table view, as appropriate. After completion of the workflow, the user-defined chart appears in the [charts panel](#charts). A tutorial on how to create your own chart can be found [here](https://youtu.be/qUb_GDpZl6g)
 
 -   **Select Chart View:** Shows [additional visualizations](#charts) based on analysis type.
 
@@ -134,7 +134,7 @@ Charts characteristics (e.g., font type and size, colors) are adjustable by by r
 
 Charts can be exported in PNG or JPG format by right clicking on the chart and selecting "Export As" and then selecting the format of the image file.
 
-It is possible to label the features in select plots where the plotted data points represent probes, genes or pathways (e.g., Accumulation, Bubble and Scatter Plots). To do this select `Mark Data` and the "Select Gene Sets to Highlight" box will open. Then select whether your want to use GO terms or Reactome from the drop down, select how you would like to search your term and beginning typing in the search box. Gene set names will begin to populate the list, at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. 
+It is possible to label the features in select plots where the plotted data points represent probes, genes or pathways (e.g., Accumulation, Bubble and Scatter Plots). To do this select `Mark Data` and the "Select Gene Sets to Highlight" box will open. Then select whether your want to use GO terms or Reactome from the drop down, select how you would like to search your term and beginning typing in the search box. Gene set names will begin to populate the list, at which point you can select the one you want and the genes annotate to the selected set  (Prefilter or Benchmark Dose Analysis Section) or the selected gene set name (Functional Classification) will populate the lower box. Finally, click `Okay` and your plots will be labeled. Labels can be moved by clicking and dragging them in the visualization. A tutorial on how to mark your data can be found [here](https://youtu.be/dU3TjSbAZ6A).
 
 When evaluating a Defined Category Analysis (i.e., you have provided your own gene set annotations) results in the Functional Classifications section it is possible to label plots by entering the gene set names contained in "GO/Pathway/Gene Set Name" column in the results table directly into the "Select Gene Sets To Highlight" lower box and then clicking `Okay`.  
 
