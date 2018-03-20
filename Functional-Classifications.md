@@ -15,7 +15,7 @@ Benchmark dose (BMD) values are used as input for defined category analysis. Pro
 -   Defined category
     -   [User defined](#defined-category-analysis)
 
-Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower confidence limits (BMDL) for the genes in each category are calculated.
+Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower and upper confidence limits (BMDL and BMDU) for the genes in each category are calculated.
 
 Choose the desired BMD result set(s) in the Data Selection Area, and select either:
 
