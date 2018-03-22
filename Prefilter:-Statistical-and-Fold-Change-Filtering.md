@@ -2,7 +2,9 @@
 
 The number of probes contained within a given genomics platform is typically on the order of tens of thousands. By selecting only probes with a statistically significant dose response, the computation required to complete the subsequent analysis steps is minimized. ANOVA, Williams trend [4], ORIOGEN (Order Restricted Inference for Ordered Gene Expression) [5], and fold change filters can be used to remove probes with small or statistically insignificant dose dependent expression changes. **Note:** The user can model all probes that are loaded without filtering beforehand. We recommend filtering to reduce noise and modeling run time.
 
-The two sided William’s trend test compares null hypothesis of no dose response (i.e. H0: mu_d1 = mu_d2=…=mu_d_k) with alternative hypothesis denoting monotonically increasing or monotonically decreasing response relative to increase in dose (i.e. H1: mu_d1>=mu_d2 >= …>=mu_d_k or mu_d1<= mu_d2<=…<=mu_d_k with at least on strict inequality).  An isotonic regression is used to obtain constrained estimates of dose specific response and resulting test statistics. 
+The ANOVA test is a test of the null hypothesis that the responses at the different doses are all the same. The alternative hypothesis for ANOVA is that the responses are not all the same, with no restriction on the direction of change of the responses.
+
+The two-sided William’s trend test compares a null hypothesis of no dose response with an alternative hypothesis of monotonically increasing or monotonically decreasing response (i.e., a response that either never decreases with increasing dose, or never decreases with increasing dose, with at least one change in response with increasing dose). An isotonic regression (nonparametric regression that fits a monotonic response to the data) is used to obtain estimates of dose specific response and resulting test statistics.
 
 ORIOGEN utilizes non-parametric to simultaneously identify significant genes and groups them according to various patterns of inequalities. In the implementation of ORIOGEN in BMDExpress 2, the overall significance p-value for a gene is computed by testing null hypothesis of no dose response against union of alternate dose response profiles (such as monotone, umbrella shaped etc.).  This method  maximizes computation efficiency by utilizing adaptive bootstrap techniques during significance p-value computation and multiple correction stages. 
 
@@ -22,10 +24,10 @@ Configure ANOVA/Williams and Fold Change options. Click 'Start'.
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/popup-anova-parameters.png)
 
-### Oriogen Options
+### ORIOGEN Options
 
 -   **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
--   **Number of Initial Bootstrap Samples:** Oriogen uses an adaptive bootstrap p-value computation to maximize computational efficiency. This setting reflects the minimum number of bootstrap samples used to compute the p-value for all the probes
+-   **Number of Initial Bootstrap Samples:** ORIOGEN uses an adaptive bootstrap p-value computation to maximize computational efficiency. This option sets the starting number of bootstrap samples used to compute the p-value for all the probes. ORIOGEN will start with this number of bootstrap samples and then gradually increase it, if necessary, until the number of samples reaches the maximum (set in the next option).
 -   **Number of Maximum Bootstrap Samples:** Maximum number of bootstrap samples used to compute the p-values for all the probes
 -   **Shrinkage Adjustment Percentile:** Used to control for false positives that can be identified when probes exhibit minimal variability. Default is set to 5.0, which reflects 5th percentile standard deviation of all probes in the data set. As the parameter fewer probes are likely to pass the filter. 
 -   **Multiple Testing Correction:** False discovery rate correction.[2]
@@ -57,7 +59,7 @@ Results are tabulated in the results table. Output consists of:
 -   **Max Fold Change Value:** Maximum value for all fold change dose levels.
 -   **Max Fold Change Value Unsigned:** Absolute value of the Maximum value for all fold change dose levels.
 -   **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
--   **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and "D" indicates down-regulation. Each dose is compared to the previous dose. FOr example if you run a 4 dose study including "0" dose the profile of UUD indicates that the probe trend increased for the first 2 positive dose levels and decreased at the 3rd (Oriogen only)
+-   **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and "D" indicates down-regulation. Each dose is compared to the previous dose. For example if you run a 4 dose study including "0" dose the profile of UUD indicates that the probe trend increased for the first 2 positive dose levels and decreased at the 3rd (ORIOGEN only)
 
 ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/main-anova-complete.png)
 
@@ -104,4 +106,4 @@ These parameters are changed via the [filter panel](Overview-of-the-Main-View#fi
 -   **Max Fold Change Unsigned**
 -   **Probe ID**
 -   **Unadjusted P-Value**
--   **Profile** (Oriogen only)
+-   **Profile** (ORIOGEN only)
