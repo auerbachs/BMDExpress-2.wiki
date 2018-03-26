@@ -40,3 +40,9 @@
     - [Supported Gene Expression Platforms](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#supported-microarrays)
     - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#incorporated-softwaredatabases)
     - [Citations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#citations)
+* [[Command Line]]
+    - [Overview](https://github.com/auerbachs/BMDExpress-2.0/wiki#commandline-overview)
+    - [Analyze](https://github.com/auerbachs/BMDExpress-2.0/wiki#commandline-analyze)
+    - [Query](https://github.com/auerbachs/BMDExpress-2.0/wiki#commandline-query)
+    - [Export](https://github.com/auerbachs/BMDExpress-2.0/wiki#commandline-export)
+    - [Delete](https://github.com/auerbachs/BMDExpress-2.0/wiki##commandline-delete)
