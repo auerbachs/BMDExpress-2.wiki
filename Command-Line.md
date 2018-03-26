@@ -1,6 +1,6 @@
 ## Overview
 
-The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: analyze, query, export, and delete. 
+The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: ``analyze``, ``query``, ``export``, and ``delete``. 
 
 ## Analyze
 
@@ -20,15 +20,15 @@ The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpres
 
 ``--config-file``
 
-The configuration file has four main configuration sections which are expressionDataConfigs, preFilterConfigs, bmdsConfigs, and categoryAnalysisConfigs.
+The configuration file has four main configuration sections which are ``expressionDataConfigs``, ``preFilterConfigs``, ``bmdsConfigs``, and ``categoryAnalysisConfigs``.
 
-The expressionDataConfig section is used to detail the initial input file containing the expression data. It contains fields to describe the platform the data comes from as well as whether or not the data was log transformed or not. Each instance of this section will create a single expression data output in the final bm2 file. 
+The ``expressionDataConfig`` section is used to detail the initial input file containing the expression data. It contains fields to describe the platform the data comes from as well as whether or not the data was log transformed or not. Each instance of this section will create a single expression data output in the final bm2 file. 
 
-The next section is the preFilterConfigs section. This section is used to describe the different prefilters that should be used on the initial expression data before running the BMD Analysis. There is a choice between three different prefilters which are anova, williams, and oriogen.  Each instance of this section will create a single prefilter output corresponding to the type of prefilter chosen. 
+The next section is the ``preFilterConfigs`` section. This section is used to describe the different prefilters that should be used on the initial expression data before running the BMD Analysis. There is a choice between three different prefilters which are ``anova``, ``williams``, and ``oriogen``.  Each instance of this section will create a single prefilter output corresponding to the type of prefilter chosen. 
 
-The next section is the bmdsConfigs which outlines the details for the BMDAnalysis. This section has three different sub sections which are the modelConfigs, bmdsBestModelSelection, and bmdsInputConfigs. Many instances of the modelConfigs can be used to evaluate a variety of models. However, only one instance of the other two sub sections is necessary. Each instance of the overall bmdsConfig section will generate a Benchmark Dose Analysis output in the bm2 file.
+The next section is the ``bmdsConfigs`` which outlines the details for the BMDAnalysis. This section has three different sub sections which are the ``modelConfigs``, ``bmdsBestModelSelection``, and ``bmdsInputConfigs``. Many instances of the modelConfigs can be used to evaluate a variety of models. However, only one instance of the other two sub sections is necessary. Each instance of the overall ``bmdsConfigs`` section will generate a Benchmark Dose Analysis output in the bm2 file.
 
-The last section is the categoryAnalysisConfigs which is used to define any category analyses you would like to compute on any previously generated BMDAnalysis file. There is a choice between three different category analysis types which are “defined”, “go”, and “pathway”. Each instance of this section will take a specified BMDAnalysis file and generate a single Functional Classification output in the bm2 file.
+The last section is the ``categoryAnalysisConfigs`` which is used to define any category analyses you would like to compute on any previously generated BMDAnalysis file. There is a choice between three different category analysis types which are ``defined``, ``go``, and ``pathway``. Each instance of this section will take a specified BMDAnalysis file and generate a single Functional Classification output in the bm2 file.
 
  The full list of fields for each section can be found below:
 
@@ -100,7 +100,7 @@ The last section is the categoryAnalysisConfigs which is used to define any cate
 
 ## Query
 
-The query command lets you print the names of all analyses from a given group out to the command line. This command takes two inputs, analysis-group, input-bm2 with the following form:
+The query command lets you print the names of all analyses from a given group out to the command line. This command takes two inputs, ``analysis-group``, ``input-bm2`` with the following form:
 
 ``bmdexpress2-cmd query --analysis-group <GROUP> --input-bm2 <BM2FILE>``
 
@@ -111,7 +111,7 @@ The query command lets you print the names of all analyses from a given group ou
 
 ## Export
 
-The export command lets you export specific analyses from a given project out to a file. This command takes three inputs, analysis-group, input-bm2, output-file, with an optional fourth, analysis-name. If the analysis name is left out, then all the analyses in the group are exported into a single file. The specific command has the following form:
+The export command lets you export specific analyses from a given project out to a file. This command takes three inputs, ``analysis-group``, ``input-bm2``, ``output-file``, with an optional fourth, ``analysis-name``. If the ``analysis-name`` is left out, then all the analyses in the group are exported into a single file. The specific command has the following form:
 
 ``bmdexpress2-cmd export --analysis-group <GROUP> [--analysis-name <NAME>] --input-bm2 <BM2FILE> --output-file-name <OUTPUT>``
 
@@ -127,7 +127,7 @@ The export command lets you export specific analyses from a given project out to
 
 ## Delete
 
-The delete command lets you delete specific analyses from a given project. This command takes three inputs, analysis-group, analysis-name, and input-bm2 in the following form:
+The delete command lets you delete specific analyses from a given project. This command takes three inputs, ``analysis-group``, ``analysis-name``, and ``input-bm2`` in the following form:
 
 ``bmdexpress2-cmd delete --analysis-group <GROUP> --analysis-name <NAME> --input-bm2 <BM2FILE>``
 
