@@ -41,7 +41,7 @@
     - [Incorporated Software & Databases](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#incorporated-softwaredatabases)
     - [Citations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#citations)
 * [[Command Line]]
-    - [Overview](https://github.com/auerbachs/BMDExpress-2.0/wiki/Command-Line#command-line)
+    - [Overview](https://github.com/auerbachs/BMDExpress-2.0/wiki/Command-Line#overview)
     - [Analyze](https://github.com/auerbachs/BMDExpress-2.0/wiki/Command-Line#analyze)
     - [Query](https://github.com/auerbachs/BMDExpress-2.0/wiki/Command-Line#query)
     - [Export](https://github.com/auerbachs/BMDExpress-2.0/wiki/Command-Line#export)
