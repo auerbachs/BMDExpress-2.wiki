@@ -61,10 +61,20 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
     * ``degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
   * ``bmdsBestModelSelection``*
     * ``bestPolyTest``* - Choice between (``1`` | ``2``)
+      * ``1`` - Nested Chi Square
+      * ``2`` - Lowest AIC
     * ``pValueCutOff``* - Numeric value
     * ``flagHillWithKParameter``* - Choice between (``true`` | ``false``)
     * ``kParameterValue``* - Choice between (``1`` | ``2`` | ``3``)
+      * ``1`` - Lowest Positive Dose
+      * ``2`` - 1/2 of Lowest Positive Dose
+      * ``3`` - 1/3 of Lowest Positive Dose
     * ``bestModelSelectionWithFlaggedHill``* - Choice between (``1`` | ``2`` | ``3`` | ``4`` | ``5``)
+      * ``1`` - Include Flagged Hill
+      * ``2`` - Exclude Flagged Hill from Best Models
+      * ``3`` - Exclude All Hill from Best Models 
+      * ``4`` - Modify BMD if Flagged Hill as Best Model
+      * ``5`` - Select Next Best Model with P-Value > 0.05
     * ``modifyFlaggedHillWtihFractionMinBMD``* - Numeric value
   * ``bmdsInputConfig``*
     * ``maxIterations``* - Integer value
