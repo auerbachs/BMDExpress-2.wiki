@@ -1,10 +1,21 @@
-## Command Line
+# Command Line
 
 The BMDExpress Command line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: analyze, delete, export, and query. 
 
-### Analyze
+## Analyze
 
-The analyze command lets you perform a full analysis going through the entire BMDExpress workflow in a single command. It takes a single JSON configuration file as input with the following command:
+
+### Example Configuration Files
+-   [Example config file that reads expression data from a directory. ](https://github.com/auerbachs/BMDExpress-2/blob/master/analyze-config1.json)
+
+-   [Example config file that reads expression data from specified files. ](https://github.com/auerbachs/BMDExpress-2/blob/master/analyze-config2.json)
+
+-   [Defined category analysis files to use with example analyze config files. ](https://github.com/auerbachs/BMDExpress-2/blob/master/defined-category-for-example-cli-analyze.zip)
+
+-   [Expression data files to use with example analyze config files. ](https://github.com/auerbachs/BMDExpress-2/blob/master/expression-data-for-example-cli-analyze.zip)
+
+
+
 bmdexpress2-cmd analyze --config-file
 
 --config-file
