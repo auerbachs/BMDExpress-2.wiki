@@ -1,9 +1,8 @@
-Command Line
---------------------------
+## Command Line
 
 The BMDExpress Command line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: analyze, delete, export, and query. 
 
-# Analyze
+### Analyze
 
 The analyze command lets you perform a full analysis going through the entire BMDExpress workflow in a single command. It takes a single JSON configuration file as input with the following command:
 bmdexpress2-cmd analyze --config-file
@@ -88,7 +87,7 @@ The last section is the categoryAnalysisConfigs which is used to define any cate
   * overwrite - Choice between (true | false)
 
 
-# Query
+## Query
 
 The query command lets you print the names of all analyses from a given group out to the command line. This command takes two inputs, analysis-group, input-bm2 with the following form:
 
@@ -99,7 +98,7 @@ input-bm2 : This is the bm2 file that contains the project you are working on
 analysis-group: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
 
 
-# Export
+## Export
 
 The export command lets you export specific analyses from a given project out to a file. This command takes three inputs, analysis-group, input-bm2, output-file, with an optional fourth, analysis-name. If the analysis name is left out, then all the analyses in the group are exported into a single file. The specific command has the following form:
 
@@ -115,7 +114,7 @@ output-file-name: The name of the file that will be output
 
 
 
-# Delete
+## Delete
 
 The delete command lets you delete specific analyses from a given project. This command takes three inputs, analysis-group, analysis-name, and input-bm2 in the following form:
 
