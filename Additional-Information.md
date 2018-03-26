@@ -308,6 +308,8 @@ Incorporated Software/Databases
 -   [Gene Ontology](http://www.geneontology.org/). \[Creative Commons Attribution 4.0 Unported License\] (http://www.geneontology.org/page/use-and-license).
 -   [DONLP2 optimizer](http://www.mathematik.tu-darmstadt.de/fbereiche/numerik/staff/spellucci/DONLP2/) - DONLP2 and DONLP2_INTV_DYN -- Copyright by P. Spellucci. DONLP2 is restricted to non-commercial use by the author's copyright.
 
+-  [ install4j](https://www.ej-technologies.com/products/install4j/overview.html) -- BMDExpress 2 installation packages are generated with install4j's multi-platform installer builder.
+
 Citations
 =========
 
