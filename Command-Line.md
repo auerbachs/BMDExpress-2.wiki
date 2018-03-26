@@ -16,9 +16,9 @@ The BMDExpress Command line gives access to the full workflow of the BMDExpress 
 
 
 
-bmdexpress2-cmd analyze --config-file
+``bmdexpress2-cmd analyze --config-file``
 
---config-file
+``--config-file``
 
 The configuration file has four main configuration sections which are expressionDataConfigs, preFilterConfigs, bmdsConfigs, and categoryAnalysisConfigs.
 
@@ -33,95 +33,95 @@ The last section is the categoryAnalysisConfigs which is used to define any cate
  The full list of fields for each section can be found below:
 
 (* indicate required fields)
-* expressionDataConfigs
-  * inputFileName* - The file or directory with files to import
-  * outputName - If not specified, the imported filename will be used
-  * platform* - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
-  * logTransformation* - Choice between (NONE | BASE2 | BASE10 | NATURAL)
-* preFilterConfigs
-  * @type* - Choice between (“anova” | “williams” | “oriogen”)
-  * inputName - If not specified, runs filter on all expression data sets
-  * outputName - If not specified, assigns a default name
-  * pValueCutoff* - Numeric value between 0 - 1
-  * useMultipleTestingCorrection* - Choice between (true | false)
-  * filterOutControlGenes* - Choice between (true | false)
-  * useFoldChange* - Choice between (true | false)
-  * foldChange* - Numeric value
-  * numberOfPermutations* - Integer value [Only for Williams]
-  * initialBootstraps* - Integer value [Only for Oriogen]
-  * maxBootstraps* - Integer value [Only for Oriogen]
-  * s0Adjustment* - Numeric value [Only for Oriogen]
-* bmdsConfigs
-  * modelConfigs*
-    * @type* - Choice between (“poly” | “power” | “exp” | “hill”)
-    * ExpModel* - Choice between (2 | 3 | 4 | 5) [Only for exponential]
-    * Degree* - Choice between (1 | 2 | 3 | 4) [Only for poly]
-  * bmdsBestModelSelection*
-    * bestPolyTest* - Choice between (1 | 2)
-    * pValueCutOff* - Numeric value
-    * flagHillWithKParameter* - Choice between (true | false)
-    * kParameterValue* - Choice between (1 | 2 | 3)
-    * bestModelSelectionWithFlaggedHill* - Choice between (1 | 2 | 3 | 4 | 5)
-    * modifyFlaggedHillWtihFractionMinBMD* - Numeric value
-  * bmdsInputConfig*
-    * maxIterations* - Integer value
-    * confidenceLevel* - Numeric value
-    * constantVariance - Choice between (true | false)
-    * restrictPower - Choice between (true | false)
-    * bmrFactor* - Numeric value
-  * inputCategory* - Choice between (“anova” | “williams” | “oriogen” | “expression”)
-  * inputName - If not specified, runs all “inputCategory” datasets
-  * outputName - If not specified, outputs default name
-  * killTime – number of seconds to allow models to run before destroying them. (default 600)
-  * numberOfThreads* - Integer value
-* categoryAnalysisConfigs
-  * @type* - Choice between (“defined” | “go” | “pathway”)
-  * inputName - If not specified, then all bmd analysis is run
-  * outputName - If not specified, then default name is assigned
-  * removePromiscuousProbes* - Choice between (true | false)
-  * removeBMDGreaterHighDose* -
-  * identifyConflictingProbeSets* -
-  * correlationCutoffForConflictingProbeSets* -
-  * bmdPValueCutoff - Numeric value
-  * bmdBMDLRatioMin - Numeric value
-  * bmduBMDRatioMin - Numeric value
-  * nFoldBelowLowestDose - Numeric value
-  * maxFoldChange - Numeric value
-  * prefilterPValueMin - Numeric value
-  * probeFilepath* - File path to probe to gene mapping [Only for defined]
-  * categoryFilepath* - File path to the gene to category mapping [Only for defined]
-  * goCategory* - Choice between (universal | biological_process | molecular_function | cellular components) [Only for GO]
-  * signalingPathway* - REACTOME [Only for pathway]
-* additional configs
-  * bm2FileName - The file name of the bm2 file that will be outputted
-  * jsonExportFileName - The file name of the json export file
-  * overwrite - Choice between (true | false)
+* ``bm2FileName`` - The file name of the bm2 file that will be outputted
+* ``jsonExportFileName`` - The file name of the json export file
+* ``overwrite`` - Choice between (true | false)
+* ``expressionDataConfigs``
+  * ``inputFileName``* - The file or directory with files to import
+  * ``outputName`` - If not specified, the imported filename will be used
+  * ``platform``* - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
+  * ``logTransformation``* - Choice between (NONE | BASE2 | BASE10 | NATURAL)
+* ``preFilterConfigs``
+  * ``@type``* - Choice between (“anova” | “williams” | “oriogen”)
+  * ``inputName`` - If not specified, runs filter on all expression data sets
+  * ``outputName`` - If not specified, assigns a default name
+  * ``pValueCutoff``* - Numeric value between 0 - 1
+  * ``useMultipleTestingCorrection``* - Choice between (true | false)
+  * ``filterOutControlGenes``* - Choice between (true | false)
+  * ``useFoldChange``* - Choice between (true | false)
+  * ``foldChange``* - Numeric value
+  * ``numberOfPermutations``* - Integer value [Only for Williams]
+  * ``initialBootstraps``* - Integer value [Only for Oriogen]
+  * ``maxBootstraps``* - Integer value [Only for Oriogen]
+  * ``s0Adjustment``* - Numeric value [Only for Oriogen]
+* ``bmdsConfigs``
+  * ``modelConfigs``*
+    * ``@type``* - Choice between (“poly” | “power” | “exp” | “hill”)
+    * ``ExpModel``* - Choice between (2 | 3 | 4 | 5) [Only for exponential]
+    * ``Degree``* - Choice between (1 | 2 | 3 | 4) [Only for poly]
+  * ``bmdsBestModelSelection``*
+    * ``bestPolyTest``* - Choice between (1 | 2)
+    * ``pValueCutOff``* - Numeric value
+    * ``flagHillWithKParameter``* - Choice between (true | false)
+    * ``kParameterValue``* - Choice between (1 | 2 | 3)
+    * ``bestModelSelectionWithFlaggedHill``* - Choice between (1 | 2 | 3 | 4 | 5)
+    * ``modifyFlaggedHillWtihFractionMinBMD``* - Numeric value
+  * ``bmdsInputConfig``*
+    * ``maxIterations``* - Integer value
+    * ``confidenceLevel``* - Numeric value
+    * ``constantVariance`` - Choice between (true | false)
+    * ``restrictPower`` - Choice between (true | false)
+    * ``bmrFactor``* - Numeric value
+  * ``inputCategory``* - Choice between (“anova” | “williams” | “oriogen” | “expression”)
+  * ``inputName`` - If not specified, runs all “inputCategory” datasets
+  * ``outputName`` - If not specified, outputs default name
+  * ``killTime`` – number of seconds to allow models to run before destroying them. (default 600)
+  * ``numberOfThreads``* - Integer value
+* ``categoryAnalysisConfigs``
+  * ``@type``* - Choice between (“defined” | “go” | “pathway”)
+  * ``inputName`` - If not specified, then all bmd analysis is run
+  * ``outputName`` - If not specified, then default name is assigned
+  * ``removePromiscuousProbes``* - Choice between (true | false)
+  * ``removeBMDGreaterHighDose``* -
+  * ``identifyConflictingProbeSets``* -
+  * ``correlationCutoffForConflictingProbeSets``* -
+  * ``bmdPValueCutoff`` - Numeric value
+  * ``bmdBMDLRatioMin`` - Numeric value
+  * ``bmduBMDRatioMin`` - Numeric value
+  * ``nFoldBelowLowestDose`` - Numeric value
+  * ``maxFoldChange`` - Numeric value
+  * ``prefilterPValueMin`` - Numeric value
+  * ``probeFilepath``* - File path to probe to gene mapping [Only for defined]
+  * ``categoryFilepath``* - File path to the gene to category mapping [Only for defined]
+  * ``goCategory``* - Choice between (universal | biological_process | molecular_function | cellular components) [Only for GO]
+  * ``signalingPathway``* - REACTOME [Only for pathway]
+
 
 
 ## Query
 
 The query command lets you print the names of all analyses from a given group out to the command line. This command takes two inputs, analysis-group, input-bm2 with the following form:
 
-bmdexpress2-cmd query --analysis-group <GROUP> --input-bm2 <BM2FILE>
+``bmdexpress2-cmd query --analysis-group <GROUP> --input-bm2 <BM2FILE>``
 
-input-bm2 : This is the bm2 file that contains the project you are working on
+``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-analysis-group: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
 
 
 ## Export
 
 The export command lets you export specific analyses from a given project out to a file. This command takes three inputs, analysis-group, input-bm2, output-file, with an optional fourth, analysis-name. If the analysis name is left out, then all the analyses in the group are exported into a single file. The specific command has the following form:
 
-bmdexpress2-cmd export --analysis-group <GROUP> [--analysis-name <NAME>] --input-bm2 <BM2FILE> --output-file-name <OUTPUT>
+``bmdexpress2-cmd export --analysis-group <GROUP> [--analysis-name <NAME>] --input-bm2 <BM2FILE> --output-file-name <OUTPUT>``
 
-input-bm2 : This is the bm2 file that contains the project you are working on
+``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-analysis-group: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
 
-analysis- name: The name of the specific analysis that you want to delete
+``analysis-name``: The name of the specific analysis that you want to delete
 
-output-file-name: The name of the file that will be output
+``output-file-name``: The name of the file that will be output
 
 
 
@@ -129,13 +129,13 @@ output-file-name: The name of the file that will be output
 
 The delete command lets you delete specific analyses from a given project. This command takes three inputs, analysis-group, analysis-name, and input-bm2 in the following form:
 
-bmdexpress2-cmd delete --analysis-group <GROUP> --analysis-name <NAME> --input-bm2 <BM2FILE>
+``bmdexpress2-cmd delete --analysis-group <GROUP> --analysis-name <NAME> --input-bm2 <BM2FILE>``
 
-input-bm2 : This is the bm2 file that contains the project you are working on
+``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-analysis-group: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
 
-analysis- name: The name of the specific analysis that you want to delete
+``analysis-name``: The name of the specific analysis that you want to delete
 
 
 
