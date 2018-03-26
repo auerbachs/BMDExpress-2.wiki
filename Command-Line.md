@@ -35,20 +35,20 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
 (* indicate required fields)
 * ``bm2FileName`` - The file name of the bm2 file that will be outputted
 * ``jsonExportFileName`` - The file name of the json export file
-* ``overwrite`` - Choice between (true | false)
+* ``overwrite`` - Choice between (``true`` | ``false``)
 * ``expressionDataConfigs``
   * ``inputFileName``* - The file or directory with files to import
   * ``outputName`` - If not specified, the imported filename will be used
   * ``platform``* - The name of the platform ([Use ID column from annotations table](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#supported-microarrays))
-  * ``logTransformation``* - Choice between (NONE | BASE2 | BASE10 | NATURAL)
+  * ``logTransformation``* - Choice between (``NONE`` | ``BASE2`` | ``BASE10`` | ``NATURAL``)
 * ``preFilterConfigs``
-  * ``@type``* - Choice between (“anova” | “williams” | “oriogen”)
+  * ``@type``* - Choice between (``anova`` | ``williams`` | ``oriogen``)
   * ``inputName`` - If not specified, runs filter on all expression data sets
   * ``outputName`` - If not specified, assigns a default name
   * ``pValueCutoff``* - Numeric value between 0 - 1
-  * ``useMultipleTestingCorrection``* - Choice between (true | false)
-  * ``filterOutControlGenes``* - Choice between (true | false)
-  * ``useFoldChange``* - Choice between (true | false)
+  * ``useMultipleTestingCorrection``* - Choice between (``true`` | ``false``)
+  * ``filterOutControlGenes``* - Choice between (``true`` | ``false``)
+  * ``useFoldChange``* - Choice between (``true`` | ``false``)
   * ``foldChange``* - Numeric value
   * ``numberOfPermutations``* - Integer value [Only for Williams]
   * ``initialBootstraps``* - Integer value [Only for Oriogen]
@@ -56,32 +56,32 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``s0Adjustment``* - Numeric value [Only for Oriogen]
 * ``bmdsConfigs``
   * ``modelConfigs``*
-    * ``@type``* - Choice between (“poly” | “power” | “exp” | “hill”)
-    * ``ExpModel``* - Choice between (2 | 3 | 4 | 5) [Only for exponential]
-    * ``Degree``* - Choice between (1 | 2 | 3 | 4) [Only for poly]
+    * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
+    * ``ExpModel``* - Choice between (``2`` | ``3`` | ``4`` | ``5``) [Only for exponential]
+    * ``Degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
   * ``bmdsBestModelSelection``*
-    * ``bestPolyTest``* - Choice between (1 | 2)
+    * ``bestPolyTest``* - Choice between (``1`` | ``2``)
     * ``pValueCutOff``* - Numeric value
-    * ``flagHillWithKParameter``* - Choice between (true | false)
-    * ``kParameterValue``* - Choice between (1 | 2 | 3)
-    * ``bestModelSelectionWithFlaggedHill``* - Choice between (1 | 2 | 3 | 4 | 5)
+    * ``flagHillWithKParameter``* - Choice between (``true`` | ``false``)
+    * ``kParameterValue``* - Choice between (``1`` | ``2`` | ``3``)
+    * ``bestModelSelectionWithFlaggedHill``* - Choice between (``1`` | ``2`` | ``3`` | ``4`` | ``5``)
     * ``modifyFlaggedHillWtihFractionMinBMD``* - Numeric value
   * ``bmdsInputConfig``*
     * ``maxIterations``* - Integer value
     * ``confidenceLevel``* - Numeric value
-    * ``constantVariance`` - Choice between (true | false)
-    * ``restrictPower`` - Choice between (true | false)
+    * ``constantVariance`` - Choice between (``true`` | ``false``)
+    * ``restrictPower`` - Choice between (``true`` | ``false``)
     * ``bmrFactor``* - Numeric value
-  * ``inputCategory``* - Choice between (“anova” | “williams” | “oriogen” | “expression”)
+  * ``inputCategory``* - Choice between (``anova`` | ``williams`` | ``oriogen`` | ``expression``)
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
   * ``killTime`` – number of seconds to allow models to run before destroying them. (default 600)
   * ``numberOfThreads``* - Integer value
 * ``categoryAnalysisConfigs``
-  * ``@type``* - Choice between (“defined” | “go” | “pathway”)
+  * ``@type``* - Choice between (``defined`` | ``go`` | ``pathway``)
   * ``inputName`` - If not specified, then all bmd analysis is run
   * ``outputName`` - If not specified, then default name is assigned
-  * ``removePromiscuousProbes``* - Choice between (true | false)
+  * ``removePromiscuousProbes``* - Choice between (``true`` | ``false``)
   * ``removeBMDGreaterHighDose``* -
   * ``identifyConflictingProbeSets``* -
   * ``correlationCutoffForConflictingProbeSets``* -
@@ -93,7 +93,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``prefilterPValueMin`` - Numeric value
   * ``probeFilepath``* - File path to probe to gene mapping [Only for defined]
   * ``categoryFilepath``* - File path to the gene to category mapping [Only for defined]
-  * ``goCategory``* - Choice between (universal | biological_process | molecular_function | cellular components) [Only for GO]
+  * ``goCategory``* - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
   * ``signalingPathway``* - REACTOME [Only for pathway]
 
 
