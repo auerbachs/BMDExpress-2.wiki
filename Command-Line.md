@@ -106,7 +106,7 @@ The query command lets you print the names of all analyses from a given group ou
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (``expression`` | ``anova`` | ``williams`` | ``oriogen`` | ``bmd`` | ``categorical``)
 
 
 ## Export
@@ -117,7 +117,7 @@ The export command lets you export specific analyses from a given project out to
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (``expression`` | ``anova`` | ``williams`` | ``oriogen`` | ``bmd`` | ``categorical``)
 
 ``analysis-name``: The name of the specific analysis that you want to delete
 
@@ -133,7 +133,7 @@ The delete command lets you delete specific analyses from a given project. This 
 
 ``input-bm2`` : This is the bm2 file that contains the project you are working on
 
-``analysis-group``: Choice from (“expression” | “anova” | “williams” | “oriogen” | “bmd” | “categorical”)
+``analysis-group``: Choice from (``expression`` | ``anova`` | ``williams`` | ``oriogen`` | ``bmd`` | ``categorical``)
 
 ``analysis-name``: The name of the specific analysis that you want to delete
 
