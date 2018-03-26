@@ -57,8 +57,8 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
 * ``bmdsConfigs``
   * ``modelConfigs``*
     * ``@type``* - Choice between (``poly`` | ``power`` | ``exp`` | ``hill``)
-    * ``ExpModel``* - Choice between (``2`` | ``3`` | ``4`` | ``5``) [Only for exponential]
-    * ``Degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
+    * ``expModel``* - Choice between (``2`` | ``3`` | ``4`` | ``5``) [Only for exponential]
+    * ``degree``* - Choice between (``1`` | ``2`` | ``3`` | ``4``) [Only for poly]
   * ``bmdsBestModelSelection``*
     * ``bestPolyTest``* - Choice between (``1`` | ``2``)
     * ``pValueCutOff``* - Numeric value
