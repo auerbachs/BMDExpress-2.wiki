@@ -1,6 +1,6 @@
 ## Overview
 
-The BMDExpress Command line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: analyze, delete, export, and query. 
+The BMDExpress Command line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: analyze, query, export, and delete. 
 
 ## Analyze
 
