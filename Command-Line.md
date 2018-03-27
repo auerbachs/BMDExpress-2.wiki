@@ -2,7 +2,16 @@
 
 The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpress application without having to navigate through a GUI. The results produced from the command line version can then be easily imported back into the application if the need arises. The command line can be run in 4 different modes: ``analyze``, ``query``, ``export``, and ``delete``. 
 
+### Video Tutorials
+
+[Video tutorial demonstrating how to access the command line version(https://www.youtube.com/watch?v=NZgHnV3ZXaw&index=17&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+
+[Video tutorial demonstrating how to analyze data with command line version(https://www.youtube.com/watch?v=HJPcigf4dTE&t=0s&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=18)
+
+
 ## Analyze
+
+
 
 
 ### Example Configuration Files
