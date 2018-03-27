@@ -4,11 +4,11 @@ The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpres
 
 ### Video Tutorials
 
-[Video tutorial demonstrating how to access the command line version(https://www.youtube.com/watch?v=NZgHnV3ZXaw&index=17&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+[Video tutorial demonstrating how to access the command line version](https://www.youtube.com/watch?v=NZgHnV3ZXaw&index=17&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-[Video tutorial demonstrating how to analyze data with command line version(https://www.youtube.com/watch?v=HJPcigf4dTE&t=0s&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=18)
+[Video tutorial demonstrating how to analyze data with command line version](https://www.youtube.com/watch?v=HJPcigf4dTE&t=0s&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc&index=18)
 
-[Video tutorial demonstrating how to export, delete and query a bm2 file(https://www.youtube.com/watch?v=9W_Vkc7UJo4&index=19&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
+[Video tutorial demonstrating how to export, delete and query a bm2 file](https://www.youtube.com/watch?v=9W_Vkc7UJo4&index=19&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 
 ## Analyze
