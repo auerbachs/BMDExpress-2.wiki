@@ -31,7 +31,7 @@ The BMDExpress 2 Command Line gives access to the full workflow of the BMDExpres
 
 The configuration file has four main configuration sections which are ``expressionDataConfigs``, ``preFilterConfigs``, ``bmdsConfigs``, and ``categoryAnalysisConfigs``.
 
-The ``expressionDataConfig`` section is used to detail the initial input file containing the expression data. It contains fields to describe the platform the data comes from as well as whether or not the data was log transformed or not. Each instance of this section will create a single expression data output in the final bm2 file. 
+The ``expressionDataConfigs`` section is used to detail the initial input file containing the expression data. It contains fields to describe the platform the data comes from as well as whether or not the data was log transformed or not. Each instance of this section will create a single expression data output in the final bm2 file. 
 
 The next section is the ``preFilterConfigs`` section. This section is used to describe the different prefilters that should be used on the initial expression data before running the BMD Analysis. There is a choice between three different prefilters which are ``anova``, ``williams``, and ``oriogen``.  Each instance of this section will create a single prefilter output corresponding to the type of prefilter chosen. 
 
