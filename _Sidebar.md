@@ -19,16 +19,16 @@
 * [[How to Use the Application]]
     - [Update Annotations](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#update-annotations)
     - [Import Dose-Response Data](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#import-dose-response-data)
-* [[Prefilter: Statistical and Fold Change Filtering]]
-    - [One-Way ANOVA / Williams Trend Test Options](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#one-way-anova--williams-trend-test-options)
-    - [Oriogen Options](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#oriogen-options)
-    - [Data Filtering Results](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#data-filtering-results)
-    - [Statistical Filtering Visualizations](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filtering-visualizations)
+* [[Statistical and Fold Change Prefiltering]]
+    - [One-Way ANOVA / Williams Trend Test Options](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and Fold-Change-Prefiltering#one-way-anova--williams-trend-test-options)
+    - [Oriogen Options](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#oriogen-options)
+    - [Data Filtering Results](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#data-filtering-results)
+    - [Statistical Filtering Visualizations](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
     - [Benchmark Dose Data Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
     - [Benchmark Dose Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
-    - [Statistical Filter Visualization Filters](https://github.com/auerbachs/BMDExpress-2/wiki/Prefilter:-Statistical-and-Fold-Change-Filtering#statistical-filter-visualization-filters)
+    - [Statistical Filter Visualization Filters](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filter-visualization-filters)
 * [[Functional Classifications]]
     - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
     - [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
