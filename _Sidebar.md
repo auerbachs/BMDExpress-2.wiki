@@ -20,7 +20,7 @@
     - [Update Annotations](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#update-annotations)
     - [Import Dose-Response Data](https://github.com/auerbachs/BMDExpress-2.0/wiki/How-to-Use-the-Application/#import-dose-response-data)
 * [[Statistical and Fold Change Prefiltering]]
-    - [One-Way ANOVA / Williams Trend Test Options](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and Fold-Change-Prefiltering#one-way-anova--williams-trend-test-options)
+    - [One-Way ANOVA / Williams Trend Test Options](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#one-way-anova--williams-trend-test-options)
     - [Oriogen Options](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#oriogen-options)
     - [Data Filtering Results](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#data-filtering-results)
     - [Statistical Filtering Visualizations](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
