@@ -95,6 +95,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``inputName`` - If not specified, runs all “inputCategory” datasets
   * ``outputName`` - If not specified, outputs default name
   * ``killTime`` – number of seconds to allow models to run before destroying them. (default 600)
+  * ``tmpFolder`` – override the temp folder used to read and write bmds model files.  The specified folder also needs to allow execution of programs because it will also store a copy of the model executables.  This option helps when running massive parallel instances of the software and greatly reduces file input/output to a home directory.
   * ``numberOfThreads``* - Integer value
 * ``categoryAnalysisConfigs``
   * ``@type``* - Choice between (``defined`` | ``go`` | ``pathway``)
