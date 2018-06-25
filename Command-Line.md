@@ -45,6 +45,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
 * ``bm2FileName`` - The file name of the bm2 file that will be outputted
 * ``jsonExportFileName`` - The file name of the json export file
 * ``overwrite`` - Choice between (``true`` | ``false``)
+* ``basePath`` – override the default base path for storing meta data and annotation files for bmdexpress2. The default location is in the user home directory under "bmdexpress2."  This option allows localization of file input/output for running many instances of the application in massive parallel on many compute nodes.
 * ``expressionDataConfigs``
   * ``inputFileName``* - The file or directory with files to import
   * ``outputName`` - If not specified, the imported filename will be used
