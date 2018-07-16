@@ -208,7 +208,7 @@ The tabular output from functional classification analysis consists of an identi
 
 Default visualizations are:
 
--   **BMD Median Accumulation Plot:** A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD &lt;= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets have the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
+-   **BMD Median Accumulation Plot:** A data point represents the number of gene sets (or probes in the BMD Analysis results view) that have BMD &lt;= the corresponding value on the horizontal axis. Note: Sudden y-axis jumps in the accumulation plot are indicative of multiple gene sets having the same median or mean BMD, BMDL or BMDU. Mouse over the spot at the bottom of the sudden increase to see the gene sets with the same BMD values.
 
     ![](https://github.com/auerbachs/BMDExpress-2.0/blob/master/media/fc-charts/bmd-median-accumulation-plot.png)
 
