@@ -103,9 +103,9 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``inputName`` - If not specified, then all bmd analysis is run
   * ``outputName`` - If not specified, then default name is assigned
   * ``removePromiscuousProbes``* - Choice between (``true`` | ``false``)
-  * ``removeBMDGreaterHighDose``* -
-  * ``identifyConflictingProbeSets``* -
-  * ``correlationCutoffForConflictingProbeSets``* -
+  * ``removeBMDGreaterHighDose``* - Choice between (``true`` | ``false``)
+  * ``identifyConflictingProbeSets``* - Choice between (``true`` | ``false``)
+  * ``correlationCutoffForConflictingProbeSets``* - Numeric value
   * ``bmdPValueCutoff`` - Numeric value
   * ``bmdBMDLRatioMin`` - Numeric value
   * ``bmduBMDRatioMin`` - Numeric value
@@ -114,6 +114,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``prefilterPValueMin`` - Numeric value
   * ``probeFilepath``* - File path to probe to gene mapping [Only for defined]
   * ``categoryFilepath``* - File path to the gene to category mapping [Only for defined]
+  * ``deduplicateGeneSets``* - Choice between (``true`` | ``false``)
   * ``goCategory``* - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
   * ``signalingPathway``* - ``REACTOME`` [Only for pathway]
 
