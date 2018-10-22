@@ -39,7 +39,6 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 #### Fold Change Parameters
 
 -   **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
--   **Log Transformation:** Log base 2 transformation is the default for computing fold change, but base 10, *e*, or no transformation are also available as options should they be appropriate to your data set. If your data is log transformed when it is loaded into BMDExpress then the "Log Transformation" box should be checked with the appropriate base selected.
 -   **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
 ### Prefilter Results
