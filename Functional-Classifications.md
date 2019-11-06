@@ -115,7 +115,7 @@ The tabular output from functional classification analysis consists of an identi
     1.  Number of genes that are related to the Category term that have a BMD value.
     2.  Number of genes that are not related to the Category term that have a BMD value.
     3.  Number of genes that are related to the Category term that do not have a BMD value.
-    4.  Number of genes that are no related to the Category term and do not have a BMD value.
+    4.  Number of genes that are not related to the Category term and do not have a BMD value.
 
     For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fishers Exact Test function.
 
