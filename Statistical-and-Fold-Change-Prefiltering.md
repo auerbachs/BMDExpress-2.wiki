@@ -28,6 +28,13 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
 - **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
+### NOTEL/LOTEL Determination
+- **P-Value:**
+- **Fold Change Value:**
+- **Dunnett's or T-Test:**
+### Execution Parameters
+- **Number of Threads:** Number of concurrent processes to assign.
+- **Progress Bar:** Approximation of percent completion.
 
 ![Popup ANOVA parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-anova-parameters.png)
 
