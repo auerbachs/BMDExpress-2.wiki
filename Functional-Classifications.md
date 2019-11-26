@@ -307,7 +307,7 @@ For a given chemical and a given property we first look for the property value i
 The user has the option to override these parameters by typing their own into the text fields.
 The user also has the option to simply not use the auto populate feature and type in their own custom values for their custom or non-custom chemical.
 
-BMDExpress2 models 3compartments and calculates the oral equivalent dose for the following summary fields in the category analysis results.
+BMDExpress2 models 3 compartments, and calculates the oral equivalent for the summary fields of the category analysis results.
 
 - Oral Equivalent BMD Mean
 - Oral Equivalent BMDL Mean
