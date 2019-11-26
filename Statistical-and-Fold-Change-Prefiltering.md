@@ -43,7 +43,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 
 ![Popup ORIOGEN parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-oriogen-parameters.png)
 
-#### Fold Change Parameters
+#### Fold Change Parameters (Applies to all Prefilter tests)
 
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
 - **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
