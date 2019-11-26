@@ -63,7 +63,7 @@ Project files from BMDExpress 2 are saved in `.bm2` format or alternatively in `
 
 BMDExpress 2 can analyze any continuous dose-response data. An example video on how to perform analysis on nongenomic data in BMDExpress 2 can be found [here](https://youtu.be/AhZHLbkLAuA).
 
-Finally, [IVIVE](ivive) is an ajunct functionality provided with BMDExpress 2 as a convience for additional post-processing of *in vitro* transcriptomic data.
+Finally, [IVIVE](https://github.com/auerbachs/BMDExpress-2.0/wiki/functional-classifications#IVIVE) is an adjunct functionality provided with BMDExpress 2 as a convience for additional post-processing of *in vitro* transcriptomic data.
 
 Tutorial Videos
 ---------------
