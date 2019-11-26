@@ -21,7 +21,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
 ### One-Way ANOVA Options
-- Note you may need to enlarge the set box to see all setting options
+- Note: you may need to enlarge the set box to see all setting options
 - **Expression Data:** Choose data to be filtered.
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
@@ -39,6 +39,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 ![Popup ANOVA parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-anova-parameters.png)
 
 ### Williams Trend Test Options
+- Note: you may need to enlarge the set box to see all setting options
 - **Expression Data:** Choose transcriptomic data set to be filtered.
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Number of Permutations:** This is the number of randomized dose-response sets used in computation of the trend, and associated statistics.
@@ -58,7 +59,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 ![Popup Williams Trend Test parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-williams-parameters.png)
 
 ### ORIOGEN Options
-
+- Note: you may need to enlarge the set box to see all setting options
 - **Expression Data:** Choose transcriptomic data set to be filtered.
 - **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Number of Permutations:** This is the number of randomized dose-response sets used in computation of the trend, and associated statistics.
