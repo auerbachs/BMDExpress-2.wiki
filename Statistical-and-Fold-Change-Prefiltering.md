@@ -112,7 +112,7 @@ The default visualizations are:
 - **Max Fold Change Vs. *-log<sub>10</sub> Adjusted *P*-value***
 
     ![MFC Log10 adjusted p-value](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/mfc--log10-adjusted-p-value.png)
-- Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value*
+- **Max Fold Change Vs. *-log<sub>10</sub> Unadjusted *P*-value***
 
     ![MFC Log10 unadjusted](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/mfc--log10-unadjusted-p-value.png)
 
