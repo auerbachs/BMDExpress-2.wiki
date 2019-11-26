@@ -14,7 +14,7 @@ The two-sided William’s trend test compares a null hypothesis of no dose respo
 
 ORIOGEN is a non-parametric procedure that simultaneously identifies significant genes, and groups them according to patterns of inequalities. The implementation of ORIOGEN implemented in BMDExpress 2 computes the overall significance p-value for a gene by testing a null hypothesis of no dose response, against the union of alternate dose response profiles (such as monotone, umbrella shaped etc.).  Adaptive bootstrap techniques are employed during significance p-value computation, and multiple correction stages thereby minimizing compute time.
 
-After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu.
+After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
 ![Select ANOVA](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/select-anova.png)
 
@@ -22,23 +22,39 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 
 ### One-Way ANOVA Options
 
+- **Expression Data:** Choose data to be filtered.
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
 - **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
 - **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
-Click 'Start'.
-
 ![Popup ANOVA parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-anova-parameters.png)
 
 ### Williams Trend Test Options
+- **Expression Data:** Choose transcriptomic data set to be filtered.
+- **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
+- **Number of Permutations:** This is the number of randomized dose-response sets used in computation of the trend, and associated statistics.
+- **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
+- **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+### Fold Change
+- **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
+- **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
+### NOTEL/LOTEL Determination
+- **P-Value:**
+- **Fold Change Value:**
+- **Dunnett's or T-Test:**
+### Execution Parameters
+- **Number of Threads:** Number of concurrent processes to assign.
+- **Progress Bar:** Approximation of percent completion.
 
 ![Popup Williams Trend Test parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-williams-parameters.png)
 
 ### ORIOGEN Options
 
+- **Expression Data:** Choose transcriptomic data set to be filtered.
 - **P-Value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
+- **Number of Permutations:** This is the number of randomized dose-response sets used in computation of the trend, and associated statistics.
 - **Number of Initial Bootstrap Samples:** ORIOGEN uses an adaptive bootstrap p-value computation to maximize computational efficiency. This option sets the starting number of bootstrap samples used to compute the p-value for all the probes. ORIOGEN will start with this number of bootstrap samples and then gradually increase it, if necessary, until the number of samples reaches the maximum (set in the next option).
 - **Number of Maximum Bootstrap Samples:** Maximum number of bootstrap samples used to compute the p-values for all the probes
 - **Shrinkage Adjustment Percentile:** Used to control for false positives that can be identified when probes exhibit minimal variability. Default is set to 5.0, which reflects 5th percentile standard deviation of all probes in the data set. As the parameter decreases fewer probes are likely to pass the filter.
