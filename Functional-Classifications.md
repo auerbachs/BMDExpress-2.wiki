@@ -16,6 +16,7 @@ Benchmark dose (BMD) values are used as input for defined category analysis. Pro
     - Cellular component
 - Signaling Pathway
     - [Reactome](http://www.reactome.org/)
+    - [BioPlanet](https://tripod.nih.gov/bioplanet/)
 - Defined category
     - [User defined](#defined-category-analysis)
 
