@@ -20,15 +20,21 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-### One-Way ANOVA / Williams Trend Test Options
+### One-Way ANOVA Options
 
 - **P-value Cutoff:** A filter based on the *p*-value. Set to 0.05 by default; also includes 0.1 and 0.01 as default options, but you can enter any value.
 - **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
 - **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
+- **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
+- **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 
-Configure ANOVA/Williams and Fold Change options. Click 'Start'.
+Click 'Start'.
 
 ![Popup ANOVA parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-anova-parameters.png)
+
+### Williams Trend Test Options
+
+![Popup Williams Trend Test parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-williams-parameters.png)
 
 ### ORIOGEN Options
 
