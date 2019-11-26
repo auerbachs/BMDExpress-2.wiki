@@ -67,8 +67,8 @@ Results are tabulated in the results table. Output consists of:
 - **Fold Change Dose Level 1, 2, etc…:** Fold change for each dose level from control.
 - **Profile:** Pattern of response observed in the data over the different dose groups. "U" indicates up-regulation, and "D" indicates down-regulation. Each dose is compared to the previous dose. For example if you run a 4 dose study including "0" dose the profile of UUD indicates that the probe trend increased for the first 2 positive dose levels and decreased at the 3rd (ORIOGEN only)
 - **NOTEL/LOTEL T-Test p-Value level _n_:** (ORIOGEN and Williams only)
-- **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for the probe/gene.
-- **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change for the probe/gene.
+- **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for the transcript/gene.
+- **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change for the transcript/gene.
 
 ![Main ANOVA complete](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/main-anova-complete.png)
 
