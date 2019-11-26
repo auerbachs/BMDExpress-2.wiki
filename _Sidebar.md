@@ -25,7 +25,8 @@
     - [Data Filtering Results](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#data-filtering-results)
     - [Statistical Filtering Visualizations](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filtering-visualizations)
 * [[Benchmark Dose Analysis]]
-    - [Benchmark Dose Data Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
+    - [Benchmark Dose Data Options; EPA Parametric](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options)
+    - [Benchmark Dose Data Options; Sciome GCurveP Non-Parametric](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-data-options-sciome-gcurvep)
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
     - [Benchmark Dose Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
     - [Statistical Filter Visualization Filters](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filter-visualization-filters)
