@@ -60,7 +60,7 @@ Results are tabulated in the results table. Output consists of:
 - **Df1:** Between dose group degrees of freedom (ANOVA only)
 - **Df2:** Within dose group degrees of freedom (ANOVA only)
 - **F-Value:** F-value from the one-way ANOVA. An F-value is defined as the variation between sample means / variation within the samples.
-- **Unadjusted P-Value:** Nominal P-value from the ANOVA
+- **Unadjusted P-Value:** Nominal P-value from the test performed
 - **Adjusted P-Value:** P-value following Benjamini-Hochberg correction
 - **Max Fold Change:** Maximum value for all fold change dose levels.
 - **Max Fold Change Unsigned:** Absolute value of the Maximum value for all fold change dose levels.
@@ -72,7 +72,7 @@ Results are tabulated in the results table. Output consists of:
 
 ![Main ANOVA complete](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/main-anova-complete.png)
 
-At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the ANOVA analysis results view.
+At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the prefilter analysis results view.
 
 ### Prefilter Visualizations
 
