@@ -29,9 +29,9 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
 - **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 ### NOTEL/LOTEL Determination
-- **P-Value:**
-- **Fold Change Value:**
-- **Dunnett's or T-Test:**
+- **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
+- **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the Dunnett's test is statistical test that takes into account multiple comparisons that are common in gene expression data
 ### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -49,9 +49,9 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
 - **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
 ### NOTEL/LOTEL Determination
-- **P-Value:**
-- **Fold Change Value:**
-- **Dunnett's or T-Test:**
+- **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
+- **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the Dunnett's test is statistical test that takes into account multiple comparisons that are common in gene expression data
 ### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -68,8 +68,14 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Shrinkage Adjustment Percentile:** Used to control for false positives that can be identified when probes exhibit minimal variability. Default is set to 5.0, which reflects 5th percentile standard deviation of all probes in the data set. As the parameter decreases fewer probes are likely to pass the filter.
 - **Multiple Testing Correction:** False discovery rate correction.[2]
 - **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
-
+### NOTEL/LOTEL Determination
+- **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
+- **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the Dunnett's test is statistical test that takes into account multiple comparisons that are common in gene expression data
 Configure ORIOGEN and Fold Change options. Click 'Start'.
+### Execution Parameters
+- **Number of Threads:** Number of concurrent processes to assign.
+- **Progress Bar:** Approximation of percent completion.
 
 ![Popup ORIOGEN parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-oriogen-parameters.png)
 
