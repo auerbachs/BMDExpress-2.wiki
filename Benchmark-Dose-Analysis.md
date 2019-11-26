@@ -139,8 +139,8 @@ When BMDS is used for curve fitting, there are columns for the "Best" model, and
 - **Prefilter Adjusted P-Value:** statistical cutoff in probe selection step, with adjustment applied
 - **Max Fold Change:** maximum fold change of all probes selected for BMD computation
 - **Max Fold Change Absolute Value**
-- **NOTEL:** No Observed Toxic Effect Level; highest dose that does not cause toxicity.
-- **LOTEL:** Lowest Observable Toxic Effect Level; lowest dose resulting in toxicity.
+- **NOTEL:** No Observed Transcriptional Effect Level; highest dose that does not cause a transcriptional change in a transcript/gene.
+- **LOTEL:** Lowest Observable Transcriptional Effect Level; lowest dose resulting in transcriptional change in a transcript/gene.
 - **FC Dose Level** _\<n\>_**:** fold change at each dose level _n_
 - **Flagged:** Value = "1" indicates that the Hill model was flagged for that probe or gene based on the setting selected in the BMD analysis set up. "0" indicates the Hill model was not flagged
 - For each model fit to the data, specific parameters for each probe set/gene are reported. This is done to allow the user to recapitulate the model equations.
