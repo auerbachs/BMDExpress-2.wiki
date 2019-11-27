@@ -120,7 +120,7 @@ For a given chemical and a given property we first look for the property value i
 The user has the option to override any or all parameters via manual entry into the text fields.
 If a chemical is not present in the database, values must be entered manually.
 
-BMDExpress2 models 3 compartments, and calculates the oral equivalent for the [summary fields of the category analysis results](#oral-equivalent-bmd-mean).
+BMDExpress2 models 3 compartments, and calculates the oral equivalent for the [summary fields of the category analysis results](#ivive-3-compartment-model-output).
 
 ### Functional Classification Results
 
