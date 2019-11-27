@@ -282,7 +282,7 @@ These parameters are changed via the [filter panel](overview-of-the-main-view.md
 
 [Video demonstrating how to perform IVIVE analysis](https://www.youtube.com/watch?v=ivive-analysis&t=0s)
 
-BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of HTTK 1.8. [It utilizes both them main project methods](https://cran.r-project.org/web/packages/httk/index.html), as well as those provided by [additional contributors](https://cran.r-project.org/src/contrib/Archive/httk/).
+BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's HTTK 1.8. [It utilizes both them main project methods](https://cran.r-project.org/web/packages/httk/index.html), as well as those provided by [additional contributors](https://cran.r-project.org/src/contrib/Archive/httk/).
 
 
 IVIVE values are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv). Default values for input parameters are used, with the exception of those provided by the user:
