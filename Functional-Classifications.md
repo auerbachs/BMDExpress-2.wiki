@@ -115,27 +115,12 @@ To perform an IVIVE analysis, type a chemical name and/or CAS# into the search b
 ![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
 
 **Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
-For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not there we grab the property value from ICE 2.0 OPERA predictions table.
+For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not in the Sipes paper, we retrieve it from ICE 2.0 OPERA predictions table.
 
-The user has the option to override these parameters by typing their own into the text fields.
-The user also has the option to simply not use the auto populate feature and type in their own custom values for their custom or non-custom chemical.
+The user has the option to override any or all parameters via manual entry into the text fields.
+If a chemical is not present in the database, values must be entered manually.
 
-BMDExpress2 models 3 compartments, and calculates the oral equivalent for the summary fields of the category analysis results:
-- Oral Equivalent BMD Mean
-- Oral Equivalent BMDL Mean
-- Oral Equivalent BMDU Mean
-- Oral Equivalent BMD Median
-- Oral Equivalent BMDL Median
-- Oral Equivalent BMDU Median
-- Oral Equivalent BMD Minimum
-- Oral Equivalent BMDL Minimum
-- Oral Equivalent BMDU Minimum
-- Oral Equivalent BMD Fifth Percentile
-- Oral Equivalent BMDL Fifth Percentile
-- Oral Equivalent BMDU Fifth Percentile
-- Oral Equivalent BMD Tenth Percentile
-- Oral Equivalent BMDL Tenth Percentile
-- Oral Equivalent BMDU Tenth Percentile
+BMDExpress2 models 3 compartments, and calculates the oral equivalent for the [summary fields of the category analysis results](#oral-equivalent-bmd-mean).
 
 ### Functional Classification Results
 
