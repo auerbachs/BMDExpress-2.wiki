@@ -278,7 +278,7 @@ Additional visualizations are available by clicking on `Select Chart View` dropd
 
 These parameters are changed via the [filter panel](overview-of-the-main-view.md#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](overview-of-the-main-view.md#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox. The filters correspond to the columns in the Functional Classification data table that is selected and filtering corresponds to values in these columns when values are entered into the boxes. Some of the commons ones that are used include Percentage (percentage that a gene set is populated by genes that pass all filters), Genes that pass all filters (number of genes that pass all filters in gene set) and Fischer Exact Two Tail (measure of statistical enrichment of the gene set).
 
-### IVIVE
+### In Vitro In Vivo Extrapolation (IVIVE)
 
 [Video demonstrating how to perform IVIVE analysis](https://www.youtube.com/watch?v=ivive-analysis&t=0s)
 
