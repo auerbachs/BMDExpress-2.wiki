@@ -49,10 +49,10 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
         ![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
 
-    - **IVIVE:** [IVIVE](#in-vitro-in-vivo-extrapolation-ivive)
-        - tick the "Is the Data In Vitro checkbox to activate the IVIVE tab
+- **IVIVE:** [IVIVE](#in-vitro-in-vivo-extrapolation-ivive)
+    - tick the "Is the Data In Vitro checkbox to activate the IVIVE tab
         ![Popup FC ivive checkbox](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-checkbox.png)
-        ![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
+        
 
 - **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose. Removing these probesets/features removes BMDS that are based on extrapolation beyond the measured dose range.
 - **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets/features where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff. A likelihood ratio test is used to test whether the dose-related changes in mean response are significantly different from the fitted model values. If the p-value is low, there is a significant difference and therefore the model does not adequately describe the data. On the other hand, a high p value (> 0.1) indicates that the model appears to be adequate to describe the data.
@@ -110,6 +110,8 @@ IVIVE values are calculated using [calc_mc_oral_equiv](https://www.rdocumentatio
 BMDExpress 2 carries with it an embedded database of chemical identifiers, with properties (MW, LogP, pK<sub>a</sub> Donor, pK<sub>a</sub> Acceptor, CL<sub>int</sub>, FU<sub>p</sub>). It is derived from the default table provided by the [HTTK package](https://www.rdocumentation.org/packages/httk/versions/1.8), [Sipes et al. 2017](http://footnote), and [ICE 2.0 OPERA](http://reference).
 
 To perform an IVIVE analysis, type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
+
+![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
 
 Here is the logic for retrieving a chemical’s properties from the embedded DB.
 For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not there we grab the property value from ICE 2.0 OPERA predictions table.
