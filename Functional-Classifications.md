@@ -50,7 +50,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
         ![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
 
 - **IVIVE:** [IVIVE](#in-vitro-in-vivo-extrapolation-ivive)
-    - tick the "Is the Data In Vitro checkbox to activate the IVIVE tab
+    - tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab
         ![Popup FC ivive checkbox](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-checkbox.png)
         
 
