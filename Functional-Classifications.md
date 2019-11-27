@@ -114,7 +114,7 @@ To perform an IVIVE analysis, type a chemical name and/or CAS# into the search b
 
 ![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
 
-Logic for retrieving a chemical’s properties from the embedded DB: 
+**Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
 For a given chemical and a given property we first look for the property value in the default HTTK package’s table.  If the property is not there, we look for the property value in the Sipes et al. 2017 table, and finally if the property value is not there we grab the property value from ICE 2.0 OPERA predictions table.
 
 The user has the option to override these parameters by typing their own into the text fields.
