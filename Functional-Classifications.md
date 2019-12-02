@@ -246,22 +246,22 @@ The tabular output from functional classification analysis consists of an identi
 - **Percent Genes With Overall Direction Up:** Fraction of genes that are up-regulated based on adverse direction up of genes.
 - **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based adverse direction down of genes.
 - **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
-- ***IVIVE Results*** IVIVE 3 Compartment model output.
-- **Oral Equivalent BMD Mean:** 
-- **Oral Equivalent BMDL Mean:**
-- **Oral Equivalent BMDU Mean:**
-- **Oral Equivalent BMD Median:**
-- **Oral Equivalent BMDL Median:**
-- **Oral Equivalent BMDU Median:**
-- **Oral Equivalent BMD Minimum:**
-- **Oral Equivalent BMDL Minimum:**
-- **Oral Equivalent BMDU Minimum:**
-- **Oral Equivalent BMD Fifth Percentile:**
-- **Oral Equivalent BMDL Fifth Percentile:**
-- **Oral Equivalent BMDU Fifth Percentile:**
-- **Oral Equivalent BMD Tenth Percentile:**
-- **Oral Equivalent BMDL Tenth Percentile:**
-- **Oral Equivalent BMDU Tenth Percentile:**
+BMDExpress2 models 3 compartments, and calculates the oral equivalent for the summary fields of the category analysis results:
+- Oral Equivalent BMD Mean
+- Oral Equivalent BMDL Mean
+- Oral Equivalent BMDU Mean
+- Oral Equivalent BMD Median
+- Oral Equivalent BMDL Median
+- Oral Equivalent BMDU Median
+- Oral Equivalent BMD Minimum
+- Oral Equivalent BMDL Minimum
+- Oral Equivalent BMDU Minimum
+- Oral Equivalent BMD Fifth Percentile
+- Oral Equivalent BMDL Fifth Percentile
+- Oral Equivalent BMDU Fifth Percentile
+- Oral Equivalent BMD Tenth Percentile
+- Oral Equivalent BMDL Tenth Percentile
+- Oral Equivalent BMDU Tenth Percentile
 
 ### Functional Classification Visualizations
 
