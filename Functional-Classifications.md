@@ -110,7 +110,7 @@ IVIVE values are calculated using [calc_mc_oral_equiv](https://www.rdocumentatio
 
 BMDExpress 2 carries with it an embedded database of chemical identifiers, with properties (MW, LogP, pK<sub>a</sub> Donor, pK<sub>a</sub> Acceptor, CL<sub>int</sub>, FU<sub>p</sub>). It is derived from the default table provided by the [HTTK package](https://www.rdocumentation.org/packages/httk/versions/1.8), [Sipes et al. 2017](http://footnote), and [ICE 2.0 OPERA](http://reference).
 
-To perform an IVIVE analysis, type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
+To perform an IVIVE analysis, first select the radio button "is in vitro data" on the front tab of the Functional Classification setup. The IVIVE tab will then become enabled. Once on the IVIVE tab, type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
 
 ![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
 
