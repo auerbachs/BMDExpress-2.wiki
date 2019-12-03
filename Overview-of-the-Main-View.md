@@ -10,7 +10,7 @@ Main Toolbar
 
 ### File
 
-![Select file menu]<img src="media/select-file-menu.png>
+![Select file menu](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-file-menu.png?raw=true
 
 - **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     - The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
@@ -28,7 +28,7 @@ Main Toolbar
 
 ### Tools
 
-![Select tool menu](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/select-tool-menu.png)
+![Select tool menu](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-tool-menu.png?raw=true)
 
 - **Prefilter:** [Reduce the number of data items for BMD computation based on statistical significance of a response to increasing dose.](statistical-and-fold-change-prefiltering.md)
 - **Benchmark Dose Analysis:** [Configure and execute benchmark dose computation.](benchmark-dose-analysis.md)
@@ -36,7 +36,7 @@ Main Toolbar
 
 ### Help
 
-![Select help menu](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/select-help-menu.png)
+![Select help menu](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-help-menu.png?raw=true)
 
 - **Tutorial:** A link to this documentation.
 - **Credits:** A popup containing all contributors to the software.
@@ -48,7 +48,7 @@ Data Selection Area
 
 The *Data Selection Area* is used to navigate among the various analyses that have been performed in the current project. The dropdown is for choosing a data view; imported data, filtered data, benchmark analyses, and categorical analyses. Metadata for the highlighted row in the experiment list is displayed in the metadata panel at the bottom left.
 
-![Popup choose data view]<img src="/media/popup-choose-data-view.png">
+![Popup choose data view](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-choose-data-view.png?raw=true)
 
 ### Data Selection Area Additional Functions
 
@@ -56,7 +56,7 @@ By right-clicking on an individual analysis, the user can choose to `Rename`, `R
 
 Within a data view, ticking boxes next to the experiment name causes the charts and results table to update, displaying the selected data set(s). 
 
-![Select export](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/select-export.png) 
+![Select export](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-export.png?raw=true) 
 
 ### Exporting Analyses
 
@@ -69,7 +69,7 @@ Right-click on an individual data set in either [One-way ANOVA](one-way-anova), 
 
 A new window will appear with the selected data and the Toggle, Visualization, Filter, Chart and Table panels displayed for that data. This is useful when you want to dig down into a subset of data from your analysis and/or compare different datasets. Any filters, selected rows, and charts viewed will not be affected by any other actions in the main window.
 
-![Popup spreadsheet view](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-spreadsheet-view.png)
+![Popup spreadsheet view](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-spreadsheet-view.png?raw=true)
 
 Metadata Panel
 --------------
@@ -149,4 +149,4 @@ When evaluating a Defined Category Analysis (i.e., you have provided your own ge
 
 Labeling features in a plot is also possible by holding the shift key and selecting the data point in the visualization. Only one data point at a time can be labeled using this approach.
 
-![Popup individual chart](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-individual-chart.png)
+![Popup individual chart](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-individual-chart.png?raw=true)
