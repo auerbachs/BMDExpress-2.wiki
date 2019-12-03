@@ -326,11 +326,13 @@ Citations
 
 Collaborators
 ------------
-NIEHS
+National Toxicology Program
 - Scott Auerbach (project lead)
+- Fred Parham
+- Nisha Sipes
 - Trey Saddler
 - Stephen Feruguson
-- Sreeni Ramagarhi
+- Sreeni Ramaiahgari
 
 Sciome
 - Jason Phillips (Lead programmer)
@@ -349,3 +351,15 @@ Health Canada
 - Carole Yauk
 - Byron Kuo
 - Andrew Williams
+
+Contributors
+-------------
+US EPA
+- Joshua Harrill
+- Johanna Nyffeler
+
+UNC
+-Julia Rager
+
+Scitovation
+- Mell Anderson
