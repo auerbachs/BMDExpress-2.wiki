@@ -1,7 +1,7 @@
 Overview of the Main View
 =========================
 
-![Main view complete](media/main-view-complete.png)
+![Main view complete](<img src="media/main-view-complete.png")
 
 Once data has been analyzed either via [Prefilter](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
 
