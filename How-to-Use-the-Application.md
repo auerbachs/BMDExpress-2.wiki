@@ -8,11 +8,11 @@ Update Annotations
 
 Before beginning an analysis, it is recommended to update any annotation files needed for the analysis. (Click `File > Update Annotations`)
 
-![Select update annotations](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/select-update-annotations.png)
+![Select update annotations](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-update-annotations.png?raw=true)
 
 Use the checkboxes on the left side of the popup to choose which annotation(s) to update. When finished, click `Update`.
 
-![Popup update annotations](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-update-annotations.png)
+![Popup update annotations](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-update-annotations.png?raw=true)
 
 Import Dose-Response Data
 -------------------------
@@ -25,24 +25,24 @@ The first step in the workflow is to import gene expression data from a tab-deli
 
 Click `File > Import Expression Data`.
 
-![Select import data](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/select-import-data.png)
+![Select import data](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-import-data.png?raw=true)
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
 
-![Popup import data](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-import-data.png)
+![Popup import data](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-input-data.png?raw=true)
 
 After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.
 
-![Popup platform selection](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-platform-selection.png)
+![Popup platform selection](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-platform-selection.png?raw=true)
 
 Next, select the type of log transformation your data was prepared with.
 
-![Popup log transform](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-log-transform.png)
+![Popup log transform](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-log-transform.png?raw=true)
 
 Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest.
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
 
-![Main expression data loaded](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/main-expression-data-loaded.png)
+![Main expression data loaded](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-expression-data-loaded.png?raw=true)
 
 Once you have loaded your data you should proceed sequentially through [Prefiltering](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), and [Functional Classification](functional-classifications.md).
