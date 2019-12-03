@@ -337,7 +337,7 @@ National Toxicology Program
 - Rick Paules
 
 Sciome
-- Jason Phillips (Lead programmer)
+- [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead programmer)
 - Dan Svoboda
 - Shyam Patel
 - Arpit Tandon
