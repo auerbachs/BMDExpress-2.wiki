@@ -1,7 +1,7 @@
 Overview of the Main View
 =========================
 
-![Main view complete](<img src="media/main-view-complete.png"/>)
+![Main view complete](<img src="media/main-view-complete.png">)
 
 Once data has been analyzed either via [Prefilter](statistical-and-fold-change-prefiltering.md), [Benchmark Dose Analysis](benchmark-dose-analysis.md), or [Functional Classification](functional-classifications.md), the contents of the charts and results table areas will reflect the type of analysis selected in the *Data Selection Area*.
 
@@ -10,7 +10,7 @@ Main Toolbar
 
 ### File
 
-![Select file menu](media/select-file-menu.png)
+![Select file menu](<img src="media/select-file-menu.png>)
 
 - **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     - The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
