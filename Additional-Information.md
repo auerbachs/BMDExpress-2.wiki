@@ -327,7 +327,7 @@ Citations
 Collaborators
 ------------
 National Toxicology Program
-- Scott Auerbach (project lead)
+- Scott Auerbach (Project lead)
 - Fred Parham
 - Nisha Sipes
 - Trey Saddler
