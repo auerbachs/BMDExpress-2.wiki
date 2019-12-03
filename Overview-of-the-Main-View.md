@@ -10,7 +10,7 @@ Main Toolbar
 
 ### File
 
-![Select file menu](<img src="media/select-file-menu.png>)
+![Select file menu]<img src="media/select-file-menu.png>
 
 - **Open Project:** Opens a dialog for selecting an existing `.bm2` file.
     - The project file format for BMDExpress 2 is `.bm2` which is different than the original version of BMDExpress which used `.bmd` files. `.bmd` files can be loaded into BMDExpress 2 by using the “*Import > BMD file function*” described below.
