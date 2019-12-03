@@ -29,7 +29,7 @@ Click `File > Import Expression Data`.
 
 Navigate to, and select your data file(s). You may import multiple files at once on this screen. Then click `Open`.
 
-![Popup import data](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-input-data.png?raw=true)
+![Popup import data](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-import-data.png?raw=true)
 
 After the file is read by the program, an array platform will be suggested. If the suggested platform is does not match your data set, select the correct platform from the dropdown list. If your platform is not contained in our [annotation set](how-to-use-the-application.md#update-annotations), select "generic". Then click `OK`. If "generic" is selected, probe annotations columns will be empty in the subsequent results tables. In order to perform [Functional Classifications](functional-classifications.md) a [Defined Category Analysis](functional-classifications.md#defined-category-analysis) will need to be carried out.
 
