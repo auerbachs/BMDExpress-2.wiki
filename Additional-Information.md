@@ -323,3 +323,29 @@ Citations
 [4] Williams DA. A test for differences between treatment means when several dose levels are compared with a zero dose control. Biometrics. 1971 27(1) pp. 103-117.
 
 [5] Peddada S, Harris S, Zajd J, and Harvey E., ORIOGEN: order restricted inference for ordered gene expression data. Bioinformatics. 2005 21(20) pp. 3933-4.
+
+Collaborators
+------------
+NIEHS
+- Scott Auerbach (project lead)
+- Trey Saddler
+- Stephen Feruguson
+- Sreeni Ramagarhi
+
+Sciome
+- Jason Phillips (Lead programmer)
+- Dan Svoboda
+- Shyam Patel
+- Arpit Tandon
+- Alex Sedhyk
+- Deepak Mav
+
+US EPA
+- Russell Thomas
+- Allen Davis
+- Jeff Gift
+
+Health Canada
+- Carole Yauk
+- Byron Kuo
+- Andrew Williams
