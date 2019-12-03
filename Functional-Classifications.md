@@ -247,7 +247,7 @@ The tabular output from functional classification analysis consists of an identi
 - **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based adverse direction down of genes.
 - **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
 
-BMDExpress2 models 3 compartments, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results:
+BMDExpress2 models 3 compartments, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results. Oral equivalent refers to the oral dose in humans that would produce the BMD(x).
 - Oral Equivalent BMD Mean
 - Oral Equivalent BMDL Mean
 - Oral Equivalent BMDU Mean
