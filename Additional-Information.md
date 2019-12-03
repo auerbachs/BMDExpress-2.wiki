@@ -328,7 +328,7 @@ Collaborators
 ------------
 National Toxicology Program
 - [Scott Auerbach](https://www.linkedin.com/in/scott-auerbach-96ab9a1/) (Project lead)
-- Fred Parham
+- [Fred Parham](https://www.niehs.nih.gov/research/atniehs/labs/bmsb/toxico/staff/parham/index.cfm)
 - Nisha Sipes
 - Trey Saddler
 - Stephen Feruguson
