@@ -333,6 +333,8 @@ National Toxicology Program
 - Trey Saddler
 - Stephen Feruguson
 - Sreeni Ramaiahgari
+- Alex Merrick
+- Rick Paules
 
 Sciome
 - Jason Phillips (Lead programmer)
@@ -341,6 +343,7 @@ Sciome
 - Arpit Tandon
 - Alex Sedhyk
 - Deepak Mav
+- Ruchir Shah
 
 US EPA
 - Russell Thomas
