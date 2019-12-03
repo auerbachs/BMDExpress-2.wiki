@@ -16,7 +16,7 @@ ORIOGEN is a non-parametric procedure that simultaneously identifies significant
 
 After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Williams Trend', or 'ORIOGEN' from the 'Tools' menu. Fill in the parameters, and click, 'Start'.
 
-![Select ANOVA](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/select-anova.png)
+![Select ANOVA](https://github.com/auerbachs/BMDExpress-2/blob/master/media/select-anova.png?raw=true)
 
 [Video tutorial describing data filtering setup in detail](https://www.youtube.com/watch?v=YmzF4rXagzo&index=6&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
@@ -36,7 +36,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup ANOVA parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-anova-parameters.png)
+![Popup ANOVA parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-anova-parameters.png?raw=true)
 
 ### Williams Trend Test Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -56,7 +56,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup Williams Trend Test parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-williams-parameters.png)
+![Popup Williams Trend Test parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-williams-parameters.png?raw=true.png)
 
 ### ORIOGEN Options
 - Note: you may need to enlarge the set box to see all setting options
@@ -77,7 +77,7 @@ Configure ORIOGEN and Fold Change options. Click 'Start'.
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
 
-![Popup ORIOGEN parameters](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/popup-oriogen-parameters.png)
+![Popup ORIOGEN parameters](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-oriogen-parameters.png?raw=true)
 
 ### Prefilter Results
 
@@ -101,7 +101,7 @@ Results are tabulated in the results table. Output consists of:
 - **NOTEL:** <u>*N*</u>o <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Highest dose at which there was not an observed transcriptional effect for a transcript/gene.
 - **LOTEL:** <u>*L*</U>owest <u>*o*</u>bserved <u>*t*</u>ranscriptional <u>*e*</u>ffect <u>*l*</u>evel. Lowest dose at which there was an observed transcriptional change a the transcript/gene.
 
-![Main ANOVA complete](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/main-anova-complete.png)
+![Main ANOVA complete](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-anova-complete.png?raw=true)
 
 At the top of the main panel, there is a set of [toggles](overview-of-the-main-view.md#toggles-panel) that control various aspects of the prefilter analysis results view.
 
