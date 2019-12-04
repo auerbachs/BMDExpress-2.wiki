@@ -326,43 +326,47 @@ Citations
 
 Collaborators
 ------------
-National Toxicology Program
+[National Toxicology Program](https://ntp.niehs.nih.gov/)
 - [Scott Auerbach](https://www.linkedin.com/in/scott-auerbach-96ab9a1/) (Project lead)
 - [Fred Parham](https://www.niehs.nih.gov/research/atniehs/labs/bmsb/toxico/staff/parham/index.cfm)
-- Nisha Sipes
-- Trey Saddler
-- Stephen Feruguson
-- Sreeni Ramaiahgari
-- Alex Merrick
-- Rick Paules
+- [Nisha Sipes](https://www.linkedin.com/in/nisha-sipes-3a052a21)
+- [Trey Saddler](https://www.linkedin.com/in/treysaddler/)
+- [Stephen Ferguson](https://www.linkedin.com/in/stephen-ferguson-4312a25/)
+- [Sreeni Ramaiahgari](https://www.niehs.nih.gov/research/atniehs/labs/bmsb/moltox/staff/ramaiahgari/index.cfm)
+- [Alex Merrick](https://www.linkedin.com/in/b-alex-merrick-924254a/)
+- [Rick Paules](https://www.linkedin.com/in/richard-s-paules-19b19324/)
+- [Nicole Kleinstreuer](https://www.linkedin.com/in/nicole-kleinstreuer-63631932/)
+- [Longlong Yang](https://www.linkedin.com/in/longlong-yang-64676454/) (contractor)
 
-Sciome
+[Sciome](https://www.sciome.com/)
 - [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead programmer)
-- Dan Svoboda
-- Shyam Patel
-- Arpit Tandon
-- Alex Sedhyk
+- [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/)
+- Shyam Patel 
+- [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
+- [Alex Sedykh](https://www.linkedin.com/in/alexander-sedykh-3a994750/)
 - Deepak Mav
-- Ruchir Shah
+- [Ruchir Shah](https://www.linkedin.com/in/ruchir-shah-b988743/)
 
-US EPA
-- Russell Thomas
-- Allen Davis
+[US EPA](https://www.epa.gov/)
+- [Russell Thomas](https://www.linkedin.com/in/russell-thomas-b466204/)
+- [Allen Davis](https://www.researchgate.net/profile/J_Davis)
 - Jeff Gift
+- [Louis Olszyk](https://www.linkedin.com/in/lolszyk/) (contractor)
 
-Health Canada
-- Carole Yauk
-- Byron Kuo
-- Andrew Williams
+[Health Canada](https://www.canada.ca/en/health-canada.html)
+- [Carole Yauk](https://www.linkedin.com/in/carole-yauk-10544730/)
+- [Byron Kuo](https://www.researchgate.net/profile/Byron_Kuo)
+- [Andrew Williams](https://www.linkedin.com/in/andrew-williams-0346b47/)
+
 
 Contributors
 -------------
 US EPA
-- Joshua Harrill
-- Johanna Nyffeler
+- [Joshua Harrill](https://www.linkedin.com/in/joshua-harrill-9a91661/)
+- [Johanna Nyffeler](https://www.linkedin.com/in/johannanyffeler/)
 
 UNC
--Julia Rager
+-[Julia Rager](https://www.linkedin.com/in/julia-rager-756b7148/)
 
 Scitovation
-- Mell Anderson
+- [Mel Anderson](https://www.linkedin.com/in/melvin-andersen-41541413/)
