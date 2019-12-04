@@ -222,13 +222,13 @@ The default visualizations are:
 
 - **BMDS Model Counts**
 
-    ![BMDS model counts](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmds-model-counts.png?raw=true)
+    ![BMDS model counts](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/bmds-model-counts.png?raw=true)
 - **Best BMD Vs. Best BMDL**
 
-    ![Best BMD Best BMDL](https://github.com/auerbachs/BMDExpress-2/blob/master/media/best-bmd-best-bmdl.png?raw=true)
+    ![Best BMD Best BMDL](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
 - **Best BMD Histogram**
 
-    ![Best BMD Histogram](https://github.com/auerbachs/BMDExpress-2/blob/master/media/best-bmd-histograms.png?raw=true)
+    ![Best BMD Histogram](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-histograms.png?raw=true)
 
 Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
