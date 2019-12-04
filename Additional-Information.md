@@ -358,6 +358,10 @@ Collaborators
 - [Byron Kuo](https://www.researchgate.net/profile/Byron_Kuo)
 - [Andrew Williams](https://www.linkedin.com/in/andrew-williams-0346b47/)
 
+[Integrated Laboratory Systems](https://www.linkedin.com/company/integrated-laboratory-systems/)
+-[Kamel Mansouri](https://www.linkedin.com/in/kamel-mansouri-36805b58/)
+-[Xiaoqing Chang](https://www.linkedin.com/in/xiaoqing-shaw-ching-chang-5ba0b720/)
+-[Shannon Bell](https://www.linkedin.com/in/bellsm/)
 
 Contributors
 -------------
