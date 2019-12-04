@@ -228,7 +228,7 @@ The default visualizations are:
     ![Best BMD Best BMDL](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-best-bmdl.png?raw=true)
 - **Best BMD Histogram**
 
-    ![Best BMD Histogram](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-histograms.png?raw=true)
+    ![Best BMD Histogram](https://github.com/auerbachs/BMDExpress-2/blob/master/media/bmd-charts/best-bmd-histogram.png?raw=true)
 
 Additional visualizations are available by making a selection in the `Select Graph View` dropdown list.
 
