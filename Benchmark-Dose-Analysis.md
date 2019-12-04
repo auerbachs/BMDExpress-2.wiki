@@ -249,4 +249,4 @@ There is a filter available for every column in the BMD results table. Some part
 - **Gene ID:** Filter by gene IDs.
 - **Gene Symbols:** Filter by gene symbols.
 
-![Main BMD Results Filters Added](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/main-bmd-results-filters-added.png)
+![Main BMD Results Filters Added](https://github.com/auerbachs/BMDExpress-2/blob/master/media/main-bmd-results-filters-added.png?raw=true)
