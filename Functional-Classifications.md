@@ -95,9 +95,9 @@ Defined category analyses require two tab-delimited input files from the user:
 
 [Video demonstrating how to perform IVIVE analysis](https://www.youtube.com/watch?v=ivive-analysis&t=0s)
 
-The IVIVE feature provides a conversion of the user’s in vitro concentration data to an in vivo daily dose equivalent. The daily dose equivalent allows for the direct comparison to exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's HTTK 1.8. [It utilizes both them main project methods](https://cran.r-project.org/web/packages/httk/index.html), as well as those provided by [additional contributors](https://cran.r-project.org/src/contrib/Archive/httk/).
+The IVIVE feature provides a conversion of the user’s in vitro concentration data to an in vivo daily dose equivalent. The daily dose equivalent allows for the direct comparison of in vitro experimental data to exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for additional coding.
 
-IVIVE oral equivalent values are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv). Instead of using a plasma concentration for input, BMDs from in vitro transciptomics experiments are used. Default values for input parameters are used, with the exception of those provided by the user:
+IVIVE oral equivalent values are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. Default values for input parameters are used, with the exception of those provided by the user:
 - MW: molecular weight (g/mol)
 - LogP: lipophilicity
 - pK<sub>a</sub> Donor: pH(s) at which hydrogen acceptor sites (if any) are at equilibrium
