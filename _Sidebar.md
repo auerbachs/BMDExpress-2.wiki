@@ -30,6 +30,7 @@
     - [Benchmark Dose Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-results)
     - [Benchmark Dose Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Benchmark-Dose-Analysis/#benchmark-dose-visualizations)
     - [Statistical Filter Visualization Filters](https://github.com/auerbachs/BMDExpress-2/wiki/Statistical-and-Fold-Change-Prefiltering#statistical-filter-visualization-filters)
+    - [GcurveP](https://github.com/auerbachs/BMDExpress-2/wiki/GcurveP)
 * [[Functional Classifications]]
     - [Functional Classification Setup](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-setup)
     - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
