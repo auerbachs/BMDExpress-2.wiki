@@ -98,16 +98,16 @@ Defined category analyses require two tab-delimited input files from the user:
 The IVIVE feature provides a conversion of the user’s in vitro concentration data to an oral daily dose equivalent. The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
 
 The [HTTK R-package contains many options](https://www.jstatsoft.org/article/view/v079i04) to estimate equivalent doses. Within BMDExpress, the IVIVE oral equivalent doses are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. Important general HTTK model assumptions include: 100% bioavailability, and chemical leaves the body either by passive glomerular filtration or metabolism (change into a metabolite). Default values for input parameters are used, with the exception of those provided by the user:
-- MW: molecular weight (g/mol)
-- LogP: lipophilicity
-- pK<sub>a</sub> Donor: pH(s) at which hydrogen acceptor sites (if any) are at equilibrium
-- pK<sub>a</sub> Acceptor: pH(s) at which hydrogne donor sites (if any) are at equilibrium
-- CL<sub>int</sub>: instrinsic metabolic clearance (µL/min/10^6 hepatocytes)
-- FU<sub>p</sub>: fraction of chemical free (i.e., unbound) in the presence of plasma
-- Dose Units: in vitro concentration units (µM, nM, pM)
-- Output units: desired output units (mg/kg/day or mmol/kg/day) 
-- Quantile: desired concentration quantile to sample (between 0-1). Note that 95th concentration quantile is the same population as the 5th dose quantile. For more protective estimates, this parameter is by default to the 0.95 quantile
-- Species: species desired for the oral equivalent estimation (human, rat, rabbit, dog, mouse)
+- **MW:** molecular weight (g/mol)
+- **LogP:** lipophilicity
+- **pK<sub>a</sub> Donor:** pH(s) at which hydrogen acceptor sites (if any) are at equilibrium
+- **pK<sub>a</sub> Acceptor:** pH(s) at which hydrogne donor sites (if any) are at equilibrium
+- **CL<sub>int</sub>:** instrinsic metabolic clearance (µL/min/10^6 hepatocytes)
+- **FU<sub>p</sub>:** fraction of chemical free (i.e., unbound) in the presence of plasma
+- **Dose Units:** in vitro concentration units (µM, nM, pM)
+- **Output units:** desired output units (mg/kg/day or mmol/kg/day) 
+- **Quantile:** desired concentration quantile to sample (between 0-1). Note that 95th concentration quantile is the same population as the 5th dose quantile. For more protective estimates, this parameter is by default to the 0.95 quantile
+- **Species:** species desired for the oral equivalent estimation (human, rat, rabbit, dog, mouse)
 
 BMDExpress 2 carries with it an embedded database of chemical identifiers, with properties (MW, LogP, pK<sub>a</sub> Donor, pK<sub>a</sub> Acceptor, CL<sub>int</sub>, FU<sub>p</sub>). It is derived from the default table provided by the [HTTK package](https://www.rdocumentation.org/packages/httk/versions/1.8), [Sipes et al. 2017](http://footnote), and [ICE 2.0 OPERA](http://reference).
 
