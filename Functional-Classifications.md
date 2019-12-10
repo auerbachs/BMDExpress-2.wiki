@@ -248,22 +248,22 @@ The tabular output from functional classification analysis consists of an identi
 - **Percent Genes With Overall Direction Down:** Fraction of genes that are down-regulated based adverse direction down of genes.
 - **Percent Genes With Overall Direction Conflict:** Fraction of genes that have probes that are both down and up-regulated (i.e. one probe down-regulated and another up-regulated).
 
-BMDExpress 2.0 IVIVE models 3 compartments, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results. Oral equivalent refers to the oral dose in humans that would produce the BMD(x) result.
-- Oral Equivalent BMD Mean
-- Oral Equivalent BMDL Mean
-- Oral Equivalent BMDU Mean
-- Oral Equivalent BMD Median
-- Oral Equivalent BMDL Median
-- Oral Equivalent BMDU Median
-- Oral Equivalent BMD Minimum
-- Oral Equivalent BMDL Minimum
-- Oral Equivalent BMDU Minimum
-- Oral Equivalent BMD Fifth Percentile
-- Oral Equivalent BMDL Fifth Percentile
-- Oral Equivalent BMDU Fifth Percentile
-- Oral Equivalent BMD Tenth Percentile
-- Oral Equivalent BMDL Tenth Percentile
-- Oral Equivalent BMDU Tenth Percentile
+BMDExpress 2.0 IVIVE models the 3 compartment steady-state model from HTTK v1.8, and calculates the [oral equivalent](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) for the summary fields of the category analysis results. Oral equivalent refers to the oral dose in humans that would produce the BMD(x) result.
+- Oral Equivalent BMD Mean: Oral equivalent dose corresponding to the mean benchmark dose (BMD) for the genes in the category.
+- Oral Equivalent BMDL Mean: Oral equivalent dose corresponding to the mean benchmark dose lower confidence limit (BMDL) for the genes in the category.
+- Oral Equivalent BMDU Mean: Oral equivalent dose corresponding to the mean benchmark dose upper confidence limit (BMDU) for the genes in the category. 
+- Oral Equivalent BMD Median: Oral equivalent dose corresponding to the median benchmark dose (BMD) for the genes in the category. 
+- Oral Equivalent BMDL Median: Oral equivalent dose corresponding to the median benchmark dose lower confidence limit (BMDL) for the genes in the category.
+- Oral Equivalent BMDU Median: Oral equivalent dose corresponding to the median benchmark dose upper confidence limit (BMDU) for the genes in the category. 
+- Oral Equivalent BMD Minimum: Oral equivalent dose corresponding to the minimum benchmark dose (BMD) for the genes in the category. 
+- Oral Equivalent BMDL Minimum: Oral equivalent dose corresponding to the minimum benchmark dose lower confidence limit (BMDL) for the genes in the category. 
+- Oral Equivalent BMDU Minimum: Oral equivalent dose corresponding to the minimum benchmark dose upper confidence limit (BMDU) for the genes in the category. 
+- Oral Equivalent BMD Fifth Percentile: Oral equivalent dose corresponding to the benchmark dose (BMD) at the 5th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the IVIVE calculation is in addition to the fifth percentile used for the BMD calculation.
+- Oral Equivalent BMDL Fifth Percentile: Oral equivalent dose corresponding to the XXX. Note that the quantile chosen for the IVIVE calculation is in addition to the fifth percentile used for the BMD calculation.
+- Oral Equivalent BMDU Fifth Percentile: Oral equivalent dose corresponding to the XXX. Note that the quantile chosen for the IVIVE calculation is in addition to the fifth percentile used for the BMD calculation.
+- Oral Equivalent BMD Tenth Percentile: Oral equivalent dose corresponding to the benchmark dose (BMD) at the 10th percentile for all genes in the GO category (including genes with no significant dose response). Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
+- Oral Equivalent BMDL Tenth Percentile: Oral equivalent dose corresponding to the XXX Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
+- Oral Equivalent BMDU Tenth Percentile: Oral equivalent dose corresponding to the XXX Note that the quantile chosen for the IVIVE calculation is in addition to the tenth percentile used for the BMD calculation.
 
 ### Functional Classification Visualizations
 
