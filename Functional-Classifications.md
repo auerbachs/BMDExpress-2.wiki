@@ -95,9 +95,9 @@ Defined category analyses require two tab-delimited input files from the user:
 
 [Video demonstrating how to perform IVIVE analysis](https://www.youtube.com/watch?v=ivive-analysis&t=0s)
 
-The IVIVE feature provides a conversion of the user’s in vitro concentration data to an in vivo daily dose equivalent. The daily dose equivalent allows for the direct comparison of in vitro experimental data to exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
+The IVIVE feature provides a conversion of the user’s in vitro concentration data to an oral daily dose equivalent. The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
 
-The [HTTK R-package contains many options](https://www.jstatsoft.org/article/view/v079i04) to estimate equivalent doses. Within BMDExpress, the IVIVE equivalent doses are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. Important general HTTK model assumptions include: 100% bioavailability, and chemical leaves the body either by passive glomerular filtration or metabolism (change into a metabolite). Default values for input parameters are used, with the exception of those provided by the user:
+The [HTTK R-package contains many options](https://www.jstatsoft.org/article/view/v079i04) to estimate equivalent doses. Within BMDExpress, the IVIVE oral equivalent doses are calculated using [calc_mc_oral_equiv](https://www.rdocumentation.org/packages/httk/versions/1.8/topics/calc_mc_oral_equiv) and the 3 compartment steady-state model. Important general HTTK model assumptions include: 100% bioavailability, and chemical leaves the body either by passive glomerular filtration or metabolism (change into a metabolite). Default values for input parameters are used, with the exception of those provided by the user:
 - MW: molecular weight (g/mol)
 - LogP: lipophilicity
 - pK<sub>a</sub> Donor: pH(s) at which hydrogen acceptor sites (if any) are at equilibrium
@@ -121,7 +121,7 @@ For a given chemical and a given property we first look for the property value i
 The user has the option to override any or all parameters via manual entry into the text fields.
 If a chemical is not present in the database, values must be entered manually.
 
-BMDExpress2 models 3 compartments, and calculates the oral equivalent for the [summary fields of the category analysis results](#ivive-3-compartment-model-output).
+BMDExpress2 models the 3 compartment steady-state model, which assumes constant oral infusion and 100% absorbtion, and calculates the oral equivalent for the [summary fields of the category analysis results](#ivive-3-compartment-model-output).
 
 ### Functional Classification Results
 
