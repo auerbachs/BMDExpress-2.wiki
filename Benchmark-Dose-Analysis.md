@@ -52,6 +52,8 @@ Model Equations for continuous models implemented in BMDExpress 2.0 are shown be
 
 **Note2:** Exponential models are intolerant of negative data values, hence if the user plans to use the models data must be normalized accordingly.
 
+**Note3:** Exponential and Power models require atleast 2 biological replicates at each dose level in order to be fit to the data. Other models (Hill and polynomial models) will run when there is only one replicate at each dose level.
+
 #### Parameters
 
 Curve fitting is performed using methods implemented in the U.S. Environmental Protection Agency’s BMDS. Adverse direction is determined automatically in the curve fitting computation (i.e., determined by the linear trend test embedded in the model). Parameters that cannot be altered by the user are: benchmark response (BMR) type (set to Std Dev), relative function convergence (set to 1e-8), parameter convergence (set to 1e-8), BMDL curve calculation (set to 1), BMDU curve calculation (set to 1) and smooth option (set to 0).
