@@ -18,7 +18,7 @@ Benchmark dose (BMD) values are used as input for defined category analysis. Pro
     - [Reactome](http://www.reactome.org/)
     - [BioPlanet](https://tripod.nih.gov/bioplanet/)
 - Defined category
-    - [User defined](#defined-category-analysis)
+    - User defined genes sets (e.g. signatures or proprietary pathway sets)
 
 Summary values representing the central tendencies and associated variability of the BMDs and benchmark dose lower and upper confidence limits (BMDL and BMDU) for the genes in each category are calculated. In the case of "Individual Gene Analysis", single genes are the category, providing averages over multiple probesets for a given gene.
 
@@ -37,7 +37,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 **Note:** Gene Ontology is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
 
-- **Categories**
+- **Functional Classification Categories**
     - **GO Categories:** Select the class of GO categories for the analysis.
 
         ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
