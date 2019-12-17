@@ -33,7 +33,7 @@
     - [GcurveP](https://github.com/auerbachs/BMDExpress-2/wiki/GcurveP)
 * [[Functional Classifications]]
     - [Functional Classification Setup](https://github.com/auerbachs/BMDExpress-2/wiki/Functional-Classifications#functional-classification-setup)
-        - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
+        - [Functional Classification Options](**Functional Classification Setup Options**)
         - [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
     - [IVIVE](https://github.com/auerbachs/BMDExpress-2.0/wiki/functional-classifications#in-vitro-in-vivo-extrapolation-ivive)
     - [Functional Classification Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-results)
