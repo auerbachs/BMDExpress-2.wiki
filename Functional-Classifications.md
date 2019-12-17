@@ -46,15 +46,11 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
         ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
 
     - **Defined Categories:** [User defined categories](#defined-category-analysis).
-
-        ![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
-
-- **IVIVE:** [IVIVE](#in-vitro-in-vivo-extrapolation-ivive)
-    - If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
+        
+### Functional Classification Setup Options
 
         ![Popup FC ivive checkbox](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-checkbox.png)
-        
-### Functional Classification Options
+
 - **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
 - **Remove promiscuous probes:** When selected probes that map to more than one gene are removed from the functional classification analysis
 - **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose. Removing these probesets/features removes BMDS that are based on extrapolation beyond the measured dose range.
