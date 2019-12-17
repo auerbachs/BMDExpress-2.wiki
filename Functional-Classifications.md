@@ -31,7 +31,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ![Select FC](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/select-fc.png)
 
-###Functional Classification Categories
+### Functional Classification Categories
 
 - **Individual Gene:** Uses the annotation associated with platform that was applied when the expression data loaded into the program
 - **Gene Ontology:** Select the class of GO category for the analysis.
