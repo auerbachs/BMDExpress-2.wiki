@@ -41,15 +41,13 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
     - **GO Categories:** Select the class of GO categories for the analysis.
 
         ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
-    - **Signaling Pathways:** Select the signaling pathway categories for the analysis.
+    - **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
 
         ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
 
     - **Defined Categories:** [User defined categories](#defined-category-analysis).
         
 ### Functional Classification Setup Options
-
-        ![Popup FC ivive checkbox](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-checkbox.png)
 
 - **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
 - **Remove promiscuous probes:** When selected probes that map to more than one gene are removed from the functional classification analysis
