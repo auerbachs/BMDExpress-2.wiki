@@ -31,37 +31,38 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ![Select FC](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/select-fc.png)
 
+###Functional Classification Categories
+
+- **Individual Gene:** Uses the annotation associated with platform that was applied when the expression data loaded into the program
+- **Gene Ontology:** Select the class of GO category for the analysis.
+
+        ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
+
+- **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
+
+        ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
+
+- **Defined Category Analysis:** The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
+
+![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
+
+   - Defined category analyses require two tab-delimited input files from the user:
+
+       - **Probe Map File**: *(Must include at least two columns)*
+            - Probe set or probe identifiers
+            - Component identifiers (usually gene identifiers)
+            - Example [Probe Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Probe%20Map%20File_Human_S1500%2B%20Probe%20to%20Entrez%20Gene.txt)
+       - **Category Map File**: *(Must include at least three columns)*
+             - Category identifier: Unique Identifier of a pathway.
+             - Category name: Descriptive name of a pathway.
+             - Category component: Individual gene, only one per row.
+             - Example [Category Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Category%20Map%20File_%20MsigDB%20Hallmark%20Gene%20Sets.txt)
+
 ### Functional Classification Setup
 
 ![Popup FC GO](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/popup-fc-go.png)
 
 **Note:** The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
-
-- **Functional Classification Categories**
-
-    - **Individual Gene:** Uses the annotation associated with platform that was applied when the expression data loaded into the program
-    - **Gene Ontology:** Select the class of GO category for the analysis.
-
-        ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
-    - **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
-
-        ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
-
-    - **Defined Category Analysis:** The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
-
-![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
-
-        - Defined category analyses require two tab-delimited input files from the user:
-
-           - **Probe Map File**: *(Must include at least two columns)*
-               - Probe set or probe identifiers
-               - Component identifiers (usually gene identifiers)
-               - Example [Probe Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Probe%20Map%20File_Human_S1500%2B%20Probe%20to%20Entrez%20Gene.txt)
-           - **Category Map File**: *(Must include at least three columns)*
-                - Category identifier: Unique Identifier of a pathway.
-                - Category name: Descriptive name of a pathway.
-                - Category component: Individual gene, only one per row.
-                - Example [Category Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Category%20Map%20File_%20MsigDB%20Hallmark%20Gene%20Sets.txt)
 
 - **Functional Classification Setup Options**
 
