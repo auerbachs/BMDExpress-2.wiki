@@ -50,11 +50,12 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
         ![Popup FC defined category](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-defined-category.png)
 
 - **IVIVE:** [IVIVE](#in-vitro-in-vivo-extrapolation-ivive)
-    - tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab
+    - If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
 
         ![Popup FC ivive checkbox](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-checkbox.png)
         
 ### Functional Classification Options
+- **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
 - **Remove promiscuous probes:** When selected probes that map to more than one gene are removed from the functional classification analysis
 - **Remove BMD &gt; Highest Dose for Category Descriptive Statistics:** Remove probesets/features where the BMD is greater than the highest dose. Removing these probesets/features removes BMDS that are based on extrapolation beyond the measured dose range.
 - **Remove BMD with p-Value &lt; Cutoff *(default 0.1)*:** Remove probesets/features where the best model’s goodness-of-fit *p*-value &lt; the defined cutoff. A likelihood ratio test is used to test whether the dose-related changes in mean response are significantly different from the fitted model values. If the p-value is low, there is a significant difference and therefore the model does not adequately describe the data. On the other hand, a high p value (> 0.1) indicates that the model appears to be adequate to describe the data.
