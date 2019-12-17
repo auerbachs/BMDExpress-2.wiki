@@ -35,7 +35,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ![Popup FC GO](https://raw.githubusercontent.com/auerbachs/BMDExpress-2/master/media/popup-fc-go.png)
 
-**Note:** Gene Ontology is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
+**Note:** The setup screen for a Gene Ontology Analysis is shown here, but Individual Gene, Signaling Pathway and Defined Category Analysis use the same options below. The only difference is selecting which categories to use.
 
 - **Functional Classification Categories**
 
