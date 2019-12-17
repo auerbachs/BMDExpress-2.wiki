@@ -40,7 +40,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 - **Functional Classification Categories**
 
     - **Individual Gene:** Uses the annotation associated with platform that was applied when the expression data loaded into the program
-    - **GO Categories:** Select the class of GO categories for the analysis.
+    - **Gene Ontology:** Select the class of GO category for the analysis.
 
         ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
     - **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
