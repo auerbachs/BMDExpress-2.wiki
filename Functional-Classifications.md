@@ -45,9 +45,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
         ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
 
-    - **Defined Category Analysis:** [User defined categories](#defined-category-analysis).
-
-        The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
+    - **Defined Category Analysis:** The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
 
         - Defined category analyses require two tab-delimited input files from the user:
 
