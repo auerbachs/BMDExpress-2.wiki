@@ -46,7 +46,21 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
         ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
 
     - **Defined Categories:** [User defined categories](#defined-category-analysis).
-        
+
+        The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
+
+Defined category analyses require two tab-delimited input files from the user:
+
+- **Probe Map File**: *(Must include at least two columns)*
+    - Probe set or probe identifiers
+    - Component identifiers (usually gene identifiers)
+    - Example [Probe Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Probe%20Map%20File_Human_S1500%2B%20Probe%20to%20Entrez%20Gene.txt)
+- **Category Map File**: *(Must include at least three columns)*
+    - Category identifier: Unique Identifier of a pathway.
+    - Category name: Descriptive name of a pathway.
+    - Category component: Individual gene, only one per row.
+    - Example [Category Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Category%20Map%20File_%20MsigDB%20Hallmark%20Gene%20Sets.txt)
+
 ### Functional Classification Setup Options
 
 - **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
