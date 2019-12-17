@@ -34,13 +34,14 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 ### Functional Classification Categories
 
 - **Individual Gene:** Uses the annotation associated with platform that was applied when the expression data loaded into the program
+
 - **Gene Ontology:** Select the class of GO category for the analysis.
 
-        ![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
+![Popup FC GO options](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-go-options.png)
 
 - **Signaling Pathways:** Select the signaling pathway (Reactome or BioPlanet) categories for the analysis.
 
-        ![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
+![Popup FC signaling](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-signaling.png)
 
 - **Defined Category Analysis:** The defined category analysis provides the option to perform a functional classification with special categories defined by the user. These can be proprietary databases of signaling pathways, disease annotations, or any other grouping of genes and associated annotations. Select `Tools > Defined Category Analyses`.
 
