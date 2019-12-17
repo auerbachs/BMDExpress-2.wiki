@@ -61,7 +61,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
                 - Category component: Individual gene, only one per row.
                 - Example [Category Map File](https://github.com/auerbachs/BMDExpress-2/blob/master/Category%20Map%20File_%20MsigDB%20Hallmark%20Gene%20Sets.txt)
 
-**Functional Classification Setup Options**
+- **Functional Classification Setup Options**
 
 - **Is the Data In Vitro:** If your data is from an in vitro test system and you would like to convert the in vitro BMD values to in vivo Oral equivalent doses then tick the "Is the Data In Vitro" checkbox to activate the IVIVE tab in the Functional Classification setup. Once ticked the IVIVE tab will become active. Note: The first time the check box is selected it may take moment for the IVIVE tab to become active because software is indexing parameters for ~700,000 chemicals.
 - **Remove promiscuous probes:** When selected probes that map to more than one gene are removed from the functional classification analysis
