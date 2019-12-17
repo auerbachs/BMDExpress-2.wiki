@@ -109,6 +109,8 @@ BMDExpress 2 carries with it an embedded database of chemical identifiers, with 
 
 To perform an IVIVE analysis, first tick the check box "is in vitro data" on the front tab of the Functional Classification setup. The IVIVE tab will then become enabled. Once on the IVIVE tab, type a chemical name and/or CAS# into the search box. If the database contains a match, the remainder of the form will be filled with database values. with that chemicals properties and auto populate input fields that will then be passed to the calc_mc_oral_equiv  function and used to calculate the in-vivo oral equivalent.  
 
+![Popup FC ivive search](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-search.png)
+
 ![Popup FC ivive](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/master/media/popup-fc-ivive-options.png)
 
 **Order of precedence for retrieving a chemical’s properties from the embedded DB:**  
