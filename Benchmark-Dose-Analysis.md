@@ -101,7 +101,7 @@ Lists expression data and any pre-filtering in the current workflow.
 
 #### Parameters
 
-- **BMR Factor:**  Also called the benchmark response or critical effect size. It is the number of standard deviations in gene expression change relative to the response at control. at which the BMD is defined. We recommend using 3 SD because GCurveP uses an adjusted standard deviation that down weights outlier value which compresses the estimation of the SD  
+- **BMR Factor:**  Also called the benchmark response or critical effect size. It is a multiple of standard deviation (SD) of the probe/gene expression change relative to its expression level at control. It determines the change in expression at which the BMD is defined. We recommend setting a BMR Factor to 3 when using GCurvep because it uses an adjusted standard deviation that down weights outlier values that leads to a compression of the estimated SD.  
 
 - **Bootstraps:** Monotonicity correction is repeated by a bootstrap sampling algorithm. 1000 times is the default.
 
