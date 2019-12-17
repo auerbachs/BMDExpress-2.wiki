@@ -33,12 +33,13 @@
     - [GcurveP](https://github.com/auerbachs/BMDExpress-2/wiki/GcurveP)
 * [[Functional Classifications]]
     - [Functional Classification Setup](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-setup)
-    - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
-    - [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
+        - [Functional Classification Options](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-options)
+        - [Defined Category Analysis](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#defined-category-analysis)
+      - [IVIVE](https://github.com/auerbachs/BMDExpress-2.0/wiki/functional-classifications#in-vitro-in-vivo-extrapolation-ivive)
     - [Functional Classification Results](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-results)
     - [Functional Classification Visualizations](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-visualizations)
     - [Functional Classification Filters](https://github.com/auerbachs/BMDExpress-2.0/wiki/Functional-Classifications#functional-classification-filters)
-    - [IVIVE](https://github.com/auerbachs/BMDExpress-2.0/wiki/functional-classifications#in-vitro-in-vivo-extrapolation-ivive)
+    
 * [[Additional Information]]
     - [Example Datasets](https://github.com/auerbachs/BMDExpress-2/wiki/Additional-Information#example-data-sets)
     - [Supported Gene Expression Platforms](https://github.com/auerbachs/BMDExpress-2.0/wiki/Additional-Information/#supported-microarrays)
