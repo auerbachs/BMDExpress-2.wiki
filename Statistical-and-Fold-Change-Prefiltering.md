@@ -31,7 +31,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
-- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the Dunnett's test is statistical test that takes into account multiple comparisons that are common in gene expression data
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -51,7 +51,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
-- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
 - **Progress Bar:** Approximation of percent completion.
@@ -71,7 +71,7 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
 - **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
-- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a students t-test and the Dunnett's test is statistical test that takes into account multiple comparisons that are common in gene expression data
+- **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
 Configure ORIOGEN and Fold Change options. Click 'Start'.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
