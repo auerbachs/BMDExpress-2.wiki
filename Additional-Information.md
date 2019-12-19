@@ -341,7 +341,7 @@ Collaborators
 - [Longlong Yang](https://www.linkedin.com/in/longlong-yang-64676454/) (contractor)
 
 [Sciome](https://www.sciome.com/) (Lead support contract)
-- [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead programmer)
+- [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead Programmer)
 - [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/) (Lead Analyst)
 - Shyam Patel 
 - [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
