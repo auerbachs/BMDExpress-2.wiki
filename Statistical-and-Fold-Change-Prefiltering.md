@@ -130,6 +130,9 @@ There are more visualizations available after clicking on `Select Graph View` dr
 - **Best Fold Change (Unsigned) Histogram**
 
     ![Max fold change unsigned Histogram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/max-fold-change-unsigned-histogram.png)
+- **Venn Diagram**
+
+![Venn diagram](https://raw.githubusercontent.com/auerbachs/BMDExpress-2.0/readthedocs/media/anova-charts/popup-venn.png)
 
 ### Statistical Filter Visualization Filters
 
