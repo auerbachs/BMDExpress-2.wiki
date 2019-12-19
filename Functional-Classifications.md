@@ -91,7 +91,7 @@ Choose the desired BMD result set(s) in the Data Selection Area, and select eith
 
 ### In Vitro In Vivo Extrapolation (IVIVE)
 
-[Video demonstrating how to perform IVIVE analysis](https://www.youtube.com/watch?v=ivive-analysis&t=0s)
+[Video demonstrating how to perform IVIVE analysis](https://youtu.be/0TrTMHz0OOY)
 
 The IVIVE feature provides a conversion of the user’s in vitro concentration data to an oral daily dose equivalent. The oral daily dose equivalent allows for the direct comparison of in vitro experimental data to in vivo exposures of interest (e.g., estimated or allowable intake levels). Specifically, BMDExpress 2 provides an IVIVE workflow based on a pure java implementation of EPA's [HTTK R-package v1.8](https://cran.r-project.org/web/packages/httk/index.html) directly and without the need for the user to perform additional work.
 
