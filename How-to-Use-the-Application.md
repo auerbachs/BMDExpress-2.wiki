@@ -43,7 +43,7 @@ Once the file(s) are loaded into the program, they will be displayed in the lowe
 
 ![Popup node contents](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-node-contents.png?raw=true)
 
-Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file. To identify data points in the Density chart hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file.
 
 ![Density chart](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-density-chart.png?raw=true)
 
