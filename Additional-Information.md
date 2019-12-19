@@ -340,7 +340,7 @@ Collaborators
 - [Mike Devito](https://www.linkedin.com/in/michael-devito-7020bb50/)
 - [Longlong Yang](https://www.linkedin.com/in/longlong-yang-64676454/) (contractor)
 
-[Sciome](https://www.sciome.com/)(Lead support contract)
+[Sciome](https://www.sciome.com/) (Lead support contract)
 - [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead programmer)
 - [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/)
 - Shyam Patel 
