@@ -3,6 +3,8 @@ Introduction
 
 [Download BMDExpress 2 Software](https://github.com/auerbachs/BMDExpress-2/releases)
 
+[New Features in BMDExpress 2 Build 3](https://youtu.be/0TrTMHz0OOY)
+
 BMDExpress 2 is a desktop application for Windows, Mac or Linux ([See IMPORTANT warning](benchmark-dose-analysis.md#important)) that enables analysis of dose-response data produced in differential gene expression experiments. It provides stepwise workflows that combine benchmark dose (BMD) calculations with functional classification analysis based on the combined probesets for individual genes, Gene Ontology ([GO](http://www.geneontology.org/)), Signaling Pathways ([Reactome](http://reactome.org/), [BioPlanet](https://tripod.nih.gov/bioplanet/)), or custom categories provided by the user. The end results are estimates of doses at which cellular processes are altered, based on an increase or decrease in response in expression levels compared to untreated controls. These estimates depend on fitting curves through the user's dose-response data. BMDExpress 2 utilizes both parametric and non-parametric curve (new in build 3) fitting methods. In build 3 IVIVE has been implemented which allows the user to convert benchmark concentration values from in vitro studies into estimated external doses (i.e., oral equivalent doses).  
 
 Parametric: US EPA BMDS software
