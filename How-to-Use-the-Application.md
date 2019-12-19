@@ -39,7 +39,11 @@ Next, select the type of log transformation your data was prepared with.
 
 ![Popup log transform](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-log-transform.png?raw=true)
 
-Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up. Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file. To identify data points in the Density chart hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+Once the file(s) are loaded into the program, they will be displayed in the lower section of the main window. In the chart area, scatter plots of 6 pairs of principal components are shown. To identify data points in the PCA plot hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
+
+![Popup node contents](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-node-contents.png?raw=true)
+
+Density plots of the expression data can be viewed by clicking the drop down in select chart view in the upper right and selecting "Density Chart". The chart shows a global distribution of intensities/counts for each sample in the selected expression data file. To identify data points in the Density chart hold shift and click on the point of interest or mouse over the point and the sample name will pop-up.
 
 Switch between expression data files using the data selection panel to the left. In this section only one data set at time can be loaded. In other sections of the application multiple data sets can selected and evaluated simultaneously.
 
