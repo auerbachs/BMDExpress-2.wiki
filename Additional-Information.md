@@ -336,8 +336,8 @@ Collaborators
 - [Alex Merrick](https://www.linkedin.com/in/b-alex-merrick-924254a/)
 - [Rick Paules](https://www.linkedin.com/in/richard-s-paules-19b19324/)
 - [Nicole Kleinstreuer](https://www.linkedin.com/in/nicole-kleinstreuer-63631932/)
-- [Nigel Walker] (https://www.linkedin.com/in/nigelwalker-phd-dabt/)
-- [Mike Devito] (https://www.linkedin.com/in/michael-devito-7020bb50/)
+- [Nigel Walker](https://www.linkedin.com/in/nigelwalker-phd-dabt/)
+- [Mike Devito](https://www.linkedin.com/in/michael-devito-7020bb50/)
 - [Longlong Yang](https://www.linkedin.com/in/longlong-yang-64676454/) (contractor)
 
 [Sciome](https://www.sciome.com/)(Lead support contract)
