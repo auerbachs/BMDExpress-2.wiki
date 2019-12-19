@@ -342,7 +342,7 @@ Collaborators
 
 [Sciome](https://www.sciome.com/) (Lead support contract)
 - [Jason Phillips](https://www.linkedin.com/in/jason-phillips-2b052757/) (Lead programmer)
-- [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/)
+- [Dan Svoboda](https://www.linkedin.com/in/dan-svoboda-043a9ba2/) (Lead Analyst)
 - Shyam Patel 
 - [Arpit Tandon](https://www.linkedin.com/in/arpit-tandon-59b8445/)
 - [Alex Sedykh](https://www.linkedin.com/in/alexander-sedykh-3a994750/)
