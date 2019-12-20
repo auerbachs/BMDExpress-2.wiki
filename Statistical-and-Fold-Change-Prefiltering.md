@@ -134,6 +134,6 @@ There are more visualizations available after clicking on `Select Graph View` dr
 
 ![Popup venn](https://github.com/auerbachs/BMDExpress-2/blob/master/media/popup-venn.png?raw=true)
 
-### Statistical Filter Visualization Filters
+### Table and Visualization Filters
 
 These parameters are changed via the [filter panel](overview-of-the-main-view.md#filters-panel). You must also make sure that the `Apply Filter` box is checked in the [toggles panel](overview-of-the-main-view.md#toggles-panel) for these filters to be applied. The filters will be applied as soon as they are entered; there is no need to click any *apply* button other than the checkbox.
