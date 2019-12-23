@@ -366,7 +366,7 @@ Collaborators
 - [Shannon Bell](https://www.linkedin.com/in/bellsm/)
 
 [NCATS](https://ncats.nih.gov/)
--[Ruili Huang](https://ncats.nih.gov/staff/huangru)
+- [Ruili Huang](https://ncats.nih.gov/staff/huangru)
 
 Contributors
 -------------
