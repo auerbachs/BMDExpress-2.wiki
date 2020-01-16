@@ -160,10 +160,13 @@ The tabular output from functional classification analysis consists of an identi
     1. Number of genes that are related to the Category term that have a BMD value.
     2. Number of genes that are not related to the Category term that have a BMD value.
     3. Number of genes that are related to the Category term that do not have a BMD value.
-    4. Number of genes that are no related to the Category term and do not have a BMD value.
+    4. Number of genes that are not related to the Category term and do not have a BMD value.
 
-    For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fishers Exact Test function.
-
+    For each category returned by the Category Analysis we ran the test for by creating the 2x2 matrix and passing it to the Fisher's Exact Test function.
+- **Fisher's A parameter:** Number of genes that are related to the Category term that have a BMD value.
+- **Fisher's B parameter:** Number of genes that are not related to the Category term that have a BMD value.
+- **Fisher's C parameter:** Number of genes that are related to the Category term that do not have a BMD value.
+- **Fisher's D parameter:** Number of genes that are not related to the Category term and do not have a BMD value.
 - **Percentage:** The percentage of the total number of genes on the array (All Genes (Platform)) that were used as input from the *Benchmark Dose Analysis* and had a reportable BMD based on the filter criteria in the setup of the Functional Classification.
 - **Gene IDs:** The Entrez Gene identifiers from the probe/probe sets used as input from the *Benchmark Dose Analysis*.
 - **Gene Symbols:** The unique gene symbols linked to Gene IDs used as input from the “Benchmark Dose Analysis
