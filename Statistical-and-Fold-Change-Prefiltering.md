@@ -27,10 +27,10 @@ After choosing a data set(s) from the Data Tree, select 'One-way ANOVA', 'Willia
 - **Multiple Testing Correction:** False discovery rate correction applied to the selected *p*-value.[2]
 - **Filter Out Control Genes:** Remove platform specific internal control genes (e.g. AFFX\_xxxxx) from the analysis.
 - **Use Fold Change Filter:** If this option is unchecked, all other options in this section will be disabled.
-- **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected.
+- **Fold Change**: A minimum fold change for inclusion in the BMD computation may be selected. Note: If data are load in linear form the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 #### NOTEL/LOTEL Determination
 - **P-Value:** Statistical threshold applied to the NOTEL/LOTEL test
-- **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value
+- **Fold Change Value:** Threshold for NOTEL/LOTEL determination that is applied in combination with the p-value. Note: If data are load in linear form the arithmetic mean of the dose groups is used to calculate the fold change values. If data are log transformed when loaded the geometric mean of the dose groups is used to determine fold change values.
 - **Dunnett's or T-Test:** Both test are pairwise tests. The t-test option is a [students t-test](https://en.wikipedia.org/wiki/Student%27s_t-test) and the [Dunnett's test](https://en.wikipedia.org/wiki/Dunnett%27s_test) is statistical test that takes into account multiple comparisons that are common in gene expression data.
 #### Execution Parameters
 - **Number of Threads:** Number of concurrent processes to assign.
