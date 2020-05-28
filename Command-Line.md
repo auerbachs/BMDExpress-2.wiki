@@ -99,7 +99,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``tmpFolder`` – override the temp folder used to read and write bmds model files.  The specified folder also needs to allow execution of programs because it will also store a copy of the model executables.  This option helps when running massive parallel instances of the software and greatly reduces file input/output to a home directory.
   * ``numberOfThreads``* - Integer value
 * ``categoryAnalysisConfigs``
-  * ``@type``* - Choice between (``defined`` | ``go`` | ``pathway``)
+  * ``@type``* - Choice between (``gene`` | ``defined`` | ``go`` | ``pathway``)
   * ``inputName`` - If not specified, then all bmd analysis is run
   * ``outputName`` - If not specified, then default name is assigned
   * ``removePromiscuousProbes``* - Choice between (``true`` | ``false``)
@@ -109,6 +109,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``bmdPValueCutoff`` - Numeric value
   * ``bmdBMDLRatioMin`` - Numeric value
   * ``bmduBMDRatioMin`` - Numeric value
+  * ``bmduBMDLRatioMin`` - Numeric value
   * ``nFoldBelowLowestDose`` - Numeric value
   * ``maxFoldChange`` - Numeric value
   * ``prefilterPValueMin`` - Numeric value
@@ -116,7 +117,7 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``categoryFilepath``* - File path to the gene to category mapping [Only for defined]
   * ``deduplicateGeneSets`` - Choice between (``true`` | ``false``)
   * ``goCategory``* - Choice between (``universal`` | ``biological_process`` | ``molecular_function`` | ``cellular components``) [Only for GO]
-  * ``signalingPathway``* - ``REACTOME`` [Only for pathway]
+  * ``signalingPathway``* - Choice between (``REACTOME`` | ``BIOPLANET``) [Only for pathway]
 
 
 
