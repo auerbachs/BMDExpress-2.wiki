@@ -74,3 +74,5 @@ A [playlist of video tutorials](https://www.youtube.com/playlist?list=PLX2Rd5Djt
 
 MacOS BMDS Fix
 ----------------
+
+[MacOS gfortran libraries](https://github.com/auerbachs/BMDExpress-2/blob/mac_gfortran_deps.zip)
