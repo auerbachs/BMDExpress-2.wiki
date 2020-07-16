@@ -71,3 +71,6 @@ Tutorial Videos
 ---------------
 
 A [playlist of video tutorials](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc) created by Scott Auerbach is available. Videos will also be linked in each section for their relevant functions.
+
+Mac OSX BMDS Fix
+----------------
