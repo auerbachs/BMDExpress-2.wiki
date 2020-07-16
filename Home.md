@@ -76,7 +76,7 @@ MacOS BMDS Fix
 ----------------
 During the BMDS analysis, the EPA BMDS command line executables require gfortran libraries to be installed on your Mac.  If these libraries are not installed on your Mac, then there will be a bunch of -9999 values in the results table that were returned by the EPA BMDS command line executables.  The EPA BMDS executables were compiled under the assumption that the gfortran libraries are located in the folder: /usr/local/gfortran/lib
 
-In case you have do not have the gfortran libraries installed, we offer a workaround solution outlined below.
+In case you have do not have the gfortran libraries installed, we offer a workaround solution outlined below. A [video tutorial](https://youtu.be/8byIeXbStl4) on how to install the gfortran libraries also available.
 
 1. Open Terminal
 2. Create the directory that will contain the gfortran libs: `sudo mkdir -p /usr/local/gfortran/lib`
