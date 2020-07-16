@@ -79,12 +79,12 @@ During the BMDS analysis, the EPA BMDS command line executables require gfortran
 In case you have do not have the gfortran libraries installed, we offer a workaround solution outlined below.
 
 1. Open Terminal
-2. Create the directory that will contain the gfortran libs: "sudo mkdir -p /usr/local/gfortran/lib"
-3. Download the gfortran libraries. [MacOS gfortran libraries](https://github.com/auerbachs/BMDExpress-2/blob/master/mac_gfortran_deps.zip)
-4. Inside the Terminal, change directory to Downloads: "cd Downloads"
-5. Unzip the downloaded file: "unzip mac_gfortran_deps.zip"
-6. Copy libgfortran.3.dylib to gfortran lib directory: "sudo cp libgfortran.3.dylib /usr/local/gfortran/lib/"
-7. Copy libquadmath.0.dylib to gfortran lib directory: "sudo cp libquadmath.0.dylib /usr/local/gfortran/lib/"
+2. Create the directory that will contain the gfortran libs: `sudo mkdir -p /usr/local/gfortran/lib`
+3. Download the gfortran libraries: [Click here to download MacOS gfortran libraries](https://github.com/auerbachs/BMDExpress-2/blob/master/mac_gfortran_deps.zip)
+4. Inside the Terminal, change directory to Downloads: `cd Downloads`
+5. Unzip the downloaded file: `unzip mac_gfortran_deps.zip`
+6. Copy libgfortran.3.dylib to gfortran lib directory: `sudo cp libgfortran.3.dylib /usr/local/gfortran/lib/`
+7. Copy libquadmath.0.dylib to gfortran lib directory: `sudo cp libquadmath.0.dylib /usr/local/gfortran/lib/`
 
 Disclaimer:
 It is your responsibility to perform these actions in compliance with the security protocols of your organization.  As with any file downloaded from the internet, you are highly encouraged to perform a virus scan on these files after you download them to ensure they have not been tampered with during the data transfer process. 
