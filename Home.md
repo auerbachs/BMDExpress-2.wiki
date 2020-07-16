@@ -72,7 +72,7 @@ Tutorial Videos
 
 A [playlist of video tutorials](https://www.youtube.com/playlist?list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc) created by Scott Auerbach is available. Videos will also be linked in each section for their relevant functions.
 
-MacOS BMDS Fix
+MacOS BMDExpress Fix
 ----------------
 During the BMDS analysis, the EPA BMDS command line executables require gfortran libraries to be installed on your Mac.  If these libraries are not installed on your Mac, then there will be a bunch of -9999 values in the results table that were returned by the EPA BMDS command line executables.  The EPA BMDS executables were compiled under the assumption that the gfortran libraries are located in the folder: /usr/local/gfortran/lib
 
