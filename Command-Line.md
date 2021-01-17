@@ -60,6 +60,12 @@ The last section is the ``categoryAnalysisConfigs`` which is used to define any 
   * ``filterOutControlGenes``* - Choice between (``true`` | ``false``)
   * ``useFoldChange``* - Choice between (``true`` | ``false``)
   * ``foldChange``* - Numeric value
+  * ``foldChangeLotel``* - Numeric value
+  * ``pValueLotel``* - Numeric value
+  * ``lotelTest``* - Choice between (``1`` | ``2``)
+      * ``1`` - Dunnett's Test
+      * ``2`` - T-Test
+  * ``numberOfThreads``* - Numeric value
   * ``numberOfPermutations``* - Integer value [Only for Williams]
   * ``initialBootstraps``* - Integer value [Only for Oriogen]
   * ``maxBootstraps``* - Integer value [Only for Oriogen]
