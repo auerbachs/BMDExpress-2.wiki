@@ -32,7 +32,7 @@ Basic Workflow
 
 [Quickstart Video](https://www.youtube.com/watch?v=yWWG0bojLdc&index=1&list=PLX2Rd5DjtiTeR84Z4wRSUmKYMoAbilZEc)
 
-![BMDExpress-2 workflow image](/media/workflow.png)
+![BMDExpress-2 workflow image](media/workflow.png)
 
 [Before working with data, verify that necessary gene annotations are present, and up to date.](how-to-use-the-application.md#update-annotation-file) Annotations for the various genomic platforms are stored and maintained on the BMD Express 2 GitHub site. Before importing data, annotations must be present locally.
 
