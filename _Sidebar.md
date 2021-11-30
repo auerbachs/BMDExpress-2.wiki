@@ -2,7 +2,7 @@
     - [Basic Workflow](Home#basic-workflow)
     - [Tutorial Videos](Home#tutorial-videos)
     - [MacOS BMDExpress Fix](Home#macos-bmdexpress-fix)
-* [[Overview of the Main View]]
+* [Overview of the Main View](Overview-of-the-Main-View)
     - [Main Toolbar](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#main-toolbar)
         + [File](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#file)
         + [Tools](https://github.com/auerbachs/BMDExpress-2.0/wiki/Overview-of-the-Main-View#tools)
