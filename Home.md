@@ -1,5 +1,6 @@
 Introduction
 ============
+[BMDExpress 3 is out!](https://github.com/auerbachs/BMDExpress-3/releases)
 
 [Download BMDExpress 2 Software](https://github.com/auerbachs/BMDExpress-2/releases)
 
